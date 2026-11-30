@@ -13,3 +13,4 @@ person_id: 63
 | Muižas                                                                       | Guberņa  |
 | ---------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/S/Sīpeles.md\|Sīpeles]] | Kurzemes |
+

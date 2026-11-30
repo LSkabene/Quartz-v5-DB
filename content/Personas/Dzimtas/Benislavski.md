@@ -11,4 +11,6 @@ tags:
 
 | Persona                                                             | Muižas                                                                                                                | Guberņa   |
 | ------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | --------- |
-| [[Personas/Personas/B/Benislavskis, Ādams.md\|Benislavskis, Ādams]] | • **[[Valsts un privātmuižas, pusmuižas/Vitebskas guberņa (Latgale)/P/Pasienes.md\|Pasienes]]** (- apr., - draudze) | Vitebskas |
+| [[Personas/Personas/B/Benislavskis, Ādams.md\|Benislavskis, Ādams]] | • **[[Valsts un privātmuižas, pusmuižas/Vitebskas guberņa (Latgale)/P/Pasienes.md\|Pasienes]]** (\- apr., \- draudze) | Vitebskas |
+
+

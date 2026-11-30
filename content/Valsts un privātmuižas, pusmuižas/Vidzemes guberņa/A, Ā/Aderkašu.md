@@ -41,4 +41,4 @@ map_icon: star
 | 1815. | Majors Christoph von Berg | 5 5/8                  |
 | 1820. | Majors Christoph von Berg | 5 7/8                  |
 
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

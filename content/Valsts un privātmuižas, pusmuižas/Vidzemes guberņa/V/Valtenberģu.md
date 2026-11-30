@@ -37,4 +37,4 @@ map_icon:
 
 Izmērs arklos (Hacken) ap 1819. gadu (kopā ar [[Idden (Valtenberģu)]]), pēc Hūna materiāliem: 22 3/8.[^1]
 
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

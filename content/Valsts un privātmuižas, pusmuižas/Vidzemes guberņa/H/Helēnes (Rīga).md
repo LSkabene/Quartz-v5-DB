@@ -32,3 +32,5 @@ coordinates: 56.915330, 24.132200
 map_color:
 map_icon:
 ---
+
+

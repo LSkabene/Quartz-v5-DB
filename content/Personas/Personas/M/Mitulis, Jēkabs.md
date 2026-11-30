@@ -13,3 +13,4 @@ person_id: 39
 | Muižas                                                                           | Guberņa  |
 | -------------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/R/Ragumuiža.md\|Ragumuiža]] | Kurzemes |
+

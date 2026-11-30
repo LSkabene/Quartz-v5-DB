@@ -39,4 +39,4 @@ map_icon:
 | Gads  | Īpašnieks                                                                       | Izmērs arklos (Hacken) |
 | ----- | ------------------------------------------------------------------------------- | ---------------------- |
 | 1816. | [[Kēniga, dzim. Štrauha, Anna Elizabete\|Anna Elizabete Kēniga, dzim. Štrauha]] | 3                      |
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

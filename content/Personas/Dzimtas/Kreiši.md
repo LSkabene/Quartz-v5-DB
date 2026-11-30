@@ -11,3 +11,4 @@ tags: []
 | Persona                                                            | Muižas                                                                                                                     | Guberņa  |
 | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- | -------- |
 | [[Personas/Personas/K, Ķ/Kreišs, Karls fon.md\|Kreišs, Karls fon]] | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/A, Ā/Apeltienas.md\|Apeltienas]]** (Cēsu apr., Cesvaines draudze) | Vidzemes |
+

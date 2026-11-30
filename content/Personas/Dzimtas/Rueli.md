@@ -11,3 +11,4 @@ tags: []
 | Persona                                                                       | Muižas                                                                                                                                           | Guberņa  |
 | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | -------- |
 | [[Personas/Personas/R/Ruels, Oto Fr. Pauls fon.md\|Ruels, Oto Fr. Pauls fon]] | • **[[Dienesta muižas/Pastorāti/Vidzemes guberņas pastorāti/Luterāņu (P-L)/Alūksnes (P-L).md\|Alūksnes (P-L)]]** (Valkas apr., Alūksnes draudze) | Vidzemes |
+

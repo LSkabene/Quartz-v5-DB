@@ -34,4 +34,5 @@ map_icon:
 Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 7 2/8.
 Īpašnieks: Asesors (Assesor) [[Tranzē, Eriks Johans fon|Eriks Johans fon Tranzē]].[^1]
 
-[^1]: LVVA 6810\_1\_52
+
+[^1]: LVVA 6810_1_52

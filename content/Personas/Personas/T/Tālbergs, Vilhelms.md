@@ -13,3 +13,4 @@ person_id: 54
 | Muižas                                                                            | Guberņa  |
 | --------------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/E, Ē/Emburgas.md\|Emburgas]] | Kurzemes |
+

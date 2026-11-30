@@ -16,3 +16,5 @@ person_id: 64
 | Muižas                                                                            | Guberņa  |
 | --------------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Kokneses.md\|Kokneses]] | Vidzemes |
+
+

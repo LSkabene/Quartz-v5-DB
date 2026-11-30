@@ -12,3 +12,4 @@ person_id: 46
 
 | Muižas | Guberņa |
 | ------ | ------- |
+

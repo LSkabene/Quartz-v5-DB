@@ -10,4 +10,5 @@ aliases: []
 
 | Persona                                                                                 | Muižas                                                                                                       | Guberņa  |
 | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | -------- |
-| [[Personas/Personas/B/Bordeliuss, Aksels Hermaņa d..md\|Bordeliuss, Aksels Hermaņa d.]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/A, Ā/Audzu.md\|Audzu]]** (Dobeles apr., - draudze) | Kurzemes |
+| [[Personas/Personas/B/Bordeliuss, Aksels Hermaņa d..md\|Bordeliuss, Aksels Hermaņa d.]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/A, Ā/Audzu.md\|Audzu]]** (Dobeles apr., \- draudze) | Kurzemes |
+

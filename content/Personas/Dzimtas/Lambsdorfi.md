@@ -11,4 +11,6 @@ tags:
 
 | Persona                                                                        | Muižas                                                                                                          | Guberņa  |
 | ------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- | -------- |
-| [[Personas/Personas/L, Ļ/Lambsdorfs, Verners fon.md\|Lambsdorfs, Verners fon]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/D/Džūkstes.md\|Džūkstes]]** (Dobeles apr., - draudze) | Kurzemes |
+| [[Personas/Personas/L, Ļ/Lambsdorfs, Verners fon.md\|Lambsdorfs, Verners fon]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/D/Džūkstes.md\|Džūkstes]]** (Dobeles apr., \- draudze) | Kurzemes |
+
+

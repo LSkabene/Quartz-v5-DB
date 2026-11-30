@@ -41,4 +41,4 @@ map_icon:
 | Gads  | Īpašnieks | Izmērs arklos (Hacken)              |
 | ----- | --------- | ----------------------------------- |
 | 1818. | TBA       | 19 3/8 (Kopā ar [[Ļaudonas]] muižu) |
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

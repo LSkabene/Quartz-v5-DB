@@ -13,3 +13,4 @@ person_id: 3
 | Muižas                                                                     | Guberņa  |
 | -------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/P/Plepju.md\|Plepju]] | Kurzemes |
+

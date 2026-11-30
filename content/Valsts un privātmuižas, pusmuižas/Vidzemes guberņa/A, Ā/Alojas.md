@@ -38,4 +38,4 @@ map_icon:
 | 1816. | Notārs Gust. Jacob von Buddenbrock | 16 7/8 (Kopā ar [[Ungurpili]]) |
 | 1820. | Lieut. C. von Kahlen               | 9 2/8                          |
 
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

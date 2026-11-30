@@ -33,4 +33,4 @@ map_icon:
 Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 2 3/8.
 īpašnieks: Valsts padomnieks (Etatsrath) [[Sokolovs, valsts padomnieks|Sokolovs]].[^1]
 
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

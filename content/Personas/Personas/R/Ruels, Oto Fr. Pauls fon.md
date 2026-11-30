@@ -17,3 +17,4 @@ Mācītājs.
 | Muižas                                                                                                     | Guberņa  |
 | ---------------------------------------------------------------------------------------------------------- | -------- |
 | [[Dienesta muižas/Pastorāti/Vidzemes guberņas pastorāti/Luterāņu (P-L)/Alūksnes (P-L).md\|Alūksnes (P-L)]] | Vidzemes |
+

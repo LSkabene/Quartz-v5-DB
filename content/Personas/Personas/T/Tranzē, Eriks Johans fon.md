@@ -15,3 +15,4 @@ person_id: 67
 | Muižas                                                                                 | Guberņa  |
 | -------------------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/J/Jaungulbenes.md\|Jaungulbenes]] | Vidzemes |
+

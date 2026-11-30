@@ -15,3 +15,4 @@ Kapteinis.
 | Muižas                                                                                | Guberņa  |
 | ------------------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/A, Ā/Apeltienas.md\|Apeltienas]] | Vidzemes |
+

@@ -14,3 +14,4 @@ person_id: 57
 | Muižas                                                                        | Guberņa  |
 | ----------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/K, Ķ/Kulpju.md\|Kulpju]] | Kurzemes |
+

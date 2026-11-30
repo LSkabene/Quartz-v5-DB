@@ -10,4 +10,6 @@ aliases: []
 
 | Persona                                                                                       | Muižas                                                                                                             | Guberņa  |
 | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | -------- |
-| [[Personas/Personas/R/Rennenkampfs, Karls Jevgēnija d..md\|Rennenkampfs, Karls Jevgēnija d.]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/N, Ņ/Naudītes.md\|Naudītes]]** (Dobeles apr., - draudze) | Kurzemes |
+| [[Personas/Personas/R/Rennenkampfs, Karls Jevgēnija d..md\|Rennenkampfs, Karls Jevgēnija d.]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/N, Ņ/Naudītes.md\|Naudītes]]** (Dobeles apr., \- draudze) | Kurzemes |
+
+

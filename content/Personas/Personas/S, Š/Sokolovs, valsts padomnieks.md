@@ -13,3 +13,4 @@ person_id: 66
 | Muižas                                                                            | Guberņa  |
 | --------------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/S, Š/Skujenes.md\|Skujenes]] | Vidzemes |
+

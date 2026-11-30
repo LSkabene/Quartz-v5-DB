@@ -13,3 +13,4 @@ person_id: 31
 | Muižas                                                                     | Guberņa  |
 | -------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/S/Šķibes.md\|Šķibes]] | Kurzemes |
+

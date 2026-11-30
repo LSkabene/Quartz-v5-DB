@@ -33,4 +33,5 @@ map_color:
 map_icon:
 ---
 
+
 Pārbaudīt, kur ir un vai nav Rūtes priv. Cāļu pusmuiža.

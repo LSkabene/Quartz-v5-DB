@@ -13,3 +13,4 @@ tags:
 | ----------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
 | [[Personas/Personas/T/Tranzē, Aleksandrs fon.md\|Tranzē, Aleksandrs fon]]     | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/A, Ā/Annasmuiža (Nītaure).md\|Annasmuiža (Nītaure)]]** (Rīgas apr., Nītaures draudze) | Vidzemes |
 | [[Personas/Personas/T/Tranzē, Eriks Johans fon.md\|Tranzē, Eriks Johans fon]] | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/J/Jaungulbenes.md\|Jaungulbenes]]** (Valkas apr., Gulbenes draudze)                   | Vidzemes |
+

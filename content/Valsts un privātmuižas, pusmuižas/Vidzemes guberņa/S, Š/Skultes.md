@@ -34,6 +34,7 @@ map_color:
 map_icon:
 ---
 
+
 <table style="width: 365px">
   <thead>
     <tr>
@@ -141,6 +142,7 @@ map_icon:
     </tr>
   </tbody>
 </table>
+
 
 #### Īpašnieki[^1]
 

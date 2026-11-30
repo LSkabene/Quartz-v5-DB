@@ -14,3 +14,4 @@ person_id: 49
 | Muižas                                                                               | Guberņa  |
 | ------------------------------------------------------------------------------------ | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/P/Pētervaldes.md\|Pētervaldes]] | Kurzemes |
+

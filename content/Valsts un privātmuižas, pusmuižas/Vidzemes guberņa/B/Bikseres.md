@@ -38,4 +38,4 @@ map_icon:
 | ----- | -------------------------------------------------------------------------------------------- | ---------------------- |
 | 1818. | Atraitne [[Magnusa, dzim. Štengere, Elizabete fon\|Elizabete fon Magnusa, dzim. Štengere]]   | 3 4/8                  |
 | 1820. | Kolēģijas asesora sieva, [[Neijendāla, dzim. Štengere, fon\|fon Neijendāla, dzim. Štengere]] | 3 7/8                  |
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

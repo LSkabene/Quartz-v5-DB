@@ -10,4 +10,6 @@ aliases: []
 
 | Persona                                                                                       | Muižas                                                                                                             | Guberņa  |
 | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | -------- |
-| [[Personas/Personas/B/Blūmens, Herberts Eduarda d. fon.md\|Blūmens, Herberts Eduarda d. fon]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/K, Ķ/Kazimiru.md\|Kazimiru]]** (Dobeles apr., - draudze) | Kurzemes |
+| [[Personas/Personas/B/Blūmens, Herberts Eduarda d. fon.md\|Blūmens, Herberts Eduarda d. fon]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/K, Ķ/Kazimiru.md\|Kazimiru]]** (Dobeles apr., \- draudze) | Kurzemes |
+
+

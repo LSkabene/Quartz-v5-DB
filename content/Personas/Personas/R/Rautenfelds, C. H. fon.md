@@ -9,6 +9,8 @@ tags: []
 person_id:
 ---
 
+
 | Muižas                                                                       | Guberņa  |
 | ---------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bieriņu.md\|Bieriņu]] | Vidzemes |
+

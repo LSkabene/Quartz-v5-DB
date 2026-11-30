@@ -34,4 +34,4 @@ map_icon:
 Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 11 6/8.
 īpašnieks: Galma tiesas asesors (Hofgerichts Assesor) [[Menzenkampfs, I. fon|I. fon Menzenkampfs]].[^1]
 
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

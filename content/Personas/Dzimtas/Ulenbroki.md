@@ -11,3 +11,4 @@ aliases: []
 | Persona                                                                            | Muižas                                                                                                              | Guberņa  |
 | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | -------- |
 | [[Personas/Personas/U, Ū/Ulenbroks, Heinrihs I fon.md\|Ulenbroks, Heinrihs I fon]] | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/S, Š/Skultes.md\|Skultes]]** (Rīgas apr., Skultes draudze) | Vidzemes |
+

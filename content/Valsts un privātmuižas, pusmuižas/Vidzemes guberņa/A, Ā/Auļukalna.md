@@ -40,4 +40,4 @@ map_icon:
 | ----- | ----------------------------------- | --------------------------------- |
 | 1816. | Ārzemnieks Hofrath Carl von Ossmann | 3 1/2 (Kopā ar [[Buļu]] pusmuižu) |
 | 1820. | Kronsland. Schröder                 | 5 (Izmērs ar [[Buļu]] pusmuižu)   |
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

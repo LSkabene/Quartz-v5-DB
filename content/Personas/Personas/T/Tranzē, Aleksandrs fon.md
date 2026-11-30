@@ -12,6 +12,8 @@ tags:
 person_id:
 ---
 
+
 | Muižas                                                                                                    | Guberņa  |
 | --------------------------------------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/A, Ā/Annasmuiža (Nītaure).md\|Annasmuiža (Nītaure)]] | Vidzemes |
+

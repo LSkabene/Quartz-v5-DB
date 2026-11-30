@@ -35,7 +35,6 @@ map_icon:
 ---
 
 #### Īpašnieki[^1]
-
 - [[Rīgas arhibīskaps Vilhelms]] (1540-1549?)
 
 [^1]: Stryk, Leonhard v.

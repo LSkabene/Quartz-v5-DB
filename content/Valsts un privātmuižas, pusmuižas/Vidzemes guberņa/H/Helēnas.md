@@ -31,3 +31,4 @@ coordinates:
 map_color:
 map_icon:
 ---
+

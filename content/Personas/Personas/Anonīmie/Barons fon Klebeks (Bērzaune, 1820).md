@@ -10,6 +10,8 @@ tags:
 person_id:
 ---
 
+
 | Muižas                                                                           | Guberņa  |
 | -------------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bērzaunes.md\|Bērzaunes]] | Vidzemes |
+

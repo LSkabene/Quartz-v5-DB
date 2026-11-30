@@ -39,7 +39,6 @@ map_icon:
 Vairāk: [ambermarks.com](https://www.ambermarks.com/_Pieminekli/IsieApraksti/Riga/Kleisti/KleistuMuiz.htm).
 
 #### No avotiem
-
 Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 5/8.[^1]
 
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

@@ -38,4 +38,4 @@ map_icon: star
 | Gads  | Īpašnieks                                       | Izmērs arklos (Hacken) |
 | ----- | ----------------------------------------------- | ---------------------- |
 | 1814. | Rotmistrs [[Vulfs, Ādams fon\|Ādams fon Vulfs]] | 1                      |
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

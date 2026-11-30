@@ -13,3 +13,4 @@ person_id: 5
 | Muižas                                                                                 | Guberņa  |
 | -------------------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/J/Jaunplatones.md\|Jaunplatones]] | Kurzemes |
+

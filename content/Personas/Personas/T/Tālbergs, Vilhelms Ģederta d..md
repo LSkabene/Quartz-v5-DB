@@ -13,3 +13,4 @@ person_id: 55
 | Muižas                                                                         | Guberņa  |
 | ------------------------------------------------------------------------------ | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/S/Salgales.md\|Salgales]] | Kurzemes |
+

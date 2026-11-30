@@ -10,4 +10,5 @@ aliases: []
 
 | Persona                                                                               | Muižas                                                                                                                   | Guberņa  |
 | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | -------- |
-| [[Personas/Personas/H/Heikings, Eduards Juliusa d..md\|Heikings, Eduards Juliusa d.]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/L, Ļ/Lielsesavas.md\|Lielsesavas]]** (Dobeles apr., - draudze) | Kurzemes |
+| [[Personas/Personas/H/Heikings, Eduards Juliusa d..md\|Heikings, Eduards Juliusa d.]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/L, Ļ/Lielsesavas.md\|Lielsesavas]]** (Dobeles apr., \- draudze) | Kurzemes |
+

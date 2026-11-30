@@ -13,3 +13,4 @@ person_id: 15
 | Muižas                                                                             | Guberņa  |
 | ---------------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/V/Vidusmuiža.md\|Vidusmuiža]] | Kurzemes |
+

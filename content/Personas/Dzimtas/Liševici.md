@@ -14,4 +14,5 @@ tags:
 
 | Persona                                                                              | Muižas                                                                                                          | Guberņa  |
 | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- | -------- |
-| [[Personas/Personas/L, Ļ/Liševics, Jegors Jegora d..md\|Liševics, Jegors Jegora d.]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/P/Pienavas.md\|Pienavas]]** (Dobeles apr., - draudze) | Kurzemes |
+| [[Personas/Personas/L, Ļ/Liševics, Jegors Jegora d..md\|Liševics, Jegors Jegora d.]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/P/Pienavas.md\|Pienavas]]** (Dobeles apr., \- draudze) | Kurzemes |
+

@@ -10,4 +10,5 @@ aliases: []
 
 | Persona                                                                 | Muižas                                                                                                            | Guberņa  |
 | ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | -------- |
-| [[Personas/Personas/H/Hāns, Hanss Adolfa d..md\|Hāns, Hanss Adolfa d.]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/M/Mežamuiža.md\|Mežamuiža]]** (Dobeles apr., - draudze) | Kurzemes |
+| [[Personas/Personas/H/Hāns, Hanss Adolfa d..md\|Hāns, Hanss Adolfa d.]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/M/Mežamuiža.md\|Mežamuiža]]** (Dobeles apr., \- draudze) | Kurzemes |
+

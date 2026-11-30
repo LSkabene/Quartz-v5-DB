@@ -34,3 +34,5 @@ coordinates:
 map_color: steelblue
 map_icon: church
 ---
+
+

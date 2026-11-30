@@ -33,4 +33,4 @@ map_color:
 map_icon:
 ---
 
-nosaukums\_lv
+nosaukums_lv

@@ -13,3 +13,5 @@ tags:
 | Persona                                                               | Muižas                                                                                                             | Guberņa  |
 | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | -------- |
 | [[Personas/Personas/M/Menzenkampfs, I. fon.md\|Menzenkampfs, I. fon]] | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Ķoņu.md\|Ķoņu]]** (Valmieras apr., Rūjienas draudze) | Vidzemes |
+
+

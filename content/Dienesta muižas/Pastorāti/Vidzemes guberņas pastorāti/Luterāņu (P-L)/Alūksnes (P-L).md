@@ -38,4 +38,4 @@ map_icon: church
 | Gads  | Īpašnieks                                                      | Izmērs arklos (Hacken) |
 | ----- | -------------------------------------------------------------- | ---------------------- |
 | 1815. | Mācītājs [[Ruels, Oto Fr. Pauls fon\|Oto Fr. Pauls fon Ruels]] | 2                      |
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

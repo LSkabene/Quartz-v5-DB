@@ -9,6 +9,8 @@ aliases: []
 person_id:
 ---
 
+
 | Muižas                                                                    | Guberņa  |
 | ------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/A, Ā/Apes.md\|Apes]] | Vidzemes |
+

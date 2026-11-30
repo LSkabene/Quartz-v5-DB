@@ -39,4 +39,4 @@ map_icon:
 | Gads  | Īpašnieks                             | Izmērs arklos (Hacken)                    |
 | ----- | ------------------------------------- | ----------------------------------------- |
 | 1815. | Gard. Capit. von Osten gennant Sacken | 6 5/8 (Izmērs ar [[Drieliņa (Badenhof)]]) |
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

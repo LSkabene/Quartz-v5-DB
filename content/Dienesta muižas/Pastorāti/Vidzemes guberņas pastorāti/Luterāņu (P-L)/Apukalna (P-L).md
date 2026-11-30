@@ -40,4 +40,4 @@ map_icon: church
 | Gads  | Īpašnieks                                                                               | Izmērs arklos (Hacken) |
 | ----- | --------------------------------------------------------------------------------------- | ---------------------- |
 | 1818. | Valkas apriņķa prāvests [[Zāmens, Johans Imanuēls (1750-1819)\|Johans Imanuēls Zāmens]] | 1 3/8                  |
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

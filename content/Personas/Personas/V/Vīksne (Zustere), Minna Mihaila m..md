@@ -13,3 +13,4 @@ person_id: 60
 | Muižas                                                                       | Guberņa  |
 | ---------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/V/Viskaļu.md\|Viskaļu]] | Kurzemes |
+

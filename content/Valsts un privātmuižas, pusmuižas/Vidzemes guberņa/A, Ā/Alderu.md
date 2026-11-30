@@ -32,3 +32,5 @@ coordinates:
 map_color: maroon
 map_icon: star
 ---
+
+

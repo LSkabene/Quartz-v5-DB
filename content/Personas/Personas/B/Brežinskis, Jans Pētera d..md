@@ -13,3 +13,4 @@ person_id: 14
 | Muižas                                                                     | Guberņa  |
 | -------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/V/Vērpju.md\|Vērpju]] | Kurzemes |
+

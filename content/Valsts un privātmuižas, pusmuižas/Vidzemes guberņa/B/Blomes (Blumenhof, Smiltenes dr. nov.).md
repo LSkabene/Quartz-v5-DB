@@ -35,6 +35,6 @@ map_color:
 map_icon:
 ---
 
-Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 18 1/8.[^1]
+Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 18 1/8.[^1] 
 
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

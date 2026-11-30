@@ -32,10 +32,11 @@ map_color: maroon
 map_icon: star
 ---
 
+
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
 | Gads  | Īpašnieks                                       | Izmērs arklos (Hacken) |
 | ------- | ------------------------------------------------- | ------------------------ |
 | 1818. | Ģenerāļa barona Casim. von Meyendorf mantinieki | 1 1/8                  |
 
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

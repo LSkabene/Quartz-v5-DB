@@ -37,4 +37,4 @@ map_icon:
 | Gads  | Īpašnieks                                   | Izmērs arklos (Hacken) |
 | ----- | ------------------------------------------- | ---------------------- |
 | 1820. | fr. Ass. v. Gersdorf geb. bar. v. Meyendorf | 5                      |
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

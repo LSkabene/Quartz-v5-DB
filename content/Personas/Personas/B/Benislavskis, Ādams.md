@@ -13,3 +13,4 @@ person_id: 4
 | Muižas                                                                                    | Guberņa   |
 | ----------------------------------------------------------------------------------------- | --------- |
 | [[Valsts un privātmuižas, pusmuižas/Vitebskas guberņa (Latgale)/P/Pasienes.md\|Pasienes]] | Vitebskas |
+

@@ -13,3 +13,4 @@ person_id: 44
 | Muižas                                  | Guberņa  |
 | --------------------------------------- | -------- |
 | [[Dienesta muižas/Sesavas.md\|Sesavas]] | Kurzemes |
+

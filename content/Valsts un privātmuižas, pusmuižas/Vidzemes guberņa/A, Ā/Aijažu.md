@@ -40,4 +40,4 @@ map_icon: star
 | 1815. | Kambarkunga (Kammerherr) von Reutern mantinieki | 7 3/8                  |
 | 1820. | Gard. Gerh. von Reutern                         | 7 3/8                  |
 
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

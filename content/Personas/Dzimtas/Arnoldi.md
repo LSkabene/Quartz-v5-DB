@@ -10,4 +10,5 @@ aliases: []
 
 | Persona                                                                      | Muižas                                                                                                        | Guberņa  |
 | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | -------- |
-| [[Personas/Personas/A, Ā/Arnoldi, Hugo Karla d..md\|Arnoldi, Hugo Karla d.]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/D/Dobeles.md\|Dobeles]]** (Dobeles apr., - draudze) | Kurzemes |
+| [[Personas/Personas/A, Ā/Arnoldi, Hugo Karla d..md\|Arnoldi, Hugo Karla d.]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/D/Dobeles.md\|Dobeles]]** (Dobeles apr., \- draudze) | Kurzemes |
+

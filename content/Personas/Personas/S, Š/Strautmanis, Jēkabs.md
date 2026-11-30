@@ -12,3 +12,4 @@ person_id: 53
 | Muižas                                                                      | Guberņa  |
 | --------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/U, Ū/Ūziņu.md\|Ūziņu]] | Kurzemes |
+

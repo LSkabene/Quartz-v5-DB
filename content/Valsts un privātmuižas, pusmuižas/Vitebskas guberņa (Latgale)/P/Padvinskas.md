@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Podzvinka
 created: 2026-11-06T16:15:59.064Z
-modified: 2026-11-06T16:17:50.301Z
-published: 2026-11-06T16:17:50.301Z
+modified: 2026-11-30T07:36:02.709Z
+published: 2026-11-30T07:36:02.709Z
 tags:
   - Latgale
   - veids/pusmuiža
@@ -30,3 +30,4 @@ coordinates:
 map_color:
 map_icon:
 ---
+

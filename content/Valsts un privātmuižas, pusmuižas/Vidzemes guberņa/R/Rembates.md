@@ -38,3 +38,5 @@ coordinates: 56.71983477775278, 24.801639614208117
 map_color: maroon
 map_icon: star
 ---
+
+

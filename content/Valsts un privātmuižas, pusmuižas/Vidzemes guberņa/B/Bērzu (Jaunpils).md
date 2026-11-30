@@ -41,4 +41,4 @@ person_id:
 | ----- | ------------------------------------------------------------------ | ---------------------- |
 | 1819. | [[fon Magnuss (Bērzu, 1819)\|fon Magnuss]]                         | 3 4/8                  |
 | 1820. | Majors [[Glāzenaps, Oto Vilhelms fon\|Oto Vilhelms fon Glazenaps]] | 3 4/8                  |
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

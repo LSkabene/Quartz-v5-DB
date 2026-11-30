@@ -11,4 +11,5 @@ tags:
 
 | Persona                                                                                             | Muižas                                                                                                          | Guberņa  |
 | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | -------- |
-| [[Personas/Personas/B/Bilderlings, Augusts Augusta d. fon.md\|Bilderlings, Augusts Augusta d. fon]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/P/Penkules.md\|Penkules]]** (Dobeles apr., - draudze) | Kurzemes |
+| [[Personas/Personas/B/Bilderlings, Augusts Augusta d. fon.md\|Bilderlings, Augusts Augusta d. fon]] | • **[[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/P/Penkules.md\|Penkules]]** (Dobeles apr., \- draudze) | Kurzemes |
+

@@ -16,3 +16,4 @@ person_id: 58
 | Muižas                                                                          | Guberņa  |
 | ------------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/S, Š/Skultes.md\|Skultes]] | Vidzemes |
+

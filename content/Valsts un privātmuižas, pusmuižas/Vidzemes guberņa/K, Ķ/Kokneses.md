@@ -34,4 +34,4 @@ map_icon:
 Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 9.
 Īpašnieks: Kambarjunkurs (Kammerjunker) [[Lēvenšterns, Andreass Magnuss Otto fon (1782-1852)|Andreass Magnuss Otto fon Lēvenšterns]].[^1]
 
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

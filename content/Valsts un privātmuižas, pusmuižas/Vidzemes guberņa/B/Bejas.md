@@ -41,4 +41,4 @@ map_icon:
 | ----- | -------------------------- | ------------------------------- |
 | 1815. | Brāļi Laiwingi (Laiviņi?)  | 4 3/8 (Kopā ar [[Bejas]] muižu) |
 | 1820. | von Hagelströhm jaunkundze | 5 5/8 (Kopā ar [[Bejas]] muižu) |
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

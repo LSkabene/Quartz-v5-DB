@@ -14,3 +14,4 @@ person_id: 19
 | Muižas                                                                    | Guberņa  |
 | ------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/C, Č/Čuču.md\|Čuču]] | Kurzemes |
+

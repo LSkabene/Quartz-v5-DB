@@ -12,3 +12,4 @@ tags:
 | Persona                                                                                                                              | Muižas                                                                                                                 | Guberņa  |
 | ------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- | -------- |
 | [[Personas/Personas/L, Ļ/Lēvenšterns, Andreass Magnuss Otto fon (1782-1852).md\|Lēvenšterns, Andreass Magnuss Otto fon (1782-1852)]] | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Kokneses.md\|Kokneses]]** (Rīgas apr., Kokneses draudze) | Vidzemes |
+

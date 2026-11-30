@@ -39,4 +39,4 @@ map_icon: star
 Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 13 5/8.
 Īpašnieks 1820.gadā: [[Vulfs, Ādams fon|Ādams fon Vulfs]].[^1]
 
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

@@ -37,4 +37,4 @@ map_icon:
 | Gads  | Īpašnieks          | Izmērs arklos (Hacken) |
 | ----- | ------------------ | ---------------------- |
 | 1820. | Obrd. von Transehe | 5 1/4                  |
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

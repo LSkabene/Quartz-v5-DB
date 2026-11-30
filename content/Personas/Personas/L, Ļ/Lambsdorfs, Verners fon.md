@@ -15,3 +15,4 @@ person_id: 35
 | Muižas                                                                         | Guberņa  |
 | ------------------------------------------------------------------------------ | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/D/Džūkstes.md\|Džūkstes]] | Kurzemes |
+

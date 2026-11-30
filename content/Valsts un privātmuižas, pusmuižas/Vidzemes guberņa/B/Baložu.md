@@ -37,4 +37,4 @@ map_icon:
 | Gads  | Īpašnieks                                            | Izmērs arklos (Hacken) |
 | ----- | ---------------------------------------------------- | ---------------------- |
 | 1818. | Majora kundze, H. fon Tīzenhausena, dzim. fon Anrepa | 5 4/8                  |
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

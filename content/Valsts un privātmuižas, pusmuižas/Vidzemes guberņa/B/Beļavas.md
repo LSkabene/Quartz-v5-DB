@@ -40,4 +40,4 @@ map_icon:
 | ----- | --------------------------- | -------------------------------- |
 | 1814. | Fred. Georg von Berg        | 5 4/8                            |
 | 1820. | Hofrath von Berg mantinieki | 11 35/80 (Kopā ar "Plankeskaln") |
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

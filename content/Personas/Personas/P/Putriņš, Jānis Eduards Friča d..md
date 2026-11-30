@@ -13,3 +13,4 @@ person_id: 45
 | Muižas                                                                   | Guberņa  |
 | ------------------------------------------------------------------------ | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Kurzemes guberņa/T/Tīles.md\|Tīles]] | Kurzemes |
+

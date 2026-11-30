@@ -35,3 +35,4 @@ map_icon:
 ---
 
 Avots/vairāk: [ambermarks.com - 1](https://www.ambermarks.com/_Pieminekli/IsieApraksti/Riga/Zasulauks/VolfsmVilipMuiz.htm), [2](https://www.ambermarks.com/_Pieminekli/IsieApraksti/Riga/Zasulauks/VolfsmDzircMuiz.htm), [3](https://www.ambermarks.com/_Pieminekli/IsieApraksti/Riga/Zasulauks/VolfsmTrMuiz.htm).
+

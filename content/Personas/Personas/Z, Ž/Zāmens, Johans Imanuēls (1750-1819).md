@@ -15,3 +15,4 @@ Valkas apriņķa prāvests, 1805-1819. Apukalna draudzes mācītājs.
 | Muižas                                                                                                     | Guberņa  |
 | ---------------------------------------------------------------------------------------------------------- | -------- |
 | [[Dienesta muižas/Pastorāti/Vidzemes guberņas pastorāti/Luterāņu (P-L)/Apukalna (P-L).md\|Apukalna (P-L)]] | Vidzemes |
+

@@ -42,4 +42,4 @@ map_icon: star
 | 1816. | Pfandbesitzer Gow. Secrt. Fried. von Nicolai | 3 3/4 (Kopā ar [[Mūrmuiža (Mālpils)]]) |
 | 1820. | Tirgotājs Bēthers (Boettcher)                | 4 1/4 (Kopā ar [[Mūrmuiža (Mālpils)]]) |
 
-[^1]: LVVA 6810\_1\_52
+[^1]: LVVA 6810_1_52

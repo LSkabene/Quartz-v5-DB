@@ -13,3 +13,4 @@ tags: []
 | Persona                                                                                                    | Muižas                                                                                                                | Guberņa  |
 | ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | -------- |
 | [[Personas/Personas/Anonīmie/Barons fon Klebeks (Bērzaune, 1820).md\|Barons fon Klebeks (Bērzaune, 1820)]] | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bērzaunes.md\|Bērzaunes]]** (Cēsu apr., Bērzaunes draudze) | Vidzemes |
+

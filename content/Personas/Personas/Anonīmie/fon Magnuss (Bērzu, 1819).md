@@ -11,6 +11,8 @@ tags:
 person_id:
 ---
 
+
 | Muižas                                                                                         | Guberņa  |
 | ---------------------------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bērzu (Jaunpils).md\|Bērzu (Jaunpils)]] | Vidzemes |
+

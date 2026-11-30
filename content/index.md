@@ -5,6 +5,7 @@ modified: 2026-09-21T06:05:44.726Z
 published: 2026-09-21T06:05:44.726Z
 ---
 
+
 [[Par datubāzi]]
 [[Izmantotie avoti un literatūra]]
 [[Noderīgi resursi]]

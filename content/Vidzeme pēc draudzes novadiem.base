@@ -13,3 +13,6 @@ views:
       - nosaukums_rus
       - veids
       - draudzes_novads
+    sort:
+      - property: draudzes_novads
+        direction: ASC
