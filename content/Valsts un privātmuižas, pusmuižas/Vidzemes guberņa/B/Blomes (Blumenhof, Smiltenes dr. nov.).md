@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-23T15:44:38.978Z
-modified: 2026-10-04T13:23:42.507Z
-published: 2026-10-04T13:23:42.507Z
+modified: 2026-11-30T15:36:24.613Z
+published: 2026-11-30T15:36:24.613Z
 tags:
   - veids_vēsturiski/publiskā
   - veids_vēsturiski/publiskā_pēc_Hūna
@@ -35,6 +35,9 @@ map_color:
 map_icon:
 ---
 
-Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 18 1/8.[^1] 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                                                 | Izmērs arklos (Hacken) |
+| ----- | --------------------------------------------------------- | ---------------------- |
+| 1819. | Pieder kronim, uz 12 gadiem iznomāta baronam fon Zīversam | 18 1/8                 |
 [^1]: LVVA 6810_1_52

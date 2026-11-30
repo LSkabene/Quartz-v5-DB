@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-11T07:19:52.185Z
-modified: 2026-10-04T13:23:42.487Z
-published: 2026-10-04T13:23:42.487Z
+modified: 2026-11-30T15:36:47.413Z
+published: 2026-11-30T15:36:47.413Z
 tags:
   - Vidzeme
   - fails/muiža
@@ -30,4 +30,12 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                        | Izmērs arklos (Hacken)                                     |
+| ----- | ---------------------------------------------------------------- | ---------------------------------------------------------- |
+| 1814. | Landrāts [[Vulfs, Johans Gotlībs fon\|Johans Gotlībs fon Vulfs]] | 22 (kopā ar [[Vecgulbenes]], [[Lettin]] un [[Wallmeshof]]) |
+| 1820. | fon Vulfa mantinieki                                             | 2 59/80                                                    |
+
+[^1]: LVVA 6810_1_52
 

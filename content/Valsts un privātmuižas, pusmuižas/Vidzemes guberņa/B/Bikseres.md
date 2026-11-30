@@ -4,8 +4,8 @@ aliases:
   - Libien
   - Biksēres
 created: 2026-04-11T07:04:29.942Z
-modified: 2026-11-01T15:41:45.041Z
-published: 2026-11-01T15:41:45.041Z
+modified: 2026-11-30T15:13:55.864Z
+published: 2026-11-30T15:13:55.864Z
 tags:
   - Vidzeme
   - fails/muiža

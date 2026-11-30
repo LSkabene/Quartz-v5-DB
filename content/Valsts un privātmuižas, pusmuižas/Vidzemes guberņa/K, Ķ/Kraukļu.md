@@ -5,8 +5,8 @@ aliases:
   - Grāvenderi
   - Grafenthal
 created: 2026-09-23T16:50:16.271Z
-modified: 2026-10-04T13:23:46.727Z
-published: 2026-10-04T13:23:46.727Z
+modified: 2026-11-30T15:24:45.613Z
+published: 2026-11-30T15:24:45.613Z
 tags:
   - veids/privātmuiža
   - Vidzeme
