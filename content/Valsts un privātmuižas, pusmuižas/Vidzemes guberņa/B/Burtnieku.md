@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Burtneck
 created: 2026-04-11T07:45:42.901Z
-modified: 2026-10-04T13:23:43.133Z
-published: 2026-10-04T13:23:43.133Z
+modified: 2026-11-30T17:29:40.598Z
+published: 2026-11-30T17:29:40.598Z
 tags:
   - places
   - veids/privātmuiža
@@ -33,4 +33,11 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                     | Izmērs arklos (Hacken) |
+| ----- | --------------------------------------------- | ---------------------- |
+| 1818. | [[Šrēders, Teodors Heinrihs fon (1757-1831)]] | 17 5/8                 |
+| 1820. | [[Šrēders, Teodors Heinrihs fon (1757-1831)]] | 17 5/8                 |
+[^1]: LVVA 6810_1_52
 

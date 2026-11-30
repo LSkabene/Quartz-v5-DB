@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-11T07:25:36.240Z
-modified: 2026-10-04T13:23:42.739Z
-published: 2026-10-04T13:23:42.739Z
+modified: 2026-11-30T16:14:31.517Z
+published: 2026-11-30T16:14:31.517Z
 tags:
   - veids/privātmuiža
   - places
@@ -24,6 +24,7 @@ aprinkis_LV:
 pagasts:
 veids_vesturiski:
 parent_manor:
+  - "[[Bružu]]"
 half_manors:
 krogi:
 dzirnavas:
@@ -32,4 +33,11 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                           | Izmērs arklos (Hacken) |
+| ----- | ----------------------------------- | ---------------------- |
+| 1816. | [[Radings, Aleksandrs fon (-1834)]] | 5 (Kopā ar [[Bružu]])  |
+| 1820. | [[Radings, Aleksandrs fon (-1834)]] | 5 (Kopā ar [[Bružu]])  |
+[^1]: LVVA 6810_1_52
 

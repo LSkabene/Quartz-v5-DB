@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Bundenbrokas
 created: 2026-04-11T07:37:50.001Z
-modified: 2026-10-04T13:23:43.001Z
-published: 2026-10-04T13:23:43.001Z
+modified: 2026-11-30T17:23:57.355Z
+published: 2026-11-30T17:23:57.355Z
 tags:
   - places
   - veids/privātmuiža
@@ -33,4 +33,11 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                  | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------ | ---------------------- |
+| 1815. | Kolēģijas assesors [[Bergs, Frīdrihs fon]] | 7                      |
+| 1820. | Kolēģijas assesors [[Bergs, Frīdrihs fon]] | 7                      |
+[^1]: LVVA 6810_1_52
 

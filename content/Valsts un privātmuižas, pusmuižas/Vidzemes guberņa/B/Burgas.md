@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Borishof
 created: 2026-04-11T07:44:56.297Z
-modified: 2026-10-04T13:23:43.096Z
-published: 2026-10-04T13:23:43.096Z
+modified: 2026-11-30T17:29:00.545Z
+published: 2026-11-30T17:29:00.545Z
 tags:
   - veids/privātmuiža
   - places
@@ -33,4 +33,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                | Izmērs arklos (Hacken) |
+| ----- | ---------------------------------------- | ---------------------- |
+| 1817. | Joh. Carl von der Seedeck gen. Querfeldt | 3 1/4                  |
+[^1]: LVVA 6810_1_52
 

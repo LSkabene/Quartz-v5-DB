@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-11T07:28:27.590Z
-modified: 2026-10-04T13:23:42.794Z
-published: 2026-10-04T13:23:42.794Z
+modified: 2026-11-30T16:22:51.024Z
+published: 2026-11-30T16:22:51.024Z
 tags:
   - veids/privātmuiža
   - places
@@ -32,4 +32,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                               | Izmērs arklos (Hacken) |
+| ----- | --------------------------------------- | ---------------------- |
+| 1814. | Majors [[Ceimerns, Ādams Burhards fon]] | 8 3/4                  |
+[^1]: LVVA 6810_1_52
 

@@ -10,8 +10,8 @@ aliases:
   - Bringe
   - Bringu
 created: 2026-04-11T07:34:33.277Z
-modified: 2026-10-04T13:23:42.927Z
-published: 2026-10-04T13:23:42.927Z
+modified: 2026-11-30T17:18:45.840Z
+published: 2026-11-30T17:18:45.840Z
 tags:
   - veids/privātmuiža
   - places
@@ -40,4 +40,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                              | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------------ | ---------------------- |
+| 1816. | Frau Colleg. Rath. Elis. von Staden, dzim. von Hartung | 2                      |
+[^1]: LVVA 6810_1_52
 

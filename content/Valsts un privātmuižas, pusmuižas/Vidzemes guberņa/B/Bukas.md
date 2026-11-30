@@ -4,8 +4,8 @@ aliases:
   - Buku
   - Hardemoise
 created: 2026-04-11T07:42:07.587Z
-modified: 2026-10-04T13:23:43.038Z
-published: 2026-10-04T13:23:43.038Z
+modified: 2026-11-30T17:27:53.516Z
+published: 2026-11-30T17:27:53.516Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -33,4 +33,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                        | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------ | ---------------------- |
+| 1816. | atraitne Anna Fr. von Vegesack, dzim. von Barber | 3 1/8                  |
+[^1]: LVVA 6810_1_52
 

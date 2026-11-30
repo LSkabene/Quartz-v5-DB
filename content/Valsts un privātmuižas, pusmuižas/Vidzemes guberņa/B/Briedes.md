@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-11T07:30:36.268Z
-modified: 2026-10-04T13:23:42.854Z
-published: 2026-10-04T13:23:42.854Z
+modified: 2026-11-30T17:10:54.844Z
+published: 2026-11-30T17:10:54.844Z
 tags:
   - veids/privātmuiža
   - places
@@ -32,4 +32,11 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                               | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------------- | ---------------------- |
+| 1818. | [[Šrēders, Teodors Heinrihs fon (1757-1831)]]           | 4 1/4                  |
+| 1820. | Rotmistrs [[Šrēders, Teodors Heinrihs fon (1757-1831)]] | 4 1/4                  |
+[^1]: LVVA 6810_1_52
 

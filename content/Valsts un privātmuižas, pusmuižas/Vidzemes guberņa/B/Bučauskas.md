@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Butšauskas
 created: 2026-04-11T07:36:59.507Z
-modified: 2026-10-04T13:23:43.159Z
-published: 2026-10-04T13:23:43.159Z
+modified: 2026-11-30T17:22:50.107Z
+published: 2026-11-30T17:22:50.107Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -35,7 +35,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 6 6/8.[^1] 
-
+| Gads  | Īpašnieks                                       | Izmērs arklos (Hacken)                                                                 |
+| ----- | ----------------------------------------------- | -------------------------------------------------------------------------------------- |
+| 1819. |                                                 | 6 6/8                                                                                  |
+| 1820. | Rotmistrs [[Vulfs, Ādams fon\|Ādams fon Vulfs]] | 54 1/2 (kopā ar [[Cesvaines pilsmuiža]], [[Aizkujas]], Lodi, [[Kraukļu]] un [[Biržu]]) |
 [^1]: LVVA 6810_1_52

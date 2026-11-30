@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-11T07:31:29.870Z
-modified: 2026-10-04T13:23:42.910Z
-published: 2026-10-04T13:23:42.910Z
+modified: 2026-11-30T17:17:01.287Z
+published: 2026-11-30T17:17:01.287Z
 tags:
   - places
   - veids/privātmuiža
@@ -32,4 +32,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                         | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------- | ---------------------- |
+| 1818. | Draudzes tiesas tiesnesis [[Hiršenheids, G. fon]] | 5 (Kopā ar [[Kaives]]) |
+[^1]: LVVA 6810_1_52
 
