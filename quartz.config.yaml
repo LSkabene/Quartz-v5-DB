@@ -253,8 +253,8 @@ plugins:
   - source: "@quartz-community/note-properties"
     enabled: true
     options:
-        includeAll: false
-        includedProperties:
+      includeAll: true
+      includedProperties:
         - veids
         - nosaukums_lv
         - nosaukums_ger
