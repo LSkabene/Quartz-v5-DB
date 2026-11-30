@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Taudejāņu
 created: 2026-07-17T17:19:56.769Z
-modified: 2026-10-04T13:23:51.955Z
-published: 2026-10-04T13:23:51.955Z
+modified: 2026-11-06T16:01:27.051Z
+published: 2026-11-06T16:01:27.051Z
 tags:
   - Latgale
   - fails/muiža

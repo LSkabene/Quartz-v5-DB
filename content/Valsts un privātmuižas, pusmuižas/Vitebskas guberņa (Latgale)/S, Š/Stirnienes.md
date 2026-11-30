@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Stirnienas
 created: 2026-07-18T04:53:22.568Z
-modified: 2026-10-04T13:23:51.876Z
-published: 2026-10-04T13:23:51.876Z
+modified: 2026-11-01T15:41:47.963Z
+published: 2026-11-01T15:41:47.963Z
 tags:
   - Latgale
   - fails/muiža

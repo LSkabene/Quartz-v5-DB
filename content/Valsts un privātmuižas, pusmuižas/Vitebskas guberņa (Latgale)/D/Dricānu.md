@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Dricēnu
 created: 2026-07-17T16:34:16.709Z
-modified: 2026-10-04T13:23:50.348Z
-published: 2026-10-04T13:23:50.348Z
+modified: 2026-11-01T15:41:46.903Z
+published: 2026-11-01T15:41:46.903Z
 tags:
   - Latgale
   - fails/muiža

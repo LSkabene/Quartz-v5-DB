@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-30T17:47:11.687Z
-modified: 2026-10-04T13:23:50.969Z
-published: 2026-10-04T13:23:50.969Z
+modified: 2026-11-01T15:41:47.533Z
+published: 2026-11-01T15:41:47.533Z
 tags:
   - veids/privātmuiža
   - veids_vēsturiski/pusmuiža

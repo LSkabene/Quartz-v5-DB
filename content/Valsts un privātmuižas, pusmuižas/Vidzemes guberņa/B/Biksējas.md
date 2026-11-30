@@ -2,9 +2,10 @@
 publish: true
 aliases:
   - Biksejas
+  - Wilckenpahlen
 created: 2026-04-11T07:03:31.133Z
-modified: 2026-10-04T13:23:42.333Z
-published: 2026-10-04T13:23:42.333Z
+modified: 2026-11-01T15:41:45.052Z
+published: 2026-11-01T15:41:45.052Z
 tags:
   - veids/privātmuiža
   - places
@@ -32,3 +33,10 @@ coordinates:
 map_color:
 map_icon:
 ---
+
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                                       | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------------------------------------- | ---------------------- |
+| 1816. | [[Kēniga, dzim. Štrauha, Anna Elizabete\|Anna Elizabete Kēniga, dzim. Štrauha]] | 3                      |
+[^1]: LVVA 6810\_1\_52

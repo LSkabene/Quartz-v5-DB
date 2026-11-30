@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Pušmucavas
 created: 2026-08-01T15:15:16.886Z
-modified: 2026-10-04T13:23:51.547Z
-published: 2026-10-04T13:23:51.547Z
+modified: 2026-11-01T15:41:47.831Z
+published: 2026-11-01T15:41:47.831Z
 tags:
   - Latgale
   - fails/muiža

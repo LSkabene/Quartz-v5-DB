@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-08-01T15:36:01.074Z
-modified: 2026-10-04T13:23:51.451Z
-published: 2026-10-04T13:23:51.451Z
+modified: 2026-11-01T15:41:47.806Z
+published: 2026-11-01T15:41:47.806Z
 tags:
   - veids/folvarks
   - Latgale

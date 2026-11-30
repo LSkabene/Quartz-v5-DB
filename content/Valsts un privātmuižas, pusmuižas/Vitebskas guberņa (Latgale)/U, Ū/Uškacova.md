@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-08-01T15:39:00.230Z
-modified: 2026-10-04T13:23:52.036Z
-published: 2026-10-04T13:23:52.036Z
+modified: 2026-11-01T15:41:48.030Z
+published: 2026-11-01T15:41:48.030Z
 tags:
   - Latgale
   - fails/muiža

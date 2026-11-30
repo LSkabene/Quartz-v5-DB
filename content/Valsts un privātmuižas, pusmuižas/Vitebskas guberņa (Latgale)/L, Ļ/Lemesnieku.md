@@ -1,13 +1,13 @@
 ---
 publish: true
-created: 2026-07-30T17:35:10.858Z
-modified: 2026-10-04T13:23:51.022Z
-published: 2026-10-04T13:23:51.022Z
+created: 2026-11-06T16:10:37.541Z
+modified: 2026-11-06T16:11:38.066Z
+published: 2026-11-06T16:11:38.066Z
 tags:
   - Latgale
-  - fails/muiža
-veids:
-nosaukums_lv: Mariampoles
+  - veids/pusmuiža
+veids: Pusmuiža
+nosaukums_lv: Lemesnieku
 nosaukums_ger:
 nosaukums_rus:
 nosaukums_est:
@@ -16,10 +16,10 @@ nosaukums_pol:
 nosaukums_swe:
 aliases: []
 guberna: Vitebskas
-aprinkis_imperija:
+aprinkis_imperija: Daugavpils
 draudzes_novads:
-aprinkis_LV: Ludzas apriņķis
-pagasts: Ciblas pagasts
+aprinkis_LV:
+pagasts:
 veids_vesturiski:
 parent_manor:
 half_manors:

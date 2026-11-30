@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Ļucmuiža
 created: 2026-07-30T17:38:00.614Z
-modified: 2026-10-04T13:23:50.934Z
-published: 2026-10-04T13:23:50.934Z
+modified: 2026-11-01T15:41:47.468Z
+published: 2026-11-01T15:41:47.468Z
 tags:
   - Latgale
   - fails/muiža

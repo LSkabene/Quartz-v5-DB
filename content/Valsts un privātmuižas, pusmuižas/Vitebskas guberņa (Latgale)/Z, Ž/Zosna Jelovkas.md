@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Zosnas
 created: 2026-07-17T16:55:56.322Z
-modified: 2026-10-04T13:23:52.361Z
-published: 2026-10-04T13:23:52.361Z
+modified: 2026-11-01T15:41:48.147Z
+published: 2026-11-01T15:41:48.147Z
 tags:
   - Latgale
   - fails/muiža

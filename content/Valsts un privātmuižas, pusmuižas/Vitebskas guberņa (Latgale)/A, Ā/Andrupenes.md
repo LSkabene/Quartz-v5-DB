@@ -4,8 +4,8 @@ aliases:
   - Ondrupine
   - Andrepna
 created: 2026-07-17T15:31:30.321Z
-modified: 2026-10-04T13:23:49.928Z
-published: 2026-10-04T13:23:49.928Z
+modified: 2026-11-01T15:41:46.595Z
+published: 2026-11-01T15:41:46.595Z
 tags:
   - Latgale
   - fails/muiža

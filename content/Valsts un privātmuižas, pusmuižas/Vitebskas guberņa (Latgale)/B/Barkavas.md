@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Borkavas
 created: 2026-07-17T15:56:34.032Z
-modified: 2026-10-04T13:23:50.121Z
-published: 2026-10-04T13:23:50.121Z
+modified: 2026-11-01T15:41:46.742Z
+published: 2026-11-01T15:41:46.742Z
 tags:
   - Latgale
   - fails/muiža

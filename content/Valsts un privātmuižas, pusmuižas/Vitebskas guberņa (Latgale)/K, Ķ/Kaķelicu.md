@@ -1,25 +1,26 @@
 ---
 publish: true
-created: 2026-07-17T17:20:28.994Z
-modified: 2026-10-04T13:23:50.613Z
-published: 2026-10-04T13:23:50.613Z
+aliases:
+  - Kaķalīči
+created: 2026-11-06T16:06:17.123Z
+modified: 2026-11-06T16:09:38.294Z
+published: 2026-11-06T16:09:38.294Z
 tags:
   - Latgale
-  - fails/muiža
-veids:
-nosaukums_lv: Ignatovas
+  - veids/pusmuiža
+veids: Pusmuiža
+nosaukums_lv: Kaķelicu
 nosaukums_ger:
 nosaukums_rus:
 nosaukums_est:
 nosaukums_lt:
 nosaukums_pol:
 nosaukums_swe:
-aliases: []
 guberna: Vitebskas
-aprinkis_imperija:
+aprinkis_imperija: Daugavpils
 draudzes_novads:
-aprinkis_LV: Rēzeknes apriņķis
-pagasts: Rēznas pagasts
+aprinkis_LV:
+pagasts:
 veids_vesturiski:
 parent_manor:
 half_manors:

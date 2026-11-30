@@ -1,13 +1,13 @@
 ---
 publish: true
-created: 2026-07-17T15:55:35.060Z
-modified: 2026-10-04T13:23:50.212Z
-published: 2026-10-04T13:23:50.212Z
+created: 2026-07-30T17:35:10.858Z
+modified: 2026-11-01T15:45:45.487Z
+published: 2026-11-01T15:45:45.487Z
 tags:
   - Latgale
   - fails/muiža
 veids:
-nosaukums_lv: Borovkas
+nosaukums_lv: Mariampoles
 nosaukums_ger:
 nosaukums_rus:
 nosaukums_est:
@@ -18,8 +18,8 @@ aliases: []
 guberna: Vitebskas
 aprinkis_imperija:
 draudzes_novads:
-aprinkis_LV: Rēzeknes apriņķis
-pagasts: Atašienes pagasts
+aprinkis_LV: Ludzas apriņķis
+pagasts: Ciblas pagasts
 veids_vesturiski:
 parent_manor:
 half_manors:

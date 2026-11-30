@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Anapoles
 created: 2026-07-30T17:40:28.547Z
-modified: 2026-10-04T13:23:49.966Z
-published: 2026-10-04T13:23:49.966Z
+modified: 2026-11-01T15:41:46.613Z
+published: 2026-11-01T15:41:46.613Z
 tags:
   - Latgale
   - fails/muiža
