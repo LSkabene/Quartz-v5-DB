@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Butšauskas
 created: 2026-04-11T07:36:59.507Z
-modified: 2026-11-30T17:22:50.107Z
-published: 2026-11-30T17:22:50.107Z
+modified: 2026-12-01T18:44:50.478Z
+published: 2026-12-01T18:44:50.478Z
 tags:
   - veids/privātmuiža
   - Vidzeme

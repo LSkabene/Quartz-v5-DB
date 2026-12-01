@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-02T17:14:16.579Z
-modified: 2026-10-21T12:07:55.613Z
-published: 2026-10-21T12:07:55.613Z
+modified: 2026-12-01T18:44:29.441Z
+published: 2026-12-01T18:44:29.441Z
 tags:
   - kārta/zemnieki
   - fails/persona

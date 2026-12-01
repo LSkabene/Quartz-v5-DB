@@ -4,8 +4,8 @@ aliases:
   - Jaunā-Muiža
   - Novoje
 created: 2026-11-06T16:12:34.107Z
-modified: 2026-11-06T16:14:45.654Z
-published: 2026-11-06T16:14:45.654Z
+modified: 2026-12-01T18:44:50.914Z
+published: 2026-12-01T18:44:50.914Z
 tags:
   - Latgale
   - veids/pusmuiža

@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Darsen mit Brunshof
 created: 2026-11-30T16:04:41.825Z
-modified: 2026-11-30T17:20:51.633Z
-published: 2026-11-30T17:20:51.633Z
+modified: 2026-12-01T18:44:50.425Z
+published: 2026-12-01T18:44:50.425Z
 tags:
   - Vidzeme
 veids:

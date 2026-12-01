@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Kalups
 created: 2026-11-01T15:36:44.327Z
-modified: 2026-11-06T15:48:04.554Z
-published: 2026-11-06T15:48:04.554Z
+modified: 2026-12-01T18:44:50.961Z
+published: 2026-12-01T18:44:50.961Z
 tags:
   - Latgale
   - veids/pusmuiža

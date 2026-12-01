@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-06T15:55:49.903Z
-modified: 2026-11-06T15:57:42.923Z
-published: 2026-11-06T15:57:42.923Z
+modified: 2026-12-01T18:44:50.931Z
+published: 2026-12-01T18:44:50.931Z
 tags:
   - veids/pusmuiža
   - Latgale

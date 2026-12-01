@@ -4,8 +4,8 @@ aliases:
   - Carj-Grad
   - Jersiki
 created: 2026-11-06T16:01:26.904Z
-modified: 2026-11-06T16:04:54.219Z
-published: 2026-11-06T16:04:54.219Z
+modified: 2026-12-01T18:44:50.783Z
+published: 2026-12-01T18:44:50.783Z
 tags:
   - Latgale
   - veids/pusmuiža

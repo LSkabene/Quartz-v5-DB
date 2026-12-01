@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-06T15:49:37.439Z
-modified: 2026-11-06T15:50:52.135Z
-published: 2026-11-06T15:50:52.135Z
+modified: 2026-12-01T18:44:51.129Z
+published: 2026-12-01T18:44:51.129Z
 tags:
   - Latgale
 veids: Pusmuiža

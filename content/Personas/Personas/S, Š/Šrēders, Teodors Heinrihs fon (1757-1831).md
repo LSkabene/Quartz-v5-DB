@@ -4,8 +4,8 @@ aliases:
   - Theodor Heinrich von Schröder
   - Teodors Heinrihs fon Šrēders
 created: 2026-11-30T17:06:08.641Z
-modified: 2026-11-30T17:10:45.110Z
-published: 2026-11-30T17:10:45.110Z
+modified: 2026-12-01T18:44:29.732Z
+published: 2026-12-01T18:44:29.732Z
 tags:
   - dzimta/Šrēderi
 person_id:

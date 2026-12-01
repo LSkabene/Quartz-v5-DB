@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Verpochovščizna
 created: 2026-11-06T15:57:42.789Z
-modified: 2026-11-06T16:04:03.745Z
-published: 2026-11-06T16:04:03.745Z
+modified: 2026-12-01T18:44:51.144Z
+published: 2026-12-01T18:44:51.144Z
 tags:
   - Latgale
   - veids/pusmuiža

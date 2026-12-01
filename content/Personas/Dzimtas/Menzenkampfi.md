@@ -4,8 +4,8 @@ aliases:
   - Mensenkampf
   - Мензенкампфы
 created: 2026-10-03T10:30:36.482Z
-modified: 2026-10-23T13:23:32.199Z
-published: 2026-10-23T13:23:32.199Z
+modified: 2026-12-01T18:44:29.290Z
+published: 2026-12-01T18:44:29.290Z
 tags:
   - fails/dzimta
 ---

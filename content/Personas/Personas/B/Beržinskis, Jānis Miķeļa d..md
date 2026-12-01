@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-08-25T17:09:36.575Z
-modified: 2026-10-21T12:07:57.982Z
-published: 2026-10-21T12:07:57.982Z
+modified: 2026-12-01T18:44:29.495Z
+published: 2026-12-01T18:44:29.495Z
 tags:
   - fails/persona
 aliases: []

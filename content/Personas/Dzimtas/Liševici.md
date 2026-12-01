@@ -6,8 +6,8 @@ aliases:
   - Lischkawitsch
   - Лишевич
 created: 2026-09-02T16:41:48.188Z
-modified: 2026-10-23T13:23:29.790Z
-published: 2026-10-23T13:23:29.790Z
+modified: 2026-12-01T18:44:29.263Z
+published: 2026-12-01T18:44:29.263Z
 tags:
   - fails/dzimta
 ---

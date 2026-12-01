@@ -4,8 +4,8 @@ aliases:
   - Osoto Maloje
   - Druķi
 created: 2026-11-06T16:14:52.849Z
-modified: 2026-11-06T16:15:59.188Z
-published: 2026-11-06T16:15:59.188Z
+modified: 2026-12-01T18:44:51.076Z
+published: 2026-12-01T18:44:51.076Z
 tags:
   - Latgale
   - veids/pusmuiža

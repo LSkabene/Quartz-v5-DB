@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Kaķalīči
 created: 2026-11-06T16:06:17.123Z
-modified: 2026-11-06T16:09:38.294Z
-published: 2026-11-06T16:09:38.294Z
+modified: 2026-12-01T18:44:51.000Z
+published: 2026-12-01T18:44:51.000Z
 tags:
   - Latgale
   - veids/pusmuiža

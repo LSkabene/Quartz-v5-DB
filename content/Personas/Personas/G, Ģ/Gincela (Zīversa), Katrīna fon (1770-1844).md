@@ -5,8 +5,8 @@ aliases:
   - Catharina von Günzel
   - Catharina von Günzel geb. von Sievers
 created: 2026-10-23T15:46:25.005Z
-modified: 2026-10-23T15:49:28.659Z
-published: 2026-10-23T15:49:28.659Z
+modified: 2026-12-01T18:44:29.577Z
+published: 2026-12-01T18:44:29.577Z
 tags:
   - dzimta/Ginceli
 person_id:

@@ -4,8 +4,8 @@ aliases:
   - Jaunie
   - Novoje
 created: 2026-11-06T16:11:37.948Z
-modified: 2026-11-06T16:14:52.986Z
-published: 2026-11-06T16:14:52.986Z
+modified: 2026-12-01T18:44:50.904Z
+published: 2026-12-01T18:44:50.904Z
 tags:
   - veids/pusmuiža
   - Latgale

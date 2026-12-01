@@ -4,8 +4,8 @@ aliases:
   - Madonas
   - Mohdohn
 created: 2026-04-11T07:16:39.461Z
-modified: 2026-11-30T15:25:51.708Z
-published: 2026-11-30T15:25:51.708Z
+modified: 2026-12-01T18:44:50.181Z
+published: 2026-12-01T18:44:50.181Z
 tags:
   - veids/privātmuiža
   - Vidzeme

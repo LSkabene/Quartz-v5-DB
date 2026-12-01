@@ -4,8 +4,8 @@ aliases:
   - Ceumern
   - Цеймерн
 created: 2026-11-30T16:21:07.800Z
-modified: 2026-11-30T16:22:44.965Z
-published: 2026-11-30T16:22:44.965Z
+modified: 2026-12-01T18:44:29.179Z
+published: 2026-12-01T18:44:29.179Z
 tags:
   - fails/dzimta
 ---

@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Bundenbrokas
 created: 2026-04-11T07:37:50.001Z
-modified: 2026-11-30T17:23:57.355Z
-published: 2026-11-30T17:23:57.355Z
+modified: 2026-12-01T18:44:50.436Z
+published: 2026-12-01T18:44:50.436Z
 tags:
   - places
   - veids/privātmuiža

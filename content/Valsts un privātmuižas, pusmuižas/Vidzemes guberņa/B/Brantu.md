@@ -4,8 +4,8 @@ aliases:
   - Brantes
   - Branta
 created: 2026-04-11T07:26:39.881Z
-modified: 2026-12-01T18:20:22.814Z
-published: 2026-12-01T18:20:22.814Z
+modified: 2026-12-01T18:44:50.348Z
+published: 2026-12-01T18:44:50.348Z
 tags:
   - veids/privātmuiža
   - places

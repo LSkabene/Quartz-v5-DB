@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Jezefovo
 created: 2026-11-01T15:36:44.327Z
-modified: 2026-11-06T15:51:54.302Z
-published: 2026-11-06T15:51:54.302Z
+modified: 2026-12-01T18:44:50.948Z
+published: 2026-12-01T18:44:50.948Z
 veids: Privātmuiža
 nosaukums_lv: Jezupovas
 nosaukums_ger:

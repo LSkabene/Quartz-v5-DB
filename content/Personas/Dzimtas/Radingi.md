@@ -5,8 +5,8 @@ aliases:
   - Radingh
   - Радинг
 created: 2026-11-30T16:15:56.741Z
-modified: 2026-11-30T16:24:20.445Z
-published: 2026-11-30T16:24:20.445Z
+modified: 2026-12-01T18:44:29.328Z
+published: 2026-12-01T18:44:29.328Z
 tags: []
 ---
 

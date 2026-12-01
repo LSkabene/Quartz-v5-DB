@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-08-25T17:21:22.290Z
-modified: 2026-10-21T12:07:58.946Z
-published: 2026-10-21T12:07:58.946Z
+modified: 2026-12-01T18:44:29.517Z
+published: 2026-12-01T18:44:29.517Z
 tags:
   - dzimta/Blūmeni
   - kārta/muižnieki

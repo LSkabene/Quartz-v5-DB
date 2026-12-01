@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Borishof
 created: 2026-04-11T07:44:56.297Z
-modified: 2026-11-30T17:29:00.545Z
-published: 2026-11-30T17:29:00.545Z
+modified: 2026-12-01T18:44:50.460Z
+published: 2026-12-01T18:44:50.460Z
 tags:
   - veids/privātmuiža
   - places

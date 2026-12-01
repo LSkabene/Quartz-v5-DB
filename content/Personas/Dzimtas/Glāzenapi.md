@@ -7,8 +7,8 @@ aliases:
   - Glasenap
   - Glazenapi
 created: 2026-10-30T15:55:42.190Z
-modified: 2026-10-30T15:59:28.718Z
-published: 2026-10-30T15:59:28.718Z
+modified: 2026-12-01T18:44:29.197Z
+published: 2026-12-01T18:44:29.197Z
 tags: []
 ---
 

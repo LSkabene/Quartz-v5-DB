@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Kreusch
 created: 2026-10-23T10:29:36.270Z
-modified: 2026-10-23T13:23:19.633Z
-published: 2026-10-23T13:23:19.633Z
+modified: 2026-12-01T18:44:29.241Z
+published: 2026-12-01T18:44:29.241Z
 tags: []
 ---
 

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-06T15:22:27.077Z
-modified: 2026-11-06T15:41:03.328Z
-published: 2026-11-06T15:41:03.328Z
+modified: 2026-12-01T18:44:51.192Z
+published: 2026-12-01T18:44:51.192Z
 tags:
   - Latgale
   - Daugavpils

@@ -4,8 +4,8 @@ aliases:
   - Cempes
   - Cempe
 created: 2026-04-13T16:26:51.113Z
-modified: 2026-12-01T17:56:13.844Z
-published: 2026-12-01T17:56:13.844Z
+modified: 2026-12-01T18:44:50.506Z
+published: 2026-12-01T18:44:50.506Z
 tags:
   - places
   - veids/privātmuiža

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-01T15:36:44.327Z
-modified: 2026-11-06T14:55:44.313Z
-published: 2026-11-06T14:55:44.313Z
+modified: 2026-12-01T18:44:50.863Z
+published: 2026-12-01T18:44:50.863Z
 tags:
   - Latgale
 veids: ""

@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Mazā Svētes
 created: 2026-08-20T16:09:06.853Z
-modified: 2026-12-01T18:19:35.366Z
-published: 2026-12-01T18:19:35.366Z
+modified: 2026-12-01T18:44:49.997Z
+published: 2026-12-01T18:44:49.997Z
 tags:
   - veids/kroņa_muiža
   - Kurzeme

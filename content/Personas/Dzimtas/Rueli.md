@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Ruehl
 created: 2026-10-23T10:15:44.541Z
-modified: 2026-10-23T13:20:55.874Z
-published: 2026-10-23T13:20:55.874Z
+modified: 2026-12-01T18:44:29.355Z
+published: 2026-12-01T18:44:29.355Z
 tags: []
 ---
 

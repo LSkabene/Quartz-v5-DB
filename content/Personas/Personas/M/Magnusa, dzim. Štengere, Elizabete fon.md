@@ -4,8 +4,8 @@ aliases:
   - Elizabete fon Magnusa, dzim. Štengere
   - Elisab. von Magnus geb. Stenger
 created: 2026-10-30T16:14:13.616Z
-modified: 2026-10-30T16:15:45.305Z
-published: 2026-10-30T16:15:45.305Z
+modified: 2026-12-01T18:44:29.642Z
+published: 2026-12-01T18:44:29.642Z
 tags:
   - dzimta/Magnusi
 person_id:

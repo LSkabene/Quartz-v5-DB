@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Ninigal
 created: 2026-04-13T16:28:13.350Z
-modified: 2026-12-01T18:06:16.186Z
-published: 2026-12-01T18:06:16.186Z
+modified: 2026-12-01T18:44:50.527Z
+published: 2026-12-01T18:44:50.527Z
 tags:
   - places
   - veids/privātmuiža

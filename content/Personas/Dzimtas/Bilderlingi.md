@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Bildringi
 created: 2026-09-02T16:18:43.995Z
-modified: 2026-10-23T13:17:08.482Z
-published: 2026-10-23T13:17:08.482Z
+modified: 2026-12-01T18:44:29.145Z
+published: 2026-12-01T18:44:29.145Z
 tags:
   - fails/dzimta
 ---

@@ -6,8 +6,8 @@ aliases:
   - Ahaken
   - Aahacken
 created: 2026-09-07T15:18:29.622Z
-modified: 2026-11-30T16:03:24.646Z
-published: 2026-11-30T16:03:24.646Z
+modified: 2026-12-01T18:44:50.319Z
+published: 2026-12-01T18:44:50.319Z
 tags:
   - teritorija/rīgas-patrimoniālais
   - Vidzeme

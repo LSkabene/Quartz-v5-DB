@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-11T07:19:52.185Z
-modified: 2026-11-30T15:36:47.413Z
-published: 2026-11-30T15:36:47.413Z
+modified: 2026-12-01T18:44:50.209Z
+published: 2026-12-01T18:44:50.209Z
 tags:
   - Vidzeme
   - fails/muiža

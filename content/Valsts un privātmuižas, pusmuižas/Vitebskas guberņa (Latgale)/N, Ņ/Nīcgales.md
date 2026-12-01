@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Nīcgalis
 created: 2026-11-01T15:36:44.327Z
-modified: 2026-11-06T15:49:37.591Z
-published: 2026-11-06T15:49:37.591Z
+modified: 2026-12-01T18:44:51.066Z
+published: 2026-12-01T18:44:51.066Z
 tags:
   - Latgale
 veids: Privātmuiža

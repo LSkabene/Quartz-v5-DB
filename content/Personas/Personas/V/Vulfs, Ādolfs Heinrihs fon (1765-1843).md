@@ -4,8 +4,8 @@ aliases:
   - Ādolfs fon Vulfs
   - Ādolfs Heinrihs fon Vulfs
 created: 2026-10-21T12:16:24.360Z
-modified: 2026-10-23T08:41:36.736Z
-published: 2026-10-23T08:41:36.736Z
+modified: 2026-12-01T18:44:29.778Z
+published: 2026-12-01T18:44:29.778Z
 tags:
   - dzimta/Vulfi
   - kārta/muižnieki

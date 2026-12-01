@@ -4,8 +4,8 @@ aliases:
   - Kārļamuiža
   - Carlsruhe
 created: 2026-12-01T18:15:37.540Z
-modified: 2026-12-01T18:22:40.397Z
-published: 2026-12-01T18:22:40.397Z
+modified: 2026-12-01T18:44:50.661Z
+published: 2026-12-01T18:44:50.661Z
 tags:
   - veids/privātmuiža
   - veids_vēsturiski/pusmuiža

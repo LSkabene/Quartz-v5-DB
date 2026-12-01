@@ -4,8 +4,8 @@ aliases:
   - Günzel
   - Гюнцель
 created: 2026-10-23T15:50:00.019Z
-modified: 2026-10-23T15:52:10.533Z
-published: 2026-10-23T15:52:10.533Z
+modified: 2026-12-01T18:44:29.187Z
+published: 2026-12-01T18:44:29.187Z
 tags: []
 ---
 

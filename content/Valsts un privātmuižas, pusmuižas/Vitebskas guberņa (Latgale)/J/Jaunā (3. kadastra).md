@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Novoje
 created: 2026-11-06T16:13:21.670Z
-modified: 2026-11-06T16:14:39.795Z
-published: 2026-11-06T16:14:39.795Z
+modified: 2026-12-01T18:44:50.922Z
+published: 2026-12-01T18:44:50.922Z
 tags:
   - Latgale
   - veids/pusmuiža

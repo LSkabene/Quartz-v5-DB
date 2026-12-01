@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Ķirups
 created: 2026-11-06T15:44:20.624Z
-modified: 2026-11-06T15:47:16.165Z
-published: 2026-11-06T15:47:16.165Z
+modified: 2026-12-01T18:44:51.015Z
+published: 2026-12-01T18:44:51.015Z
 tags:
   - Latgale
   - veids/pusmuiža

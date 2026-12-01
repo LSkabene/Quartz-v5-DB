@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-10-23T13:21:54.006Z
-modified: 2026-10-23T13:22:22.648Z
-published: 2026-10-23T13:22:22.648Z
+modified: 2026-12-01T18:44:29.671Z
+published: 2026-12-01T18:44:29.671Z
 tags:
   - dzimta/Nothelferi
 aliases: []

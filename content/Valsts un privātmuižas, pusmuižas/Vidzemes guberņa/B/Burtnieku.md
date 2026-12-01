@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Burtneck
 created: 2026-04-11T07:45:42.901Z
-modified: 2026-12-01T17:44:24.709Z
-published: 2026-12-01T17:44:24.709Z
+modified: 2026-12-01T18:44:50.471Z
+published: 2026-12-01T18:44:50.471Z
 tags:
   - places
   - veids/privātmuiža

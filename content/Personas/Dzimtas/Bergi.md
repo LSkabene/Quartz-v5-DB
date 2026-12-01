@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Berg
 created: 2026-11-30T17:25:09.019Z
-modified: 2026-11-30T17:25:59.431Z
-published: 2026-11-30T17:25:59.431Z
+modified: 2026-12-01T18:44:29.133Z
+published: 2026-12-01T18:44:29.133Z
 tags: []
 ---
 

@@ -6,8 +6,8 @@ aliases:
   - Dāla
   - Haltermanns Höfchen
 created: 2026-09-07T15:18:29.622Z
-modified: 2026-11-30T15:18:41.941Z
-published: 2026-11-30T15:18:41.941Z
+modified: 2026-12-01T18:44:50.132Z
+published: 2026-12-01T18:44:50.132Z
 tags:
   - teritorija/rīgas-patrimoniālais
   - Vidzeme

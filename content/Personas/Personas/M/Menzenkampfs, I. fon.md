@@ -4,8 +4,8 @@ aliases:
   - I. fon Menzenkampfs
   - I. von Mensenkampf
 created: 2026-10-03T10:27:41.416Z
-modified: 2026-10-21T12:08:31.149Z
-published: 2026-10-21T12:08:31.149Z
+modified: 2026-12-01T18:44:29.651Z
+published: 2026-12-01T18:44:29.651Z
 tags:
   - dzimta/Menzenkampfi
   - fails/persona

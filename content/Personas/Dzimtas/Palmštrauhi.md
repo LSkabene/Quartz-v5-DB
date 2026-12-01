@@ -4,8 +4,8 @@ aliases:
   - Palmstrauch
   - Palmstruch
 created: 2026-11-30T16:57:07.812Z
-modified: 2026-11-30T16:59:18.772Z
-published: 2026-11-30T16:59:18.772Z
+modified: 2026-12-01T18:44:29.317Z
+published: 2026-12-01T18:44:29.317Z
 tags: []
 ---
 

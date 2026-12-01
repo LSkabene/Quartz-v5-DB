@@ -4,8 +4,8 @@ aliases:
   - Johans Gotlībs fon Vulfs
   - Johann Gottlieb von Wulff
 created: 2026-11-30T15:26:50.620Z
-modified: 2026-11-30T15:30:09.000Z
-published: 2026-11-30T15:30:09.000Z
+modified: 2026-12-01T18:44:29.762Z
+published: 2026-12-01T18:44:29.762Z
 tags:
   - tituls/brīvkungs
   - amats/landrāts

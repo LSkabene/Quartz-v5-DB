@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Podzvinka
 created: 2026-11-06T16:15:59.064Z
-modified: 2026-11-30T07:36:02.709Z
-published: 2026-11-30T07:36:02.709Z
+modified: 2026-12-01T18:44:51.086Z
+published: 2026-12-01T18:44:51.086Z
 tags:
   - Latgale
   - veids/pusmuiža

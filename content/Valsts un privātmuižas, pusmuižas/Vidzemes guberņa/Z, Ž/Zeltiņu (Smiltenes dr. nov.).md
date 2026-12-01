@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-01T17:59:30.955Z
-modified: 2026-12-01T18:02:40.806Z
-published: 2026-12-01T18:02:40.806Z
+modified: 2026-12-01T18:44:50.742Z
+published: 2026-12-01T18:44:50.742Z
 tags:
   - Vidzeme
 veids: Privātmuiža

@@ -4,8 +4,8 @@ aliases:
   - Fistelen
   - Fistehl
 created: 2026-04-02T15:39:49.903Z
-modified: 2026-11-01T15:42:37.365Z
-published: 2026-11-01T15:42:37.365Z
+modified: 2026-12-01T18:44:50.061Z
+published: 2026-12-01T18:44:50.061Z
 tags:
   - veids/privātmuiža
   - places

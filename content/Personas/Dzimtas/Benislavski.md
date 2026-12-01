@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Benislavsku
 created: 2026-08-18T06:13:49.340Z
-modified: 2026-10-23T13:22:59.048Z
-published: 2026-10-23T13:22:59.048Z
+modified: 2026-12-01T18:44:29.122Z
+published: 2026-12-01T18:44:29.122Z
 tags:
   - fails/dzimta
 ---

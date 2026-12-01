@@ -4,8 +4,8 @@ aliases:
   - Cirstes
   - Zirstenhoff
 created: 2026-04-13T16:32:07.067Z
-modified: 2026-12-01T18:32:13.673Z
-published: 2026-12-01T18:32:13.673Z
+modified: 2026-12-01T18:44:50.520Z
+published: 2026-12-01T18:44:50.520Z
 tags:
   - places
   - veids/privātmuiža

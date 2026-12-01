@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Wulff
 created: 2026-10-21T12:18:04.002Z
-modified: 2026-10-23T13:20:32.085Z
-published: 2026-10-23T13:20:32.085Z
+modified: 2026-12-01T18:44:29.384Z
+published: 2026-12-01T18:44:29.384Z
 tags:
   - fails/dzimta
 ---

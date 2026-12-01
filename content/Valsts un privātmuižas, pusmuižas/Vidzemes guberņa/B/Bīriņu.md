@@ -4,8 +4,8 @@ aliases:
   - Kolzen
   - Colzen
 created: 2026-04-11T07:08:39.139Z
-modified: 2026-11-30T15:19:04.550Z
-published: 2026-11-30T15:19:04.550Z
+modified: 2026-12-01T18:44:50.494Z
+published: 2026-12-01T18:44:50.494Z
 tags:
   - places
   - veids/privātmuiža

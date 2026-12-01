@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Magnus
 created: 2026-10-30T15:57:56.869Z
-modified: 2026-10-30T15:58:28.651Z
-published: 2026-10-30T15:58:28.651Z
+modified: 2026-12-01T18:44:29.280Z
+published: 2026-12-01T18:44:29.280Z
 tags: []
 ---
 

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-08-25T16:42:56.690Z
-modified: 2026-10-21T12:07:54.840Z
-published: 2026-10-21T12:07:54.840Z
+modified: 2026-12-01T18:44:29.405Z
+published: 2026-12-01T18:44:29.405Z
 tags:
   - dzimta/Arnoldi
   - fails/persona

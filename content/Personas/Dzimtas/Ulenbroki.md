@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-22T14:44:46.102Z
-modified: 2026-10-23T13:20:49.033Z
-published: 2026-10-23T13:20:49.033Z
+modified: 2026-12-01T18:44:29.376Z
+published: 2026-12-01T18:44:29.376Z
 tags:
   - fails/dzimta
 aliases: []

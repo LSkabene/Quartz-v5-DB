@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Transehe
 created: 2026-10-03T10:49:27.708Z
-modified: 2026-10-23T13:20:52.164Z
-published: 2026-10-23T13:20:52.164Z
+modified: 2026-12-01T18:44:29.366Z
+published: 2026-12-01T18:44:29.366Z
 tags:
   - fails/dzimta
 ---

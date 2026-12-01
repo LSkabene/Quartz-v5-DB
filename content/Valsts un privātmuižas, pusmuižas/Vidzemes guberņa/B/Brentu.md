@@ -4,8 +4,8 @@ aliases:
   - Brentes
   - Kockenberg
 created: 2026-04-11T07:29:22.285Z
-modified: 2026-11-30T17:02:25.025Z
-published: 2026-11-30T17:02:25.025Z
+modified: 2026-12-01T18:44:50.370Z
+published: 2026-12-01T18:44:50.370Z
 tags:
   - veids/privātmuiža
   - places

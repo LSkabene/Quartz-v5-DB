@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Neuendahl
 created: 2026-10-30T16:18:41.044Z
-modified: 2026-10-30T16:19:17.088Z
-published: 2026-10-30T16:19:17.088Z
+modified: 2026-12-01T18:44:29.299Z
+published: 2026-12-01T18:44:29.299Z
 tags: []
 ---
 

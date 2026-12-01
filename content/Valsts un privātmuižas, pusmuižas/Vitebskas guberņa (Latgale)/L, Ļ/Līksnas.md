@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Liksnas
 created: 2026-11-01T15:36:44.327Z
-modified: 2026-11-06T15:44:20.814Z
-published: 2026-11-06T15:44:20.814Z
+modified: 2026-12-01T18:44:51.037Z
+published: 2026-12-01T18:44:51.037Z
 veids: Privātmuiža
 nosaukums_lv: Līksnas
 nosaukums_ger:

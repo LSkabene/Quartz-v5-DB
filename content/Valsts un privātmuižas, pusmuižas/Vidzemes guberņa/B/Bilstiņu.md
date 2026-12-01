@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Bielsteinshof
 created: 2026-04-11T07:06:02.544Z
-modified: 2026-11-30T15:18:01.584Z
-published: 2026-11-30T15:18:01.584Z
+modified: 2026-12-01T18:44:50.170Z
+published: 2026-12-01T18:44:50.170Z
 tags:
   - veids/privātmuiža
   - places

@@ -4,8 +4,8 @@ aliases:
   - Schröder
   - Schroeder
 created: 2026-11-30T17:07:42.791Z
-modified: 2026-11-30T17:10:17.233Z
-published: 2026-11-30T17:10:17.233Z
+modified: 2026-12-01T18:44:29.397Z
+published: 2026-12-01T18:44:29.397Z
 tags: []
 ---
 

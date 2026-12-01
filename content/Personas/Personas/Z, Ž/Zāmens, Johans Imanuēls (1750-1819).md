@@ -4,8 +4,8 @@ aliases:
   - Joseph Immanuel Sahmen
   - Johans Imanuēls Zāmens
 created: 2026-10-23T10:21:42.762Z
-modified: 2026-10-23T10:24:46.240Z
-published: 2026-10-23T10:24:46.240Z
+modified: 2026-12-01T18:44:29.799Z
+published: 2026-12-01T18:44:29.799Z
 tags:
   - amats/mācītājs
 person_id:

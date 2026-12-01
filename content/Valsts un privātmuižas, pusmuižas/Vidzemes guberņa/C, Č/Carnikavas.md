@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Meņģeles
 created: 2026-04-13T16:26:06.734Z
-modified: 2026-12-01T17:48:16.241Z
-published: 2026-12-01T17:48:16.241Z
+modified: 2026-12-01T18:44:50.503Z
+published: 2026-12-01T18:44:50.503Z
 tags:
   - veids/privātmuiža
   - Vidzeme

@@ -4,8 +4,8 @@ aliases:
   - Blusu
   - Blussen
 created: 2026-04-11T07:21:10.627Z
-modified: 2026-11-30T15:45:20.749Z
-published: 2026-11-30T15:45:20.749Z
+modified: 2026-12-01T18:44:50.236Z
+published: 2026-12-01T18:44:50.236Z
 tags:
   - veids/privātmuiža
   - places

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-23T15:44:38.978Z
-modified: 2026-11-30T15:36:24.613Z
-published: 2026-11-30T15:36:24.613Z
+modified: 2026-12-01T18:44:50.219Z
+published: 2026-12-01T18:44:50.219Z
 tags:
   - veids_vēsturiski/publiskā
   - veids_vēsturiski/publiskā_pēc_Hūna

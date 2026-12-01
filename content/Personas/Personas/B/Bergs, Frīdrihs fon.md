@@ -4,8 +4,8 @@ aliases:
   - Frīdrihs fon Bergs
   - Friedrich von Berg
 created: 2026-11-30T17:23:57.258Z
-modified: 2026-11-30T17:25:09.147Z
-published: 2026-11-30T17:25:09.147Z
+modified: 2026-12-01T18:44:29.485Z
+published: 2026-12-01T18:44:29.485Z
 tags:
   - dzimta/Bergi
 person_id:
