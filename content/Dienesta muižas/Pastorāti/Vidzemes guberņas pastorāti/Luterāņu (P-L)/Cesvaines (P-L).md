@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.882Z
-modified: 2026-10-04T13:24:22.222Z
-published: 2026-10-04T13:24:22.222Z
+modified: 2026-12-01T18:11:17.875Z
+published: 2026-12-01T18:11:17.875Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
@@ -24,6 +24,7 @@ draudzes_novads: Cesvaines
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
+  - Kronspastorat
 parent_manor:
 half_manors:
 krogi:
@@ -33,4 +34,10 @@ map_color: steelblue
 map_icon: church
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                           | Izmērs arklos (Hacken) |
+| ----- | --------------------------------------------------- | ---------------------- |
+| 1816. | Mācītājs [[Mītels, Kristiāns Vilhelms (1771-1847)]] | 1 7/8                  |
+[^1]: LVVA 6810_1_52
 

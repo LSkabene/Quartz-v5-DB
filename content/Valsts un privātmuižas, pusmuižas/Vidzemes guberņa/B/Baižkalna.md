@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-11T06:10:05.039Z
-modified: 2026-11-01T15:41:44.876Z
-published: 2026-11-01T15:41:44.876Z
+modified: 2026-12-01T18:20:28.828Z
+published: 2026-12-01T18:20:28.828Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -33,7 +33,7 @@ map_icon:
 
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-| Gads  | Īpašnieks                                     | Izmērs arklos (Hacken) |
-| ----- | --------------------------------------------- | ---------------------- |
-| 1816. | Rīgas 1. ģildes tirgotājs Bernhards Ch. Klein | 13 3/8                 |
+| Gads  | Īpašnieks                                                | Izmērs arklos (Hacken) |
+| ----- | -------------------------------------------------------- | ---------------------- |
+| 1816. | Rīgas 1. ģildes vecākais [[Kleins, Bernhards Kristiāns]] | 13 3/8                 |
 [^1]: LVVA 6810_1_52

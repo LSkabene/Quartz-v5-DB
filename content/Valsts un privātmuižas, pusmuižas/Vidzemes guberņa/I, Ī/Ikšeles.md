@@ -4,8 +4,8 @@ aliases:
   - Ikšķiles
   - Üxküllshof
 created: 2026-07-23T18:12:54.314Z
-modified: 2026-10-04T13:23:45.508Z
-published: 2026-10-04T13:23:45.508Z
+modified: 2026-12-01T18:05:37.994Z
+published: 2026-12-01T18:05:37.994Z
 tags:
   - fails/muiža
 veids: Privātmuiža
@@ -23,7 +23,9 @@ aprinkis_LV:
 pagasts:
 veids_vesturiski:
 parent_manor:
+  - "[[Cērtenes]]"
 half_manors:
+  - "[[Zeltiņu (Smiltenes dr. nov.)]]"
 krogi:
 dzirnavas:
 coordinates:
@@ -31,4 +33,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                                   | Izmērs arklos (Hacken)                                       |
+| ----- | ------------------------------------------- | ------------------------------------------------------------ |
+| 1816. | Kapteinis [[Leskens, Georgs Reinholds fon]] | 8 (Kopā ar [[Cērtenes]] un [[Zeltiņu (Smiltenes dr. nov.)]]) |
+| 1820. | Kapteinis [[Leskens, Georgs Reinholds fon]] | 7 (Kopā ar [[Cērtenes]])                                     |
+[^1]: LVVA 6810_1_52

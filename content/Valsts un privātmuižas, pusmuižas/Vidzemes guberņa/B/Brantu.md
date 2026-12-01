@@ -4,8 +4,8 @@ aliases:
   - Brantes
   - Branta
 created: 2026-04-11T07:26:39.881Z
-modified: 2026-11-30T16:19:07.941Z
-published: 2026-11-30T16:19:07.941Z
+modified: 2026-12-01T18:20:22.814Z
+published: 2026-12-01T18:20:22.814Z
 tags:
   - veids/privātmuiža
   - places
@@ -36,8 +36,8 @@ map_icon:
 
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-| Gads  | Īpašnieks                         | Izmērs arklos (Hacken) |
-| ----- | --------------------------------- | ---------------------- |
-| 1816. | 1\. ģildes tirgotājs B. Ch. Klein | 1 3/8                  |
+| Gads  | Īpašnieks                                                | Izmērs arklos (Hacken) |
+| ----- | -------------------------------------------------------- | ---------------------- |
+| 1816. | Rīgas 1. ģildes vecākais [[Kleins, Bernhards Kristiāns]] | 1 3/8                  |
 [^1]: LVVA 6810_1_52
 

@@ -4,8 +4,8 @@ aliases:
   - Cempes
   - Cempe
 created: 2026-04-13T16:26:51.113Z
-modified: 2026-10-04T13:23:43.383Z
-published: 2026-10-04T13:23:43.383Z
+modified: 2026-12-01T17:56:13.844Z
+published: 2026-12-01T17:56:13.844Z
 tags:
   - places
   - veids/privātmuiža
@@ -34,4 +34,11 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                      | Izmērs arklos (Hacken) |
+| ----- | ---------------------------------------------- | ---------------------- |
+| 1814. | Gvardes rotmistrs (GardeRittm.) grāfs Mengdens | 5                      |
+| 1820. | Grāfs Mengdens                                 | 5                      |
+[^1]: LVVA 6810_1_52
 

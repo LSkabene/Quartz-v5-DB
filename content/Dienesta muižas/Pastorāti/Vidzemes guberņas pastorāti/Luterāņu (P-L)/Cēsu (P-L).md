@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.881Z
-modified: 2026-10-04T13:24:22.243Z
-published: 2026-10-04T13:24:22.243Z
+modified: 2026-12-01T18:08:07.948Z
+published: 2026-12-01T18:08:07.948Z
 tags:
   - veids/pastorāts/luterāņu
   - veids/pastorāts
@@ -33,4 +33,9 @@ map_color: steelblue
 map_icon: church
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                                        | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------ | ---------------------- |
+| 1815. | Mācītājs [[Kerbers, Eduards Filips (1770-1850)]] | 1/2                    |
+[^1]: LVVA 6810_1_52
