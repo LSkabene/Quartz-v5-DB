@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.620Z
-modified: 2026-10-04T13:23:45.887Z
-published: 2026-10-04T13:23:45.887Z
+modified: 2026-12-03T18:04:47.799Z
+published: 2026-12-03T18:04:47.799Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -32,7 +32,7 @@ map_icon:
 ---
 
 Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 7 2/8.
-Īpašnieks: Asesors (Assesor) [[Tranzē, Eriks Johans fon|Eriks Johans fon Tranzē]].[^1]
+Īpašnieks: Asesors (Assesor) [[Tranzē-Rozeneks, Eriks Johans fon|Eriks Johans fon Tranzē]].[^1]
 
 
 [^1]: LVVA 6810_1_52

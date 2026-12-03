@@ -4,8 +4,8 @@ aliases:
   - Buku
   - Hardemoise
 created: 2026-04-11T07:42:07.587Z
-modified: 2026-12-01T18:44:50.447Z
-published: 2026-12-01T18:44:50.447Z
+modified: 2026-12-03T16:55:02.734Z
+published: 2026-12-03T16:55:02.734Z
 tags:
   - veids/privātmuiža
   - Vidzeme

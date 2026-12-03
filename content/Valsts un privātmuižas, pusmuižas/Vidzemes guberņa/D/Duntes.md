@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-13T17:13:17.357Z
-modified: 2026-10-04T13:23:44.022Z
-published: 2026-10-04T13:23:44.022Z
+modified: 2026-12-03T17:50:33.045Z
+published: 2026-12-03T17:50:33.045Z
 tags:
   - places
   - veids/privātmuiža
@@ -32,4 +32,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads | Īpašnieks                              | Izmērs arklos (Hacken) |
+| ---- | -------------------------------------- | ---------------------- |
+|      | Majora Andreasa von Reusner mantinieki | 5 1/2                  |
+[^1]: LVVA 6810_1_52
 

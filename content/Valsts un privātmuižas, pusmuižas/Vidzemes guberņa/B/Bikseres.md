@@ -4,8 +4,8 @@ aliases:
   - Libien
   - Biksēres
 created: 2026-04-11T07:04:29.942Z
-modified: 2026-12-01T18:44:50.152Z
-published: 2026-12-01T18:44:50.152Z
+modified: 2026-12-03T16:54:32.776Z
+published: 2026-12-03T16:54:32.776Z
 tags:
   - Vidzeme
   - fails/muiža
@@ -36,6 +36,6 @@ map_icon:
 
 | Gads  | Īpašnieks                                                                                    | Izmērs arklos (Hacken) |
 | ----- | -------------------------------------------------------------------------------------------- | ---------------------- |
-| 1818. | Atraitne [[Magnusa, dzim. Štengere, Elizabete fon\|Elizabete fon Magnusa, dzim. Štengere]]   | 3 4/8                  |
-| 1820. | Kolēģijas asesora sieva, [[Neijendāla, dzim. Štengere, fon\|fon Neijendāla, dzim. Štengere]] | 3 7/8                  |
+| 1818. | Atraitne [[Magnusa (Štengere), Elizabete fon\|Elizabete fon Magnusa, dzim. Štengere]]   | 3 4/8                  |
+| 1820. | Kolēģijas asesora sieva, [[Neijendāla (Štengere), fon\|fon Neijendāla, dzim. Štengere]] | 3 7/8                  |
 [^1]: LVVA 6810_1_52

@@ -1,13 +1,14 @@
 ---
 publish: true
 created: 2026-04-13T17:06:38.800Z
-modified: 2026-10-04T13:23:43.948Z
-published: 2026-10-04T13:23:43.948Z
+modified: 2026-12-03T17:46:10.247Z
+published: 2026-12-03T17:46:10.247Z
 tags:
   - veids/privātmuiža
   - places
   - Vidzeme
   - fails/muiža
+  - veids_vēsturiski/kroņa
 veids: Privātmuiža
 nosaukums_lv: Dubinskas
 nosaukums_ger: Dubinsky
@@ -15,7 +16,7 @@ nosaukums_rus:
 nosaukums_est:
 nosaukums_lt:
 nosaukums_pol:
-nosaukums_swe:
+nosaukums_swe: Dubinskyhof
 aliases: []
 guberna: Vidzemes
 aprinkis_imperija: Cēsu
@@ -32,4 +33,12 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                                                  | Izmērs arklos (Hacken) |
+| ----- | ---------------------------------------------------------- | ---------------------- |
+| 1816. | Kambarkungs [[Kampenhauzens, Hermanis Johans (1773-1836)]] | 2 1/2                  |
+[^1]: LVVA 6810_1_52
+
+
+Vairāk - [Cēsu stāstos](https://cesustasti.lv/lv/stasts/dubinska-muiza).

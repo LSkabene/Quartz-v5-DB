@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-13T17:18:19.551Z
-modified: 2026-10-04T13:23:44.060Z
-published: 2026-10-04T13:23:44.060Z
+modified: 2026-12-03T18:04:12.460Z
+published: 2026-12-03T18:04:12.460Z
 tags:
   - places
   - veids/privātmuiža
@@ -32,4 +32,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                          | Izmērs arklos (Hacken) |
+| ----- | -------------------------------------------------- | ---------------------- |
+| 1818. | Galma padomnieks [[Tranzē-Rozeneks, Karls Oto (1761-1837)]] |                        |
+[^1]: LVVA 6810_1_52
 

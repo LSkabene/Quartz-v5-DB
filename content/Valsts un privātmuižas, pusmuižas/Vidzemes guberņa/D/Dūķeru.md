@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-13T17:10:29.086Z
-modified: 2026-10-04T13:23:44.207Z
-published: 2026-10-04T13:23:44.207Z
+modified: 2026-12-03T17:46:41.351Z
+published: 2026-12-03T17:46:41.351Z
 tags:
   - veids/privātmuiža
   - places
@@ -32,4 +32,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                    | Izmērs arklos (Hacken) |
+| ----- | -------------------------------------------- | ---------------------- |
+| 1814. | Gvardes rotmistra, grāfa Mengdena mantinieki | 6 1/4                  |
+[^1]: LVVA 6810_1_52
 

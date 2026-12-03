@@ -1,19 +1,18 @@
 ---
 publish: true
 aliases:
-  - Dreylingsbuch
-created: 2026-04-13T16:52:12.591Z
-modified: 2026-10-04T13:23:43.836Z
-published: 2026-10-04T13:23:43.836Z
+  - Dreilingshof
+  - Stadtgut Dreylingsbusch
+created: 2026-09-07T15:18:29.622Z
+modified: 2026-12-03T17:33:47.071Z
+published: 2026-12-03T17:33:47.071Z
 tags:
   - teritorija/rīgas-patrimoniālais
-  - veids/privātmuiža
-  - places
-  - pārbaudīt
   - Vidzeme
+  - Rīga
   - fails/muiža
-veids: Privātmuiža
-nosaukums_lv: Dreiliņu
+veids:
+nosaukums_lv: Dreiliņi
 nosaukums_ger: Dreilingsbusch
 nosaukums_rus:
 nosaukums_est:
@@ -30,10 +29,16 @@ parent_manor:
 half_manors:
 krogi:
 dzirnavas:
-coordinates:
+coordinates: 56.928970, 24.181520
 map_color:
 map_icon:
 ---
 
+Vairāk: [ambermarks.com](https://www.ambermarks.com/_Pieminekli/IsieApraksti/Riga/Skirotava/DreilinMuiz.htm).
 
-Pārbaudīt, vai "Dreiliņu muižas (Dreylingshof) 1811. un 1816. g. revīzijas un to papildinājumi (88.lieta)" arī ir šī, vai tā ir vēl viena citā Rīgas vietā.
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks          | Izmērs arklos (Hacken) |
+| ----- | ------------------ | ---------------------- |
+| 1820. | Majors fon Ditmārs | 18 1/8                 |
+[^1]: LVVA 6810_1_52

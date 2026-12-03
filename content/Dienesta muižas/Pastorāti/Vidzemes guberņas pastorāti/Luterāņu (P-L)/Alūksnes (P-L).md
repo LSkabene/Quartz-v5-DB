@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.878Z
-modified: 2026-10-23T10:11:54.636Z
-published: 2026-10-23T10:11:54.636Z
+modified: 2026-12-03T17:28:32.437Z
+published: 2026-12-03T17:28:32.437Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
@@ -37,5 +37,5 @@ map_icon: church
 
 | Gads  | Īpašnieks                                                      | Izmērs arklos (Hacken) |
 | ----- | -------------------------------------------------------------- | ---------------------- |
-| 1815. | Mācītājs [[Ruels, Oto Fr. Pauls fon\|Oto Fr. Pauls fon Ruels]] | 2                      |
+| 1815. | Mācītājs [[Rīls, Oto Frīdrihs Pauls fon (1764-1835)\|Oto Fr. Pauls fon Ruels]] | 2                      |
 [^1]: LVVA 6810_1_52

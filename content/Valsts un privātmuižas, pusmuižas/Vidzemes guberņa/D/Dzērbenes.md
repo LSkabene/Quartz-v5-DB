@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-13T17:19:38.515Z
-modified: 2026-10-04T13:23:44.079Z
-published: 2026-10-04T13:23:44.079Z
+modified: 2026-12-03T18:08:16.711Z
+published: 2026-12-03T18:08:16.711Z
 tags:
   - places
   - veids/privātmuiža
@@ -32,4 +32,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                                                                                                | Izmērs arklos (Hacken) |
+| ----- | ---------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
+| 1818. | Mirušā ģenerālmajora [[Veismanis fon Veisenšteins, Francis Gothards (1730-1807)\|Veismaņa fon Veisenšteina, Franča Gotharda]] mantinieki |                        |
+[^1]: LVVA 6810_1_52
 

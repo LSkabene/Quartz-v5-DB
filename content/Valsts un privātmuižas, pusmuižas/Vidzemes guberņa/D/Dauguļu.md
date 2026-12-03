@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Daugules
 created: 2026-04-13T16:34:58.303Z
-modified: 2026-10-04T13:23:43.619Z
-published: 2026-10-04T13:23:43.619Z
+modified: 2026-12-03T17:08:26.392Z
+published: 2026-12-03T17:08:26.392Z
 tags:
   - places
   - veids/privātmuiža
@@ -33,4 +33,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                                                 | Izmērs arklos (Hacken) |
+| ----- | ----------------------------------------------------------------------------------------- | ---------------------- |
+| 1820. | Asesora kundze, [[Gersdorfa (baronese Mejendorfa)\|Gersdorfa, dzim. baronese Mejendorfa]] |                        |
+[^1]: LVVA 6810_1_52
 

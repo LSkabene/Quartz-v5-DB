@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-13T16:42:05.425Z
-modified: 2026-10-04T13:23:43.723Z
-published: 2026-10-04T13:23:43.723Z
+modified: 2026-12-03T17:23:33.457Z
+published: 2026-12-03T17:23:33.457Z
 tags:
   - places
   - veids/privātmuiža
@@ -25,6 +25,7 @@ pagasts:
 veids_vesturiski: Fideikomiss
 parent_manor:
 half_manors:
+  - "[[Waldensee]]"
 krogi:
 dzirnavas:
 coordinates:
@@ -32,4 +33,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                                               | Izmērs arklos (Hacken)         |
+| ----- | --------------------------------------------------------------------------------------- | ------------------------------ |
+| 1814. | Majors un apriņķa tiesnesis (Major u. Kreisrichter) [[Tīzenhauzens, Georgs Johans fon]] | 15 3/8 (kopā ar [[Waldensee]]) |
+[^1]: LVVA 6810_1_52
 

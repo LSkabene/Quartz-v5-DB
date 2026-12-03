@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-10-04T13:12:03.491Z
-modified: 2026-11-01T15:41:44.609Z
-published: 2026-11-01T15:41:44.609Z
+modified: 2026-12-03T18:04:42.693Z
+published: 2026-12-03T18:04:42.693Z
 tags:
   - Vidzeme
   - veids/privātmuiža
@@ -35,5 +35,5 @@ map_icon:
 
 | Gads  | Īpašnieks                                | Izmērs arklos (Hacken) |
 | ----- | ---------------------------------------- | ---------------------- |
-| 1818. | Kreismarschall [[Tranzē, Aleksandrs fon]] | 8                      |
+| 1818. | Kreismarschall [[Tranzē-Rozeneks, Aleksandrs fon (1749-1828)]] | 8                      |
 [^1]: LVVA 6810_1_52

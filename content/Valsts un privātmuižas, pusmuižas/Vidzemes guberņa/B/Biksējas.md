@@ -4,8 +4,8 @@ aliases:
   - Biksejas
   - Wilckenpahlen
 created: 2026-04-11T07:03:31.133Z
-modified: 2026-12-01T18:44:50.160Z
-published: 2026-12-01T18:44:50.160Z
+modified: 2026-12-03T16:55:12.136Z
+published: 2026-12-03T16:55:12.136Z
 tags:
   - veids/privātmuiža
   - places
@@ -38,5 +38,5 @@ map_icon:
 
 | Gads  | Īpašnieks                                                                       | Izmērs arklos (Hacken) |
 | ----- | ------------------------------------------------------------------------------- | ---------------------- |
-| 1816. | [[Kēniga, dzim. Štrauha, Anna Elizabete\|Anna Elizabete Kēniga, dzim. Štrauha]] | 3                      |
+| 1816. | [[Kēniga (Štrauha), Anna Elizabete\|Anna Elizabete Kēniga, dzim. Štrauha]] | 3                      |
 [^1]: LVVA 6810_1_52

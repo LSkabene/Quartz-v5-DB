@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Drobusch
 created: 2026-04-13T16:49:47.238Z
-modified: 2026-10-04T13:23:43.782Z
-published: 2026-10-04T13:23:43.782Z
+modified: 2026-12-03T17:30:15.688Z
+published: 2026-12-03T17:30:15.688Z
 tags:
   - pārbaudīt
   - veids/privātmuiža
@@ -33,4 +33,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                          | Izmērs arklos (Hacken) |
+| ----- | ---------------------------------- | ---------------------- |
+| 1815. | P. H. fon Blankenhāgena mantinieki | 4 1/4                  |
+[^1]: LVVA 6810_1_52
 

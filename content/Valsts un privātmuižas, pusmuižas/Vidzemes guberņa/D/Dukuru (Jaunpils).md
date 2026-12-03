@@ -4,8 +4,8 @@ aliases:
   - Alt-Duckern
   - Neu-Duckern
 created: 2026-09-23T15:58:59.683Z
-modified: 2026-10-04T13:23:43.986Z
-published: 2026-10-04T13:23:43.986Z
+modified: 2026-12-03T17:49:41.807Z
+published: 2026-12-03T17:49:41.807Z
 tags:
   - veids/pusmuiža
   - Vidzeme

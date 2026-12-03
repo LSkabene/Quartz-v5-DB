@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-01T18:32:13.518Z
-modified: 2026-12-01T18:36:36.248Z
-published: 2026-12-01T18:36:36.248Z
+modified: 2026-12-03T16:54:01.142Z
+published: 2026-12-03T16:54:01.142Z
 veids: Privātmuiža
 nosaukums_lv: Cores
 nosaukums_ger: Soorhoff
@@ -32,6 +32,6 @@ map_icon:
 
 | Gads  | Īpašnieks                                                   | Izmērs arklos (Hacken) |
 | ----- | ----------------------------------------------------------- | ---------------------- |
-| 1814. | [[Smitena, Auguste Sofija, dzim. fon Reiterna (1784-1862)]] | 6 1/4                  |
+| 1814. | [[Smitena (Reiterna), Auguste Sofija fon (1784-1862)]] | 6 1/4                  |
 | 1820. | Assesor [[Smitens, Konrāds Heinrihs fon (1779-1847)]]       | 6 1/4                  |
 [^1]: LVVA 6810_1_52

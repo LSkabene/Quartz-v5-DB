@@ -4,8 +4,8 @@ aliases:
   - Dūķeru
   - Dīkeru
 created: 2026-04-13T16:43:43.586Z
-modified: 2026-10-04T13:23:44.134Z
-published: 2026-10-04T13:23:44.134Z
+modified: 2026-12-03T17:17:35.722Z
+published: 2026-12-03T17:17:35.722Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -33,6 +33,9 @@ map_color:
 map_icon:
 ---
 
-Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 7 7/8.[^1]
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                                                                  | Izmērs arklos (Hacken) |
+| ----- | -------------------------------------------------------------------------- | ---------------------- |
+| 1819. | Valsts padomnieks (etatsrath) [[Etingens, Francis Georgs fon (1757-1832)]] | 7 7/8                  |
 [^1]: LVVA 6810_1_52
