@@ -4,8 +4,8 @@ aliases:
   - Weißmann von Weißenstein
   - Weissmann von Weissenstein
 created: 2026-12-03T18:10:05.691Z
-modified: 2026-12-03T18:10:39.247Z
-published: 2026-12-03T18:10:39.247Z
+modified: 2026-12-04T15:53:57.533Z
+published: 2026-12-04T15:53:57.533Z
 tags: []
 ---
 
