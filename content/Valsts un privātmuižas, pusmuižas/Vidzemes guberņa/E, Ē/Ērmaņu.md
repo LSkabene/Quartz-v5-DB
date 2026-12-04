@@ -4,8 +4,8 @@ aliases:
   - Ērmaņa
   - Knöringsfeld
 created: 2026-07-18T12:56:53.022Z
-modified: 2026-10-04T13:23:44.434Z
-published: 2026-10-04T13:23:44.434Z
+modified: 2026-12-04T17:05:13.395Z
+published: 2026-12-04T17:05:13.395Z
 tags:
   - places
   - veids/privātmuiža
@@ -20,7 +20,7 @@ nosaukums_pol:
 nosaukums_swe:
 guberna: Vidzemes
 aprinkis_imperija: Valkas
-draudzes_novads:
+draudzes_novads: Alūksnes
 aprinkis_LV:
 pagasts:
 veids_vesturiski: Alods
@@ -33,4 +33,9 @@ map_color:
 map_icon:
 ---
 
-nosaukums_lv
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                          | Izmērs arklos (Hacken) |
+| ----- | -------------------------------------------------- | ---------------------- |
+| 1818. | [[Fītinghofs-Šēls, Burhards Kristofs (1767-1828)]] |                        |
+[^1]: LVVA 6810_1_52

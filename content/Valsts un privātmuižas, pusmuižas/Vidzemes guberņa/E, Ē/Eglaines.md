@@ -4,8 +4,8 @@ aliases:
   - Eglēnu
   - Egles
 created: 2026-07-18T12:56:52.895Z
-modified: 2026-11-01T15:41:45.474Z
-published: 2026-11-01T15:41:45.474Z
+modified: 2026-12-04T16:58:18.412Z
+published: 2026-12-04T16:58:18.412Z
 tags:
   - veids/privātmuiža
   - Vidzeme

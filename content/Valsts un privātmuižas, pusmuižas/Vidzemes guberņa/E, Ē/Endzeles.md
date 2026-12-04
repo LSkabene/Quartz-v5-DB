@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-18T12:56:52.946Z
-modified: 2026-11-01T15:41:45.507Z
-published: 2026-11-01T15:41:45.507Z
+modified: 2026-12-04T16:18:43.175Z
+published: 2026-12-04T16:18:43.175Z
 tags:
   - places
   - veids/privātmuiža
@@ -18,7 +18,7 @@ nosaukums_swe:
 aliases: []
 guberna: Vidzemes
 aprinkis_imperija: Valmieras
-draudzes_novads:
+draudzes_novads: Rūjienas
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
@@ -31,4 +31,10 @@ map_color:
 map_icon:
 ---
 
-nosaukums_lv
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                            | Izmērs arklos (Hacken) |
+| ----- | ---------------------------------------------------- | ---------------------- |
+| 1818. | Leitnants [[Gernets, Frīdrihs Gotlībs fon (1739-1829)]]  | 4 5/8                  |
+| 1820. | [[Engelharts, Johans Vilhelms Heinrihs (1765-1832)]] | 4 5/8                  |
+[^1]: LVVA 6810_1_52

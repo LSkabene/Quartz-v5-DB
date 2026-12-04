@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-18T12:56:52.980Z
-modified: 2026-10-04T13:23:44.411Z
-published: 2026-10-04T13:23:44.411Z
+modified: 2026-12-04T16:57:41.591Z
+published: 2026-12-04T16:57:41.591Z
 tags:
   - places
   - veids/privātmuiža
@@ -18,7 +18,7 @@ nosaukums_swe:
 aliases: []
 guberna: Vidzemes
 aprinkis_imperija: Cēsu
-draudzes_novads:
+draudzes_novads: Ērgļu-Ogresmuižas
 aprinkis_LV:
 pagasts:
 veids_vesturiski: Fideikomiss
@@ -31,4 +31,10 @@ map_color:
 map_icon:
 ---
 
-nosaukums_lv
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                            | Izmērs arklos (Hacken) |
+| ----- | -------------------------------------------------------------------- | ---------------------- |
+| 1819. | Draudzes tiesnesis [[Tranzē-Rozeneks, Ēriks Johans fon (1758-1819)]] | 17 1/8                 |
+[^1]: LVVA 6810_1_52
+

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-18T12:56:52.989Z
-modified: 2026-10-04T13:23:44.451Z
-published: 2026-10-04T13:23:44.451Z
+modified: 2026-12-04T16:58:33.012Z
+published: 2026-12-04T16:58:33.012Z
 tags:
   - places
   - veids/privātmuiža
@@ -18,7 +18,7 @@ nosaukums_swe:
 aliases: []
 guberna: Vidzemes
 aprinkis_imperija: Valkas
-draudzes_novads:
+draudzes_novads: Ērģemes
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
@@ -31,4 +31,10 @@ map_color:
 map_icon:
 ---
 
-nosaukums_lv
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                    | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------------------ | ---------------------- |
+| 1816. | Obristlieut. [[Līlienfelds, Magnuss Johans fon (1755-1826)]] | 16 1/4                 |
+| 1820. | Obristlieut. [[Līlienfelds, Magnuss Johans fon (1755-1826)]] | 16                     |
+[^1]: LVVA 6810_1_52

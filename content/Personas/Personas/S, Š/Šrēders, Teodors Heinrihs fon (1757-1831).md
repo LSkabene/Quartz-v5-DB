@@ -16,6 +16,6 @@ person_id:
 | -------------------------------------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Burtnieku.md\|Burtnieku]]                         | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Briedes.md\|Briedes]]                             | Vidzemes |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/D/Dūres (Burtnieku dr.).md\|Dūres (Burtnieku dr.)]] | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/E, Ē/Eiķenu.md\|Eiķenu]]                            | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/D/Dūres (Burtnieku dr.).md\|Dūres (Burtnieku dr.)]] | Vidzemes |
 

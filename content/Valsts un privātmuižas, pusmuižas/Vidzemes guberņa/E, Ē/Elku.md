@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Elku ciema
 created: 2026-10-04T09:02:24.228Z
-modified: 2026-10-04T13:23:44.282Z
-published: 2026-10-04T13:23:44.282Z
+modified: 2026-12-04T16:58:24.337Z
+published: 2026-12-04T16:58:24.337Z
 tags:
   - veids/pusmuiža
   - Vidzeme

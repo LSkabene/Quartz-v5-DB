@@ -4,8 +4,8 @@ aliases:
   - Kolzen
   - Colzen
 created: 2026-04-11T07:08:39.139Z
-modified: 2026-12-01T18:44:50.494Z
-published: 2026-12-01T18:44:50.494Z
+modified: 2026-12-04T16:02:16.805Z
+published: 2026-12-04T16:02:16.805Z
 tags:
   - places
   - veids/privātmuiža
@@ -37,8 +37,8 @@ map_icon:
 
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-| Gads  | Īpašnieks                      | Izmērs arklos (Hacken)      |
-| ----- | ------------------------------ | --------------------------- |
-| 1820. | A. Mellin geb. von Pistohlkors | 17 3/8 (kopā ar [[Eikažu]]) |
+| Gads  | Īpašnieks                                                    | Izmērs arklos (Hacken)      |
+| ----- | ------------------------------------------------------------ | --------------------------- |
+| 1820. | [[Pistolkorsa (Mellīna), Anna Auguste Henriete (1798-1863)]] | 17 3/8 (kopā ar [[Eikažu]]) |
 [^1]: LVVA 6810_1_52
 

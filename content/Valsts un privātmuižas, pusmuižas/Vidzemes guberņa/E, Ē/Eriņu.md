@@ -4,8 +4,8 @@ aliases:
   - Ēriņu
   - Häringshof
 created: 2026-07-18T12:56:53.013Z
-modified: 2026-10-04T13:23:44.337Z
-published: 2026-10-04T13:23:44.337Z
+modified: 2026-12-04T17:00:31.069Z
+published: 2026-12-04T17:00:31.069Z
 tags:
   - places
   - veids/privātmuiža
@@ -20,7 +20,7 @@ nosaukums_pol:
 nosaukums_swe:
 guberna: Vidzemes
 aprinkis_imperija: Valmieras
-draudzes_novads:
+draudzes_novads: Rūjienas
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
@@ -33,4 +33,10 @@ map_color:
 map_icon:
 ---
 
-nosaukums_lv
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                            | Izmērs arklos (Hacken) |
+| ----- | ---------------------------------------------------- | ---------------------- |
+| 1815. | Gvardes kornets [[Grote, Frīdrihs fon (1768-1836)]]  | 4 5/8                  |
+| 1820. | Apriņķa deputāts [[Grote, Frīdrihs fon (1768-1836)]] | 4 5/8                  |
+[^1]: LVVA 6810_1_52

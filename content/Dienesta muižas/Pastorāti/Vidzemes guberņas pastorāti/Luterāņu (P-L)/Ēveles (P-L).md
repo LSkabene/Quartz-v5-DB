@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.887Z
-modified: 2026-10-04T13:24:23.525Z
-published: 2026-10-04T13:24:23.525Z
+modified: 2026-12-04T17:15:38.430Z
+published: 2026-12-04T17:15:38.430Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
@@ -33,4 +33,10 @@ map_color: steelblue
 map_icon: church
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                           | Izmērs arklos (Hacken) |
+| ----- | --------------------------------------------------- | ---------------------- |
+| 1817. | Mācītājs [[Hildebrants, Oto Voldemārs (1742-1818)]] | 6/8                    |
+[^1]: LVVA 6810_1_52
 

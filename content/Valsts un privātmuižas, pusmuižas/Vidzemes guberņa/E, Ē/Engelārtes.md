@@ -3,9 +3,10 @@ publish: true
 aliases:
   - Billes
   - Billenhof
+  - Engelhartu
 created: 2026-07-18T12:56:52.959Z
-modified: 2026-10-04T13:23:44.319Z
-published: 2026-10-04T13:23:44.319Z
+modified: 2026-12-04T16:26:33.036Z
+published: 2026-12-04T16:26:33.036Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -33,3 +34,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                               | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------------- | ---------------------- |
+| 1817. | Karla fon Helmersena (Carl von Helmersen) konkursa masa | 8 7/8                  |
+| 1820. | Kolēģijas padomnieks [[Dāls, Karls fon (1768-1839)]]    | 9 7/8                  |
+[^1]: LVVA 6810_1_52

@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Eykasch
 created: 2026-07-18T12:56:52.912Z
-modified: 2026-11-01T15:41:45.489Z
-published: 2026-11-01T15:41:45.489Z
+modified: 2026-12-04T16:05:14.675Z
+published: 2026-12-04T16:05:14.675Z
 tags:
   - places
   - veids/privātmuiža
@@ -32,3 +32,9 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                    | Izmērs arklos (Hacken)      |
+| ----- | ------------------------------------------------------------ | --------------------------- |
+| 1820. | [[Pistolkorsa (Mellīna), Anna Auguste Henriete (1798-1863)]] | 17 3/8 (kopā ar [[Bīriņu]]) |
+[^1]: LVVA 6810_1_52

@@ -4,8 +4,8 @@ aliases:
   - Eikina
   - Heidekenhof
 created: 2026-07-18T12:56:52.925Z
-modified: 2026-10-04T13:23:44.266Z
-published: 2026-10-04T13:23:44.266Z
+modified: 2026-12-04T16:08:35.315Z
+published: 2026-12-04T16:08:35.315Z
 tags:
   - places
   - veids/privātmuiža
@@ -20,7 +20,7 @@ nosaukums_pol:
 nosaukums_swe:
 guberna: Vidzemes
 aprinkis_imperija: Valmieras
-draudzes_novads:
+draudzes_novads: Burtnieku
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
@@ -33,4 +33,10 @@ map_color:
 map_icon:
 ---
 
-nosaukums_lv
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                     | Izmērs arklos (Hacken) |
+| ----- | --------------------------------------------- | ---------------------- |
+| 1818. | [[Šrēders, Teodors Heinrihs fon (1757-1831)]] | 5 3/8                  |
+| 1820. | [[Šrēders, Teodors Heinrihs fon (1757-1831)]] | 2 3/4                  |
+[^1]: LVVA 6810_1_52

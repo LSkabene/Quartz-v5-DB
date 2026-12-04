@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.885Z
-modified: 2026-10-04T13:24:23.486Z
-published: 2026-10-04T13:24:23.486Z
+modified: 2026-12-04T16:49:00.509Z
+published: 2026-12-04T16:49:00.509Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
@@ -33,4 +33,9 @@ map_color: steelblue
 map_icon: church
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                                           | Izmērs arklos (Hacken) |
+| ----- | --------------------------------------------------- | ---------------------- |
+| 1817. | Mācītājs [[Veirihs, Frīdrihs Vilhelms (1788-1874)]] | 6/8                    |
+[^1]: LVVA 6810_1_52
