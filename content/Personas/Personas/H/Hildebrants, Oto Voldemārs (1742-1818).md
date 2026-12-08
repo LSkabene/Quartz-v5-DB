@@ -4,8 +4,8 @@ aliases:
   - Otto Woldemar Hildebrandt
   - Oto Voldemārs Hildebrants
 created: 2026-12-04T17:15:38.290Z
-modified: 2026-12-04T17:16:07.371Z
-published: 2026-12-04T17:16:07.371Z
+modified: 2026-12-04T17:20:54.688Z
+published: 2026-12-04T17:20:54.688Z
 tags:
   - amats/mācītājs
 person_id:

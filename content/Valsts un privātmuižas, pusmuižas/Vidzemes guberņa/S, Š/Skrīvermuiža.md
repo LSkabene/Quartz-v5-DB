@@ -4,8 +4,8 @@ aliases:
   - Abgunste
   - Abgunst
 created: 2026-04-02T15:39:49.908Z
-modified: 2026-10-04T13:23:48.553Z
-published: 2026-10-04T13:23:48.553Z
+modified: 2026-12-08T17:36:01.364Z
+published: 2026-12-08T17:36:01.364Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -25,7 +25,7 @@ aprinkis_LV:
 pagasts:
 veids_vesturiski: pusmuiža
 parent_manor:
-  - "[[Ādažu]]"
+  - "[[Ādažu pilsmuiža]]"
 half_manors:
 krogi:
 dzirnavas:

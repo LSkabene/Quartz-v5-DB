@@ -1,8 +1,10 @@
 ---
 publish: true
+aliases:
+  - Galenhof
 created: 2026-07-18T12:56:53.089Z
-modified: 2026-10-04T13:23:45.113Z
-published: 2026-10-04T13:23:45.113Z
+modified: 2026-12-08T16:56:36.364Z
+published: 2026-12-08T16:56:36.364Z
 tags:
   - veids/privātmuiža
   - fails/muiža
@@ -14,7 +16,6 @@ nosaukums_est:
 nosaukums_lt:
 nosaukums_pol:
 nosaukums_swe:
-aliases: []
 guberna: Vidzemes
 aprinkis_imperija: Rīgas
 draudzes_novads: Siguldas
@@ -31,6 +32,9 @@ map_color:
 map_icon:
 ---
 
-Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 1 3/8.[^1]
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                                                    | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------------------ | ---------------------- |
+| 1819. | Brigadieris, grāfs [[Brauns, Johans Georgs fon (1767-1827)]] | 1 3/8                  |
 [^1]: LVVA 6810_1_52

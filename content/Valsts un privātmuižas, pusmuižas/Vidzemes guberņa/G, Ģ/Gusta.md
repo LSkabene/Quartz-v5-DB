@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-18T12:56:53.309Z
-modified: 2026-10-04T13:23:45.077Z
-published: 2026-10-04T13:23:45.077Z
+modified: 2026-12-08T18:42:30.157Z
+published: 2026-12-08T18:42:30.157Z
 tags:
   - places
   - veids/privātmuiža
@@ -18,7 +18,7 @@ nosaukums_swe:
 aliases: []
 guberna: Vidzemes
 aprinkis_imperija: Cēsu
-draudzes_novads:
+draudzes_novads: Dzērbenes-Drustu
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
@@ -31,3 +31,9 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                        | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------ | ---------------------- |
+| 1815. | Majors [[Brēmzens, Johans Magnuss fon (1744-) ]] | 3                      |
+[^1]: LVVA 6810_1_52

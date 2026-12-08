@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.888Z
-modified: 2026-10-04T13:24:22.418Z
-published: 2026-10-04T13:24:22.418Z
+modified: 2026-12-08T18:35:41.530Z
+published: 2026-12-08T18:35:41.530Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
@@ -32,6 +32,9 @@ map_color: steelblue
 map_icon: church
 ---
 
-Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 1 3/8.[^1]
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads        | Īpašnieks | Izmērs arklos (Hacken) |
+| ----------- | --------- | ---------------------- |
+| 1819.-1821. |           | 1 3/8                  |
 [^1]: LVVA 6810_1_52

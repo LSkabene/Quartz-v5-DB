@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-18T12:56:53.275Z
-modified: 2026-10-04T13:23:44.898Z
-published: 2026-10-04T13:23:44.898Z
+modified: 2026-12-08T18:32:31.703Z
+published: 2026-12-08T18:32:31.703Z
 tags:
   - places
   - veids/privātmuiža
@@ -18,7 +18,7 @@ nosaukums_swe:
 aliases: []
 guberna: Vidzemes
 aprinkis_imperija: Valkas
-draudzes_novads:
+draudzes_novads: Gaujienas
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
@@ -31,4 +31,10 @@ map_color:
 map_icon:
 ---
 
-nosaukums_lv
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                          | Izmērs arklos (Hacken) |
+| ----- | -------------------------------------------------- | ---------------------- |
+| 1815. | *Ordnungsrichter* [[Vulfs, Frīdrihs Vilhelms fon]] | 3 1/2                  |
+| 1820. | *Ordnungsrichter* [[Vulfs, Frīdrihs Vilhelms fon]] | 3 1/2                  |
+[^1]: LVVA 6810_1_52

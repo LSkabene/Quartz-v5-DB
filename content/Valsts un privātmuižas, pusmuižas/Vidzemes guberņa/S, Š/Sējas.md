@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Enneberg
 created: 2026-10-03T11:42:43.321Z
-modified: 2026-10-04T13:23:48.837Z
-published: 2026-10-04T13:23:48.837Z
+modified: 2026-12-08T18:12:19.839Z
+published: 2026-12-08T18:12:19.839Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -33,3 +33,9 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                                              | Izmērs arklos (Hacken)                         |
+| ----- | -------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| 1817. | Sv. Romas impērijas grāfs (*Reichsgraf*) [[Duntens, Georgs Veinholds fon (1766-1845)]] | 9 7/8 (kopā ar [[Grāves (Krimulda)]] pusmuižu) |
+[^1]: LVVA 6810_1_52

@@ -1,8 +1,10 @@
 ---
 publish: true
+aliases:
+  - Grothūzena
 created: 2026-07-18T12:56:53.267Z
-modified: 2026-10-04T13:23:44.880Z
-published: 2026-10-04T13:23:44.880Z
+modified: 2026-12-08T18:25:02.620Z
+published: 2026-12-08T18:25:02.620Z
 tags:
   - places
   - veids/privātmuiža
@@ -15,10 +17,9 @@ nosaukums_est:
 nosaukums_lt:
 nosaukums_pol:
 nosaukums_swe:
-aliases: []
 guberna: Vidzemes
 aprinkis_imperija: Cēsu
-draudzes_novads:
+draudzes_novads: Vecpiebalgas
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
@@ -31,4 +32,11 @@ map_color:
 map_icon:
 ---
 
-nosaukums_lv
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                            | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------ | ---------------------- |
+| 1816. | [[Reineke, Francis fon (1746-1821)]] | 4 1/8                  |
+| 1820. | [[Reineke, Francis fon (1746-1821)]] | 4 5/8                  |
+[^1]: LVVA 6810_1_52
+

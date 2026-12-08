@@ -1,10 +1,9 @@
 ---
 publish: true
 created: 2026-09-07T15:18:29.622Z
-modified: 2026-10-04T13:23:43.061Z
-published: 2026-10-04T13:23:43.061Z
+modified: 2026-12-08T17:39:48.208Z
+published: 2026-12-08T17:39:48.208Z
 tags:
-  - teritorija/rīgas-patrimoniālais
   - Vidzeme
   - Rīga
   - veids/privātmuiža
@@ -20,7 +19,7 @@ nosaukums_swe: ""
 aliases: []
 guberna: Vidzemes
 aprinkis_imperija: Rīgas
-draudzes_novads: ""
+draudzes_novads: Ādažu-Carnikavas
 aprinkis_LV: ""
 pagasts: ""
 veids_vesturiski: ""

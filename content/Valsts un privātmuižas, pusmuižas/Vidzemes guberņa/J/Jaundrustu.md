@@ -1,10 +1,11 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.607Z
-modified: 2026-10-04T13:23:45.869Z
-published: 2026-10-04T13:23:45.869Z
+modified: 2026-12-08T17:23:24.696Z
+published: 2026-12-08T17:23:24.696Z
 tags:
   - fails/muiža
+  - veids_vēsturiski/pusmuiža
 veids: Privātmuiža
 nosaukums_lv: Jaundrustu
 nosaukums_ger: Neu-Drostenhof
@@ -16,7 +17,7 @@ nosaukums_swe:
 aliases: []
 guberna: Vidzemes
 aprinkis_imperija: Cēsu
-draudzes_novads:
+draudzes_novads: Dzērbenes-Drustu
 aprinkis_LV:
 pagasts:
 veids_vesturiski: pusmuiža
@@ -29,4 +30,9 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                                                                   | Izmērs arklos (Hacken)       |
+| ----- | --------------------------------------------------------------------------- | ---------------------------- |
+| 1816. | Cēsu *Ordnungsrichter* [[Hāgemeisters, Augusts Ferdinands fon (1785-1869)]] | 5 1/2 (kopā ar [[Gatartas]]) |
+[^1]: LVVA 6810_1_52

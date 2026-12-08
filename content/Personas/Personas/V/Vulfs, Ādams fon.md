@@ -4,8 +4,8 @@ aliases:
   - Ādams fon Vulfs
   - Adam von Wulf
 created: 2026-10-21T12:05:54.629Z
-modified: 2026-12-01T18:44:29.771Z
-published: 2026-12-01T18:44:29.771Z
+modified: 2026-12-08T17:25:57.535Z
+published: 2026-12-08T17:25:57.535Z
 tags:
   - dzimta/Vulfi
   - kārta/muižnieki

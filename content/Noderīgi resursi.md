@@ -1,11 +1,12 @@
 ---
 publish: true
 created: 2026-07-17T16:02:24.257Z
-modified: 2026-09-29T16:23:48.988Z
-published: 2026-09-29T16:23:48.988Z
+modified: 2026-12-08T18:15:36.397Z
+published: 2026-12-08T18:15:36.397Z
 ---
 
 https://raduraksti.arhivi.lv/
+https://www.amburger.ios-regensburg.de/ - Erik-Amburger-Databank, datubāze par "ārzemniekiem" Krievijas impērijā
 https://www.ieg-ego.eu/en/ego
 https://digitalhumanities.lv/lv/resursi-un-riki/
 https://vana.mois.ee/english/ - Igaunijas muižu portāls (vecā versija)
