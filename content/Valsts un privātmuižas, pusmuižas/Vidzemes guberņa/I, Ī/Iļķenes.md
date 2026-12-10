@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.346Z
-modified: 2026-10-04T13:23:45.637Z
-published: 2026-10-04T13:23:45.637Z
+modified: 2026-12-10T17:19:31.556Z
+published: 2026-12-10T17:19:31.556Z
 tags:
   - Vidzeme
   - veids/privātmuiža
@@ -31,4 +31,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                                                 | Izmērs arklos (Hacken) |
+| ----- | ----------------------------------------------------------------------------------------- | ---------------------- |
+| 1814. | Pēc bijušā īpašnieka Rašdorfa (Raschdorf) nāves atrodas Teodora fon Jankevica pakļautībā. | 1 1/2                  |
+[^1]: LVVA 6810_1_52
 

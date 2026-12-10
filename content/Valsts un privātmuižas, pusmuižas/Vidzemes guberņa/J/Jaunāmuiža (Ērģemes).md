@@ -4,8 +4,8 @@ aliases:
   - Annas muiža
   - Jaunērģemes
 created: 2026-04-06T16:24:51.733Z
-modified: 2026-10-04T13:23:46.257Z
-published: 2026-10-04T13:23:46.257Z
+modified: 2026-12-10T17:51:36.701Z
+published: 2026-12-10T17:51:36.701Z
 tags:
   - veids/privātmuiža
   - places

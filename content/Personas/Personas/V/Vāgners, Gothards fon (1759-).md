@@ -12,6 +12,6 @@ person_id:
 
 | Muižas                                                                        | Guberņa  |
 | ----------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Kurānu.md\|Kurānu]] | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/G, Ģ/Grašu.md\|Grašu]]   | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Kurānu.md\|Kurānu]] | Vidzemes |
 

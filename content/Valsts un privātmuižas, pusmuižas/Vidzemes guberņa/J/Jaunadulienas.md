@@ -4,8 +4,8 @@ aliases:
   - Jaunadlienas
   - Jaunadliene
 created: 2026-07-23T18:12:54.416Z
-modified: 2026-10-04T13:23:45.698Z
-published: 2026-10-04T13:23:45.698Z
+modified: 2026-12-10T17:51:28.682Z
+published: 2026-12-10T17:51:28.682Z
 tags:
   - fails/muiža
 veids: Privātmuiža
@@ -18,7 +18,7 @@ nosaukums_pol:
 nosaukums_swe:
 guberna: Vidzemes
 aprinkis_imperija: Valkas
-draudzes_novads:
+draudzes_novads: Tirzas-Velēnas
 aprinkis_LV:
 pagasts:
 veids_vesturiski:

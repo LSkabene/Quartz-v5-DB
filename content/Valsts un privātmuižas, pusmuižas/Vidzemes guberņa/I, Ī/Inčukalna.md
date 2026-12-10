@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.389Z
-modified: 2026-10-04T13:23:45.601Z
-published: 2026-10-04T13:23:45.601Z
+modified: 2026-12-10T17:46:42.062Z
+published: 2026-12-10T17:46:42.062Z
 tags:
   - veids/privātmuiža
   - fails/muiža
@@ -33,4 +33,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                               | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------------- | ---------------------- |
+| 1816. | Ķīlas turētājs (Pfandbesitzer) Johans Ābrams fon Jakobs | 4 3/8                  |
+[^1]: LVVA 6810_1_52
 

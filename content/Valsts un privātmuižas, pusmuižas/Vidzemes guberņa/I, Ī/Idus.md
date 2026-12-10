@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.259Z
-modified: 2026-10-04T13:23:45.452Z
-published: 2026-10-04T13:23:45.452Z
+modified: 2026-12-10T16:56:08.506Z
+published: 2026-12-10T16:56:08.506Z
 tags:
   - fails/muiža
 veids: Privātmuiža
@@ -16,7 +16,7 @@ nosaukums_swe:
 aliases: []
 guberna: Vidzemes
 aprinkis_imperija: Valmieras
-draudzes_novads:
+draudzes_novads: Mazsalacas
 aprinkis_LV:
 pagasts:
 veids_vesturiski: Fideikomiss
@@ -24,9 +24,16 @@ parent_manor:
 half_manors:
 krogi:
 dzirnavas:
-coordinates:
+coordinates: 57.901532, 25.167307
 map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                         | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------- | ---------------------- |
+| 1816. | Landrāts [[Numers, Karls Johans fon (1757-1822)]] | 10                     |
+| 1820. | Landrāts [[Numers, Karls Johans fon (1757-1822)]] | 10                     |
+[^1]: LVVA 6810_1_52
 

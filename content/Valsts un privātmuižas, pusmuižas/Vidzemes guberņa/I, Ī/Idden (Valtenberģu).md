@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-23T16:08:11.000Z
-modified: 2026-10-04T13:23:45.434Z
-published: 2026-10-04T13:23:45.434Z
+modified: 2026-12-10T17:36:05.211Z
+published: 2026-12-10T17:36:05.211Z
 tags:
   - veids/pusmuiža
   - Vidzeme

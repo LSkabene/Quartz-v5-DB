@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Neu-Kalnemuische
 created: 2026-09-23T16:23:51.312Z
-modified: 2026-10-04T13:23:46.177Z
-published: 2026-10-04T13:23:46.177Z
+modified: 2026-12-10T17:51:17.215Z
+published: 2026-12-10T17:51:17.215Z
 tags:
   - veids/pusmuiža
   - Vidzeme
@@ -18,7 +18,7 @@ nosaukums_lt:
 nosaukums_pol:
 nosaukums_swe:
 guberna: Vidzemes
-aprinkis_imperija: Cēsu
+aprinkis_imperija: Valkas
 draudzes_novads: Alūksnes
 aprinkis_LV:
 pagasts:

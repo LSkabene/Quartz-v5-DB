@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.324Z
-modified: 2026-10-04T13:23:45.545Z
-published: 2026-10-04T13:23:45.545Z
+modified: 2026-12-10T17:33:53.143Z
+published: 2026-12-10T17:33:53.143Z
 tags:
   - fails/muiža
 veids: Privātmuiža
@@ -29,4 +29,11 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                      | Izmērs arklos (Hacken) |
+| ----- | -------------------------------------------------------------- | ---------------------- |
+| 1816. | Apriņķa maršals [[Kālens, Kristiāns Gotfrīds fon (1755-1835)]] | 4 1/2                  |
+| 1820. | Apriņķa maršals [[Kālens, Kristiāns Gotfrīds fon (1755-1835)]] |                        |
+[^1]: LVVA 6810_1_52
 

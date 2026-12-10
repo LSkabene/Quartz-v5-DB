@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Lucavas
 created: 2026-09-20T07:04:34.769Z
-modified: 2026-10-04T13:23:47.261Z
-published: 2026-10-04T13:23:47.261Z
+modified: 2026-12-10T17:13:47.785Z
+published: 2026-12-10T17:13:47.785Z
 tags:
   - īpašnieki/Rīgas-pilsēta
   - veids/privātmuiža

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.888Z
-modified: 2026-10-04T13:24:22.441Z
-published: 2026-10-04T13:24:22.441Z
+modified: 2026-12-10T17:17:31.730Z
+published: 2026-12-10T17:17:31.730Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
@@ -33,4 +33,10 @@ map_color: steelblue
 map_icon: church
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                               | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------------- | ---------------------- |
+| 1816. | Mācītājs [[Brokhūzens, Kristiāns Vilhelms (1768-1842)]] | 1                      |
+[^1]: LVVA 6810_1_52
 

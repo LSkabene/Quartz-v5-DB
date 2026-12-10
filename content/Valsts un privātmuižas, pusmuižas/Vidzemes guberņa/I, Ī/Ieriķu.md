@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Eeriķe
 created: 2026-07-23T18:12:54.275Z
-modified: 2026-10-04T13:23:45.472Z
-published: 2026-10-04T13:23:45.472Z
+modified: 2026-12-10T17:02:32.195Z
+published: 2026-12-10T17:02:32.195Z
 tags:
   - fails/muiža
 veids: Privātmuiža
@@ -17,7 +17,7 @@ nosaukums_pol:
 nosaukums_swe:
 guberna: Vidzemes
 aprinkis_imperija: Cēsu
-draudzes_novads:
+draudzes_novads: Āraišu
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
@@ -30,4 +30,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                          | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------------------------ | ---------------------- |
+| 1815. | [[Pīrsone (Trompovska), Angela Marija (1747-1811)]] mantinieki | 1/2                    |
+[^1]: LVVA 6810_1_52
 

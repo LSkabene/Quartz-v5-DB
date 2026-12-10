@@ -8,7 +8,7 @@ published: 2026-12-01T18:44:29.214Z
 tags: []
 ---
 
-| Persona                                                             | Muižas                                                                                                                                         | Guberņa  |
-| ------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| [[Personas/Personas/H/Hiršenheids, G. fon.md\|Hiršenheids, G. fon]] | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Briežu (Hirschenheide).md\|Briežu (Hirschenheide)]]** (Cēsu apr., Skujenes draudze) | Vidzemes |
+| Persona                                                                    | Muižas                                                                                                                                         | Guberņa  |
+| -------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| [[Personas/Personas/Anonīmie/Hiršenheids, G. fon.md\|Hiršenheids, G. fon]] | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Briežu (Hirschenheide).md\|Briežu (Hirschenheide)]]** (Cēsu apr., Skujenes draudze) | Vidzemes |
 

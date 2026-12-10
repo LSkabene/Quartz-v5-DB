@@ -1,10 +1,12 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.302Z
-modified: 2026-10-04T13:23:45.490Z
-published: 2026-10-04T13:23:45.490Z
+modified: 2026-12-10T17:12:40.383Z
+published: 2026-12-10T17:12:40.383Z
 tags:
   - fails/muiža
+  - Vidzeme
+  - veids/privātmuiža
 veids: Privātmuiža
 nosaukums_lv: Igates
 nosaukums_ger: Idsel
@@ -29,4 +31,11 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                                                                                        | Izmērs arklos (Hacken) |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
+| 1816. | Slepenpadomnieka atraitne, grāfiene [[Mengdena (cu Zolmsa-Vildenfelza), Elizabete Konstancija Sofija Friderīke fon (1741-1819)]] | 9 3/8                  |
+| 1820. | Gvardes rotmistra, grāfa Mengdena mantinieki                                                                                     | 9 3/8                  |
+[^1]: LVVA 6810_1_52
 

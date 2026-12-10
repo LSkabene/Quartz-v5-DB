@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Gaujenes
 created: 2026-04-02T15:39:49.887Z
-modified: 2026-10-04T13:24:22.398Z
-published: 2026-10-04T13:24:22.398Z
+modified: 2026-12-10T17:52:14.230Z
+published: 2026-12-10T17:52:14.230Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-23T16:15:51.105Z
-modified: 2026-10-04T13:23:45.660Z
-published: 2026-10-04T13:23:45.660Z
+modified: 2026-12-10T17:26:05.270Z
+published: 2026-12-10T17:26:05.270Z
 tags:
   - veids/privātmuiža
   - Rīga
@@ -32,6 +32,10 @@ map_color:
 map_icon:
 ---
 
-Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 1 4/8.[^1]
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                      | Izmērs arklos (Hacken) |
+| ----- | -------------------------------------------------------------- | ---------------------- |
+| 1819. | *Ordnungsrichter* [[Mengdens, Gustavs Johans fon (1784-1848)]] | 1 1/2                  |
 
 [^1]: LVVA 6810_1_52
