@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-07T15:18:29.622Z
-modified: 2026-12-08T17:39:48.208Z
-published: 2026-12-08T17:39:48.208Z
+modified: 2026-12-11T15:37:21.979Z
+published: 2026-12-11T15:37:21.979Z
 tags:
   - Vidzeme
   - Rīga

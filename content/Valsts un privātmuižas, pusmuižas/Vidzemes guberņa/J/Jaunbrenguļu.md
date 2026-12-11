@@ -1,10 +1,11 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.582Z
-modified: 2026-10-04T13:23:45.831Z
-published: 2026-10-04T13:23:45.831Z
+modified: 2026-12-11T15:37:22.946Z
+published: 2026-12-11T15:37:22.946Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Jaunbrenguļu
 nosaukums_ger: Neu-Wrangelshof

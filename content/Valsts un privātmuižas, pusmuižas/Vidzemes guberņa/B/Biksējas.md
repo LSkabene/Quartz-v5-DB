@@ -4,8 +4,8 @@ aliases:
   - Biksejas
   - Wilckenpahlen
 created: 2026-04-11T07:03:31.133Z
-modified: 2026-12-03T16:55:12.136Z
-published: 2026-12-03T16:55:12.136Z
+modified: 2026-12-11T15:37:21.935Z
+published: 2026-12-11T15:37:21.935Z
 tags:
   - veids/privātmuiža
   - places

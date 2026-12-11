@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-12-10T17:48:01.768Z
-modified: 2026-12-10T17:49:19.488Z
-published: 2026-12-10T17:49:19.488Z
+modified: 2026-12-11T15:37:22.802Z
+published: 2026-12-11T15:37:22.802Z
 tags:
   - veids_vēsturiski/publiskā
   - veids_vēsturiski/publiskā_pēc_Hūna
   - veids/kroņa_muiža
+  - Vidzeme
 veids: Kroņa
 nosaukums_lv: Iršu
 nosaukums_ger: Hirschhoff

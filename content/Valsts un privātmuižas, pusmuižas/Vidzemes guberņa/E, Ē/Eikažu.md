@@ -3,12 +3,13 @@ publish: true
 aliases:
   - Eykasch
 created: 2026-07-18T12:56:52.912Z
-modified: 2026-12-04T16:05:14.675Z
-published: 2026-12-04T16:05:14.675Z
+modified: 2026-12-11T15:37:22.275Z
+published: 2026-12-11T15:37:22.275Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Eikažu
 nosaukums_ger: Eikasch

@@ -4,8 +4,8 @@ aliases:
   - Doremoise
   - Doresmuiža
 created: 2026-04-13T16:46:40.400Z
-modified: 2026-12-03T17:29:12.557Z
-published: 2026-12-03T17:29:12.557Z
+modified: 2026-12-11T15:37:22.097Z
+published: 2026-12-11T15:37:22.097Z
 tags:
   - veids/privātmuiža
   - places

@@ -1,10 +1,11 @@
 ---
 publish: true
 created: 2026-09-23T14:37:12.078Z
-modified: 2026-10-04T13:23:49.581Z
-published: 2026-10-04T13:23:49.581Z
+modified: 2026-12-11T15:37:23.419Z
+published: 2026-12-11T15:37:23.419Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Vērenes
 nosaukums_ger: Fehren

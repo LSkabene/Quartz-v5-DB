@@ -3,10 +3,11 @@ publish: true
 aliases:
   - Elmju
 created: 2026-07-23T18:12:54.356Z
-modified: 2026-10-04T13:23:45.526Z
-published: 2026-10-04T13:23:45.526Z
+modified: 2026-12-11T15:37:22.747Z
+published: 2026-12-11T15:37:22.747Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Ilbrates
 nosaukums_ger: Adamshof

@@ -4,11 +4,12 @@ aliases:
   - Kārļamuiža
   - Carlsruhe
 created: 2026-12-01T18:15:37.540Z
-modified: 2026-12-01T18:44:50.661Z
-published: 2026-12-01T18:44:50.661Z
+modified: 2026-12-11T15:37:23.210Z
+published: 2026-12-11T15:37:23.210Z
 tags:
   - veids/privātmuiža
   - veids_vēsturiski/pusmuiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Kārļumuiža
 nosaukums_ger: Karlsruhe

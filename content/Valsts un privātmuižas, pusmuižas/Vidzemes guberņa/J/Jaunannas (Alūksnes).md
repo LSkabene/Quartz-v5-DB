@@ -1,8 +1,10 @@
 ---
 publish: true
 created: 2026-12-10T17:56:29.680Z
-modified: 2026-12-10T17:57:40.938Z
-published: 2026-12-10T17:57:40.938Z
+modified: 2026-12-11T15:37:22.863Z
+published: 2026-12-11T15:37:22.863Z
+tags:
+  - Vidzeme
 veids:
 nosaukums_lv: Jaunannas
 nosaukums_ger: Neu-Annenhof
@@ -23,7 +25,6 @@ parent_manor:
 half_manors:
 krogi:
 dzirnavas:
-tags: []
 coordinates:
 map_color:
 map_icon:

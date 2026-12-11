@@ -4,12 +4,13 @@ aliases:
   - Eikina
   - Heidekenhof
 created: 2026-07-18T12:56:52.925Z
-modified: 2026-12-04T16:08:35.315Z
-published: 2026-12-04T16:08:35.315Z
+modified: 2026-12-11T15:37:22.256Z
+published: 2026-12-11T15:37:22.256Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Eiķenu
 nosaukums_ger: Heydekenhof

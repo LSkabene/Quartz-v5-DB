@@ -1,10 +1,11 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.851Z
-modified: 2026-10-04T13:23:46.121Z
-published: 2026-10-04T13:23:46.121Z
+modified: 2026-12-11T15:37:23.052Z
+published: 2026-12-11T15:37:23.052Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Jaunsmiltenes
 nosaukums_ger: Neu-Smilten

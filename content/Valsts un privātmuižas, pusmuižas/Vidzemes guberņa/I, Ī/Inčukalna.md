@@ -1,11 +1,12 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.389Z
-modified: 2026-12-10T17:46:42.062Z
-published: 2026-12-10T17:46:42.062Z
+modified: 2026-12-11T15:37:22.783Z
+published: 2026-12-11T15:37:22.783Z
 tags:
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Inčukalna
 nosaukums_ger: Hinzenberg

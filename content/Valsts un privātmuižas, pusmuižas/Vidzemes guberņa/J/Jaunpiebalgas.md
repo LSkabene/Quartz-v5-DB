@@ -1,10 +1,11 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.772Z
-modified: 2026-10-04T13:23:46.064Z
-published: 2026-10-04T13:23:46.064Z
+modified: 2026-12-11T15:37:23.019Z
+published: 2026-12-11T15:37:23.019Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Jaunpiebalgas
 nosaukums_ger: Neu-Pebalg

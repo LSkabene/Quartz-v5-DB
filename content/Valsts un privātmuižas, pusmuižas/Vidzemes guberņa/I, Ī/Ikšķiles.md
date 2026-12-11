@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-10T17:14:01.998Z
-modified: 2026-12-10T17:15:20.685Z
-published: 2026-12-10T17:15:20.685Z
+modified: 2026-12-11T15:37:22.722Z
+published: 2026-12-11T15:37:22.722Z
 tags:
   - īpašnieki/Rīgas-pilsēta
   - Vidzeme

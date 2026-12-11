@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-07-18T12:56:53.309Z
-modified: 2026-12-08T18:42:30.157Z
-published: 2026-12-08T18:42:30.157Z
+modified: 2026-12-11T15:37:22.589Z
+published: 2026-12-11T15:37:22.589Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Gusta
 nosaukums_ger: Gränhof

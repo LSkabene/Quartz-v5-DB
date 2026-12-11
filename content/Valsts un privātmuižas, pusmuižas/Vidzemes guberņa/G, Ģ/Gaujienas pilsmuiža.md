@@ -3,12 +3,13 @@ publish: true
 aliases:
   - Gaujene
 created: 2026-07-18T12:56:53.149Z
-modified: 2026-12-08T17:32:29.603Z
-published: 2026-12-08T17:32:29.603Z
+modified: 2026-12-11T15:37:22.454Z
+published: 2026-12-11T15:37:22.454Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Gaujienas
 nosaukums_ger: Adsel

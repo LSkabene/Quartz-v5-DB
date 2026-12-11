@@ -1,10 +1,11 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.259Z
-modified: 2026-12-10T16:56:08.506Z
-published: 2026-12-10T16:56:08.506Z
+modified: 2026-12-11T15:37:22.674Z
+published: 2026-12-11T15:37:22.674Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Idus
 nosaukums_ger: Idwen

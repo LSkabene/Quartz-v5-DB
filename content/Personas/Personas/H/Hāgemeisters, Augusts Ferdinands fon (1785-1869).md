@@ -15,6 +15,6 @@ person_id:
 [BBLd ieraksts.](https://bbld.de/GND1193615844)
 | Muižas                                                                             | Guberņa  |
 | ---------------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/J/Jaundrustu.md\|Jaundrustu]] | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/G, Ģ/Gatartas.md\|Gatartas]]  | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/J/Jaundrustu.md\|Jaundrustu]] | Vidzemes |
 

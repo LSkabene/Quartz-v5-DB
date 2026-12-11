@@ -1,11 +1,12 @@
 ---
 publish: true
 created: 2026-12-10T18:01:13.664Z
-modified: 2026-12-10T18:03:03.874Z
-published: 2026-12-10T18:03:03.874Z
+modified: 2026-12-11T15:37:23.131Z
+published: 2026-12-11T15:37:23.131Z
 tags:
   - īpašnieki/Cēsu-pilsēta
   - veids/organizāciju
+  - Vidzeme
 veids: Organizāciju
 nosaukums_lv: Jurģu
 nosaukums_ger: Jürgenshoff

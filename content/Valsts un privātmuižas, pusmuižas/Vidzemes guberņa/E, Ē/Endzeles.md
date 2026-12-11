@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-07-18T12:56:52.946Z
-modified: 2026-12-04T16:18:43.175Z
-published: 2026-12-04T16:18:43.175Z
+modified: 2026-12-11T15:37:22.289Z
+published: 2026-12-11T15:37:22.289Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Endzeles
 nosaukums_ger: Henselshof

@@ -4,8 +4,8 @@ aliases:
   - Dūķeru
   - Dīkeru
 created: 2026-04-13T16:43:43.586Z
-modified: 2026-12-03T17:17:35.722Z
-published: 2026-12-03T17:17:35.722Z
+modified: 2026-12-11T15:37:22.200Z
+published: 2026-12-11T15:37:22.200Z
 tags:
   - veids/privātmuiža
   - Vidzeme

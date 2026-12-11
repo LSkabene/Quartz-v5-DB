@@ -5,8 +5,8 @@ aliases:
   - Billenhof
   - Engelhartu
 created: 2026-07-18T12:56:52.959Z
-modified: 2026-12-04T16:26:33.036Z
-published: 2026-12-04T16:26:33.036Z
+modified: 2026-12-11T15:37:22.299Z
+published: 2026-12-11T15:37:22.299Z
 tags:
   - veids/privātmuiža
   - Vidzeme

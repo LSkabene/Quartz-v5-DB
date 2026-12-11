@@ -1,10 +1,11 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.872Z
-modified: 2026-10-04T13:23:46.139Z
-published: 2026-10-04T13:23:46.139Z
+modified: 2026-12-11T15:37:23.062Z
+published: 2026-12-11T15:37:23.062Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Jaunvāles
 nosaukums_ger: Neu-Sackenhof

@@ -10,8 +10,8 @@ aliases:
   - Bringe
   - Bringu
 created: 2026-04-11T07:34:33.277Z
-modified: 2026-12-03T16:55:01.490Z
-published: 2026-12-03T16:55:01.490Z
+modified: 2026-12-11T15:37:21.966Z
+published: 2026-12-11T15:37:21.966Z
 tags:
   - veids/privātmuiža
   - places

@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-12-10T17:46:41.904Z
-modified: 2026-12-10T17:48:55.507Z
-published: 2026-12-10T17:48:55.507Z
+modified: 2026-12-11T15:37:22.757Z
+published: 2026-12-11T15:37:22.757Z
 tags:
   - veids_vēsturiski/publiskā
   - veids_vēsturiski/publiskā_pēc_Hūna
   - veids/kroņa_muiža
+  - Vidzeme
 veids: Kroņa
 nosaukums_lv: Intu
 nosaukums_ger: Inte

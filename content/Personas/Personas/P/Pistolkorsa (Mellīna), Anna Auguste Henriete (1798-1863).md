@@ -15,6 +15,6 @@ person_id:
 
 | Muižas                                                                        | Guberņa  |
 | ----------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/E, Ē/Eikažu.md\|Eikažu]] | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bīriņu.md\|Bīriņu]]    | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/E, Ē/Eikažu.md\|Eikažu]] | Vidzemes |
 

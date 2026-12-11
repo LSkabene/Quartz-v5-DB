@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-11T07:18:58.667Z
-modified: 2026-12-03T16:55:05.714Z
-published: 2026-12-03T16:55:05.714Z
+modified: 2026-12-11T15:37:21.948Z
+published: 2026-12-11T15:37:21.948Z
 tags:
   - veids/privātmuiža
   - places

@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-07-18T12:56:53.049Z
-modified: 2026-12-04T17:11:05.793Z
-published: 2026-12-04T17:11:05.793Z
+modified: 2026-12-11T15:37:22.383Z
+published: 2026-12-11T15:37:22.383Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Ēveles
 nosaukums_ger: Alt-Wohlfahrt

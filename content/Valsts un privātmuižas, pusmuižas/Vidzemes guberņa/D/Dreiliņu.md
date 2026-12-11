@@ -4,8 +4,8 @@ aliases:
   - Dreilingshof
   - Stadtgut Dreylingsbusch
 created: 2026-09-07T15:18:29.622Z
-modified: 2026-12-03T17:33:47.071Z
-published: 2026-12-03T17:33:47.071Z
+modified: 2026-12-11T15:37:22.106Z
+published: 2026-12-11T15:37:22.106Z
 tags:
   - teritorija/rīgas-patrimoniālais
   - Vidzeme

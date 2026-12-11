@@ -1,11 +1,12 @@
 ---
 publish: true
 created: 2026-09-23T17:25:19.179Z
-modified: 2026-10-04T13:23:49.198Z
-published: 2026-10-04T13:23:49.198Z
+modified: 2026-12-11T15:37:23.354Z
+published: 2026-12-11T15:37:23.354Z
 tags:
   - veids/pusmuiža
   - fails/muiža
+  - Vidzeme
 veids: Pusmuiža
 nosaukums_lv: Upesmuiža
 nosaukums_ger: Uppesmuische

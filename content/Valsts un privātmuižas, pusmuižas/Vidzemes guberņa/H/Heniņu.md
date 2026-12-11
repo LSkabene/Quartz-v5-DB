@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-10-03T11:07:35.000Z
-modified: 2026-10-04T13:23:45.330Z
-published: 2026-10-04T13:23:45.330Z
+modified: 2026-12-11T15:37:22.645Z
+published: 2026-12-11T15:37:22.645Z
 tags:
   - veids/pusmuiža
   - Jāpārbauda
   - fails/muiža
+  - Vidzeme
 veids: Pusmuiža
 nosaukums_lv: Heniņu
 nosaukums_ger: Henning

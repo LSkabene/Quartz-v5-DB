@@ -1,11 +1,12 @@
 ---
 publish: true
 created: 2026-12-01T18:22:57.893Z
-modified: 2026-12-10T17:50:50.669Z
-published: 2026-12-10T17:50:50.669Z
+modified: 2026-12-11T15:37:23.143Z
+published: 2026-12-11T15:37:23.143Z
 tags:
   - veids/privātmuiža
   - veids_vēsturiski/pusmuiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Jāņmuiža
 nosaukums_ger: Johannenhof

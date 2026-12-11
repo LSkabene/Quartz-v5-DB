@@ -3,12 +3,13 @@ publish: true
 aliases:
   - Frauental
 created: 2026-07-18T12:56:53.157Z
-modified: 2026-12-10T17:54:04.161Z
-published: 2026-12-10T17:54:04.161Z
+modified: 2026-12-11T15:37:22.412Z
+published: 2026-12-11T15:37:22.412Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv:
 nosaukums_ger: Frauenthal

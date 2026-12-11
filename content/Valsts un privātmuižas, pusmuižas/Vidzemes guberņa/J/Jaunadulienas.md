@@ -4,10 +4,11 @@ aliases:
   - Jaunadlienas
   - Jaunadliene
 created: 2026-07-23T18:12:54.416Z
-modified: 2026-12-10T17:51:28.682Z
-published: 2026-12-10T17:51:28.682Z
+modified: 2026-12-11T15:37:22.822Z
+published: 2026-12-11T15:37:22.822Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Jaunadulienas
 nosaukums_ger: Neu-Adlehn

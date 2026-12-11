@@ -1,10 +1,11 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.674Z
-modified: 2026-10-04T13:23:45.969Z
-published: 2026-10-04T13:23:45.969Z
+modified: 2026-12-11T15:37:22.936Z
+published: 2026-12-11T15:37:22.936Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Jaunkārķu
 nosaukums_ger: Neu-Karkel

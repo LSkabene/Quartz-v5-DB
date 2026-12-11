@@ -1,11 +1,12 @@
 ---
 publish: true
 created: 2026-09-23T16:41:13.114Z
-modified: 2026-10-04T13:23:46.521Z
-published: 2026-10-04T13:23:46.521Z
+modified: 2026-12-11T15:37:23.155Z
+published: 2026-12-11T15:37:23.155Z
 tags:
   - veids/pusmuiža
   - fails/muiža
+  - Vidzeme
 veids: Pusmuiža
 nosaukums_lv: Katrīnas
 nosaukums_ger: Katharinenhof

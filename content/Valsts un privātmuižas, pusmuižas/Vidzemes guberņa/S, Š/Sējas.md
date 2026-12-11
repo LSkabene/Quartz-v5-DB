@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Enneberg
 created: 2026-10-03T11:42:43.321Z
-modified: 2026-12-08T18:12:19.839Z
-published: 2026-12-08T18:12:19.839Z
+modified: 2026-12-11T15:37:23.331Z
+published: 2026-12-11T15:37:23.331Z
 tags:
   - veids/privātmuiža
   - Vidzeme

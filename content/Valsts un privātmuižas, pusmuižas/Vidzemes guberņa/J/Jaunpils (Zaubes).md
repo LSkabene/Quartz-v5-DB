@@ -4,11 +4,12 @@ aliases:
   - Zaubes
   - Jirgenburgas
 created: 2026-07-23T18:12:54.784Z
-modified: 2026-10-04T13:23:46.083Z
-published: 2026-10-04T13:23:46.083Z
+modified: 2026-12-11T15:37:23.026Z
+published: 2026-12-11T15:37:23.026Z
 tags:
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Jaunpils
 nosaukums_ger: Jürgensburg

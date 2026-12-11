@@ -1,10 +1,11 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.648Z
-modified: 2026-10-04T13:23:49.313Z
-published: 2026-10-04T13:23:49.313Z
+modified: 2026-12-11T15:37:23.402Z
+published: 2026-12-11T15:37:23.402Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Vecjērcēnu
 nosaukums_ger: Neu-Wohlfahrt

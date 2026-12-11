@@ -4,12 +4,13 @@ aliases:
   - Ērmaņa
   - Knöringsfeld
 created: 2026-07-18T12:56:53.022Z
-modified: 2026-12-04T17:05:13.395Z
-published: 2026-12-04T17:05:13.395Z
+modified: 2026-12-11T15:37:22.345Z
+published: 2026-12-11T15:37:22.345Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Ērmaņu
 nosaukums_ger: Hermannshof

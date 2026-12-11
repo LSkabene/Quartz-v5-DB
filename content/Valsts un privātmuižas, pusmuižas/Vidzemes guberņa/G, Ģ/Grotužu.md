@@ -3,12 +3,13 @@ publish: true
 aliases:
   - Grothūzena
 created: 2026-07-18T12:56:53.267Z
-modified: 2026-12-08T18:25:02.620Z
-published: 2026-12-08T18:25:02.620Z
+modified: 2026-12-11T15:37:22.529Z
+published: 2026-12-11T15:37:22.529Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Grotužu
 nosaukums_ger: Grothusenshof

@@ -1,8 +1,10 @@
 ---
 publish: true
 created: 2026-12-01T18:32:13.518Z
-modified: 2026-12-03T16:54:01.142Z
-published: 2026-12-03T16:54:01.142Z
+modified: 2026-12-11T15:37:22.037Z
+published: 2026-12-11T15:37:22.037Z
+tags:
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Cores
 nosaukums_ger: Soorhoff
@@ -22,7 +24,6 @@ parent_manor:
 half_manors:
 krogi:
 dzirnavas:
-tags: []
 coordinates:
 map_color:
 map_icon:

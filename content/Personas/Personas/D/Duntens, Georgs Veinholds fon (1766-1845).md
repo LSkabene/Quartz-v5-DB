@@ -16,6 +16,6 @@ person_id:
 
 | Muižas                                                                                              | Guberņa  |
 | --------------------------------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/S, Š/Sējas.md\|Sējas]]                         | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/G, Ģ/Grāves (Krimulda).md\|Grāves (Krimulda)]] | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/S, Š/Sējas.md\|Sējas]]                         | Vidzemes |
 

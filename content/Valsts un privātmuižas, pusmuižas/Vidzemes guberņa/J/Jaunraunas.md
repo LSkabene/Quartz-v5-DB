@@ -1,10 +1,11 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.794Z
-modified: 2026-10-04T13:23:46.103Z
-published: 2026-10-04T13:23:46.103Z
+modified: 2026-12-11T15:37:23.036Z
+published: 2026-12-11T15:37:23.036Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Jaunraunas
 nosaukums_ger: Ronneburg-Neuhof

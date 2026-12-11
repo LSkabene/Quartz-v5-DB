@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-07-18T12:56:52.980Z
-modified: 2026-12-04T16:57:41.591Z
-published: 2026-12-04T16:57:41.591Z
+modified: 2026-12-11T15:37:22.336Z
+published: 2026-12-11T15:37:22.336Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Ērgļu
 nosaukums_ger: Erlaa

@@ -1,11 +1,12 @@
 ---
 publish: true
 created: 2026-10-03T10:36:20.154Z
-modified: 2026-10-04T13:23:48.599Z
-published: 2026-10-04T13:23:48.599Z
+modified: 2026-12-11T15:37:23.311Z
+published: 2026-12-11T15:37:23.311Z
 tags:
   - veids/kroņa_muiža
   - fails/muiža
+  - Vidzeme
 veids: Kroņa
 nosaukums_lv: Skujenes
 nosaukums_ger: Schujen

@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-07-18T12:56:53.080Z
-modified: 2026-10-04T13:23:44.505Z
-published: 2026-10-04T13:23:44.505Z
+modified: 2026-12-11T15:37:22.393Z
+published: 2026-12-11T15:37:22.393Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Flames
 nosaukums_ger: Flamenhof

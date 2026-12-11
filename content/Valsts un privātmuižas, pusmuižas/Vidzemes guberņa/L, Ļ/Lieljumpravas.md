@@ -3,13 +3,14 @@ publish: true
 aliases:
   - Pargenhof
 created: 2026-10-04T09:10:09.908Z
-modified: 2026-10-04T13:23:47.149Z
-published: 2026-10-04T13:23:47.149Z
+modified: 2026-12-11T15:37:23.226Z
+published: 2026-12-11T15:37:23.226Z
 tags:
   - veids/privātmuiža
   - veids_vēsturiski/kroņa
   - veids_vēsturiski/publiskā
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Lieljumpravas
 nosaukums_ger: Gross-Jungfernhof

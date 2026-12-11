@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Dukuri
 created: 2026-04-13T17:09:04.357Z
-modified: 2026-12-03T17:49:39.948Z
-published: 2026-12-03T17:49:39.948Z
+modified: 2026-12-11T15:37:22.135Z
+published: 2026-12-11T15:37:22.135Z
 tags:
   - veids/privātmuiža
   - Vidzeme

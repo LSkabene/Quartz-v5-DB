@@ -1,11 +1,12 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.607Z
-modified: 2026-12-08T17:23:24.696Z
-published: 2026-12-08T17:23:24.696Z
+modified: 2026-12-11T15:37:22.908Z
+published: 2026-12-11T15:37:22.908Z
 tags:
   - fails/muiža
   - veids_vēsturiski/pusmuiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Jaundrustu
 nosaukums_ger: Neu-Drostenhof

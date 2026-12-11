@@ -17,10 +17,10 @@ person_id:
 | Muižas                                                                                                  | Guberņa  |
 | ------------------------------------------------------------------------------------------------------- | -------- |
 | [[Personas/Personas/V/Vulfs, Frīdrihs Vilhelms fon.md\|Vulfs, Frīdrihs Vilhelms fon]]                   | \-       |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/U, Ū/Umelnieku.md\|Umelnieku]]                     | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/C, Č/Cesvaines pilsmuiža.md\|Cesvaines pilsmuiža]] | Vidzemes |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/A, Ā/Ādažu pilsmuiža.md\|Ādažu pilsmuiža]]         | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/A, Ā/Aumeistera.md\|Aumeistera]]                   | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/A, Ā/Alsviķu.md\|Alsviķu]]                         | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/A, Ā/Ādažu pilsmuiža.md\|Ādažu pilsmuiža]]         | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/G, Ģ/Gaujienas pilsmuiža.md\|Gaujienas pilsmuiža]] | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/U, Ū/Umelnieku.md\|Umelnieku]]                     | Vidzemes |
 

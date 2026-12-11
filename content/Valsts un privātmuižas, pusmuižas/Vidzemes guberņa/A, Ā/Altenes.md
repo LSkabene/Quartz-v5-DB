@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-10-21T12:42:37.823Z
-modified: 2026-12-10T17:49:23.805Z
-published: 2026-12-10T17:49:23.805Z
+modified: 2026-12-11T15:37:21.855Z
+published: 2026-12-11T15:37:21.855Z
 tags:
   - veids_vēsturiski/publiskā
   - veids_vēsturiski/publiskā_pēc_Hūna
   - veids/kroņa_muiža
+  - Vidzeme
 veids: Kroņa
 nosaukums_lv: Altenes
 nosaukums_ger: Helfreichshof

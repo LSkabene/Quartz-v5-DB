@@ -3,10 +3,11 @@ publish: true
 aliases:
   - Neu-Laizen
 created: 2026-07-23T18:12:54.702Z
-modified: 2026-10-04T13:23:45.989Z
-published: 2026-10-04T13:23:45.989Z
+modified: 2026-12-11T15:37:22.979Z
+published: 2026-12-11T15:37:22.979Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Jaunlaicenes
 nosaukums_ger: Neu-Laitzen

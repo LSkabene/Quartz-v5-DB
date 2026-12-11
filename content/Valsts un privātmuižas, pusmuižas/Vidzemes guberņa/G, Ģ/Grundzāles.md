@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-07-18T12:56:53.275Z
-modified: 2026-12-08T18:32:31.703Z
-published: 2026-12-08T18:32:31.703Z
+modified: 2026-12-11T15:37:22.486Z
+published: 2026-12-11T15:37:22.486Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Grundzāles
 nosaukums_ger: Grundsahl

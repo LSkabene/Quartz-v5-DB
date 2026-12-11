@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Drobusch
 created: 2026-04-13T16:49:47.238Z
-modified: 2026-12-03T17:30:15.688Z
-published: 2026-12-03T17:30:15.688Z
+modified: 2026-12-11T15:37:22.115Z
+published: 2026-12-11T15:37:22.115Z
 tags:
   - pārbaudīt
   - veids/privātmuiža

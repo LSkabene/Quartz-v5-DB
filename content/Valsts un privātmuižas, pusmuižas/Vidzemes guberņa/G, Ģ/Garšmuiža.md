@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-07-18T12:56:53.116Z
-modified: 2026-10-04T13:23:44.638Z
-published: 2026-10-04T13:23:44.638Z
+modified: 2026-12-11T15:37:22.436Z
+published: 2026-12-11T15:37:22.436Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Garšmuiža
 nosaukums_ger: Gahrschenhof

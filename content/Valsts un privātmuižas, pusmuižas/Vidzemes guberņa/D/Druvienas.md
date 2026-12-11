@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Druwen
 created: 2026-04-13T17:05:50.963Z
-modified: 2026-12-03T17:36:00.340Z
-published: 2026-12-03T17:36:00.340Z
+modified: 2026-12-11T15:37:22.174Z
+published: 2026-12-11T15:37:22.174Z
 tags:
   - places
   - veids/privātmuiža

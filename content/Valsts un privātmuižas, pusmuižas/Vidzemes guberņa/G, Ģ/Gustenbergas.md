@@ -3,10 +3,11 @@ publish: true
 aliases:
   - Kreyschau
 created: 2026-07-23T18:12:54.238Z
-modified: 2026-10-04T13:23:45.096Z
-published: 2026-10-04T13:23:45.096Z
+modified: 2026-12-11T15:37:22.611Z
+published: 2026-12-11T15:37:22.611Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Gustenbergas
 nosaukums_ger: Gustavsberg

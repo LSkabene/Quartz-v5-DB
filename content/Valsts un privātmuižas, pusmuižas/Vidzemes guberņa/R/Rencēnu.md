@@ -1,11 +1,12 @@
 ---
 publish: true
 created: 2026-09-23T17:18:47.562Z
-modified: 2026-10-04T13:23:48.292Z
-published: 2026-10-04T13:23:48.292Z
+modified: 2026-12-11T15:37:23.299Z
+published: 2026-12-11T15:37:23.299Z
 tags:
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Rencēnu
 nosaukums_ger: Lubbert-Renzen

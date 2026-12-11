@@ -13,7 +13,7 @@ person_id:
 Rīgas 1. ģildes (Lielās) tirgotājs, ģildes vecākais.
 | Muižas                                                                                                | Guberņa  |
 | ----------------------------------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Kārļumuiža (Cēsis).md\|Kārļumuiža (Cēsis)]] | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Brantu.md\|Brantu]]                            | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Baižkalna.md\|Baižkalna]]                      | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Kārļumuiža (Cēsis).md\|Kārļumuiža (Cēsis)]] | Vidzemes |
 

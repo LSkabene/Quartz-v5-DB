@@ -1,11 +1,12 @@
 ---
 publish: true
 created: 2026-10-03T10:51:56.687Z
-modified: 2026-10-04T13:23:47.769Z
-published: 2026-10-04T13:23:47.769Z
+modified: 2026-12-11T15:37:23.275Z
+published: 2026-12-11T15:37:23.275Z
 tags:
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Nabes
 nosaukums_ger: Nabben

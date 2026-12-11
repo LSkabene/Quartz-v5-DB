@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Wichmannshof
 created: 2026-10-03T11:45:16.205Z
-modified: 2026-12-08T18:11:01.008Z
-published: 2026-12-08T18:11:01.008Z
+modified: 2026-12-11T15:37:22.538Z
+published: 2026-12-11T15:37:22.538Z
 tags:
   - veids/pusmuiža
   - Vidzeme

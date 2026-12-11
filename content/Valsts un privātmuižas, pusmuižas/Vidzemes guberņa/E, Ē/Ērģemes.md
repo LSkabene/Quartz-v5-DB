@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-07-18T12:56:52.989Z
-modified: 2026-12-04T16:58:33.012Z
-published: 2026-12-04T16:58:33.012Z
+modified: 2026-12-11T15:37:22.353Z
+published: 2026-12-11T15:37:22.353Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Ērģemes
 nosaukums_ger: Ermes

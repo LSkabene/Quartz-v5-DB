@@ -7,8 +7,8 @@ aliases:
   - Klatco
   - Klatzoshöfchen
 created: 2026-09-07T15:18:29.622Z
-modified: 2026-12-04T16:58:20.805Z
-published: 2026-12-04T16:58:20.805Z
+modified: 2026-12-11T15:37:22.374Z
+published: 2026-12-11T15:37:22.374Z
 tags:
   - teritorija/rīgas-patrimoniālais
   - Vidzeme

@@ -3,11 +3,12 @@ publish: true
 aliases:
   - Galenhof
 created: 2026-07-18T12:56:53.089Z
-modified: 2026-12-08T16:56:36.364Z
-published: 2026-12-08T16:56:36.364Z
+modified: 2026-12-11T15:37:22.599Z
+published: 2026-12-11T15:37:22.599Z
 tags:
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Gāles
 nosaukums_ger: Gahlenhof

@@ -3,12 +3,13 @@ publish: true
 aliases:
   - Gotarte
 created: 2026-07-18T12:56:53.125Z
-modified: 2026-12-08T17:20:21.260Z
-published: 2026-12-08T17:20:21.260Z
+modified: 2026-12-11T15:37:22.445Z
+published: 2026-12-11T15:37:22.445Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Gatartas
 nosaukums_ger: Gotthardsberg

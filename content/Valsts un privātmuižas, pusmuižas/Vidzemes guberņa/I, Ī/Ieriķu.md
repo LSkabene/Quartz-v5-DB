@@ -3,10 +3,11 @@ publish: true
 aliases:
   - Eeriķe
 created: 2026-07-23T18:12:54.275Z
-modified: 2026-12-10T17:02:32.195Z
-published: 2026-12-10T17:02:32.195Z
+modified: 2026-12-11T15:37:22.684Z
+published: 2026-12-11T15:37:22.684Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Ieriķu
 nosaukums_ger: Ramotzky

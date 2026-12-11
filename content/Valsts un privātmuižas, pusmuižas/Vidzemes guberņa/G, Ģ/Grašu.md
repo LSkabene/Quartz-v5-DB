@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-07-18T12:56:53.185Z
-modified: 2026-12-08T18:00:02.670Z
-published: 2026-12-08T18:00:02.670Z
+modified: 2026-12-11T15:37:22.474Z
+published: 2026-12-11T15:37:22.474Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Grašu
 nosaukums_ger: Geistershof

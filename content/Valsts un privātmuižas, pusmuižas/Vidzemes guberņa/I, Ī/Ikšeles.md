@@ -4,10 +4,11 @@ aliases:
   - Ikšķiles
   - Üxküllshof
 created: 2026-07-23T18:12:54.314Z
-modified: 2026-12-10T17:13:02.204Z
-published: 2026-12-10T17:13:02.204Z
+modified: 2026-12-11T15:37:22.712Z
+published: 2026-12-11T15:37:22.712Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Ikšeles
 nosaukums_ger: Uexküllshof

@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Neu-Kalnemuische
 created: 2026-09-23T16:23:51.312Z
-modified: 2026-12-10T17:51:17.215Z
-published: 2026-12-10T17:51:17.215Z
+modified: 2026-12-11T15:37:23.080Z
+published: 2026-12-11T15:37:23.080Z
 tags:
   - veids/pusmuiža
   - Vidzeme

@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Daugules
 created: 2026-04-13T16:34:58.303Z
-modified: 2026-12-03T17:08:26.392Z
-published: 2026-12-03T17:08:26.392Z
+modified: 2026-12-11T15:37:22.059Z
+published: 2026-12-11T15:37:22.059Z
 tags:
   - places
   - veids/privātmuiža

@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-07-18T12:56:53.238Z
-modified: 2026-10-04T13:23:44.844Z
-published: 2026-10-04T13:23:44.844Z
+modified: 2026-12-11T15:37:22.511Z
+published: 2026-12-11T15:37:22.511Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Grenču
 nosaukums_ger: Grenzhof

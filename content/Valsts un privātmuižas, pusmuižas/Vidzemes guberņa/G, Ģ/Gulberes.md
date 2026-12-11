@@ -3,12 +3,13 @@ publish: true
 aliases:
   - Gulber
 created: 2026-07-18T12:56:53.292Z
-modified: 2026-10-04T13:23:45.059Z
-published: 2026-10-04T13:23:45.059Z
+modified: 2026-12-11T15:37:22.579Z
+published: 2026-12-11T15:37:22.579Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Gulberes
 nosaukums_ger: Gulbern

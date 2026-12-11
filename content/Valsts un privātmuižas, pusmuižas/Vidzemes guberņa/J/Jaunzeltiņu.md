@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-10T17:58:48.355Z
-modified: 2026-12-10T17:59:54.168Z
-published: 2026-12-10T17:59:54.168Z
+modified: 2026-12-11T15:37:23.070Z
+published: 2026-12-11T15:37:23.070Z
 tags:
   - Vidzeme
 veids:

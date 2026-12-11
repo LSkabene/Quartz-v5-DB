@@ -3,12 +3,13 @@ publish: true
 aliases:
   - Hermelin
 created: 2026-07-18T12:56:53.038Z
-modified: 2026-10-04T13:23:44.355Z
-published: 2026-10-04T13:23:44.355Z
+modified: 2026-12-11T15:37:22.364Z
+published: 2026-12-11T15:37:22.364Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Ermeliņu
 nosaukums_ger: Hermelingshof

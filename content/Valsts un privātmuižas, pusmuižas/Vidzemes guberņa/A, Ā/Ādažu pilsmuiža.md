@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Gaujas pļavas muiža
 created: 2026-04-02T15:39:49.902Z
-modified: 2026-12-08T17:52:00.692Z
-published: 2026-12-08T17:52:00.692Z
+modified: 2026-12-11T15:37:21.896Z
+published: 2026-12-11T15:37:21.896Z
 tags:
   - veids/privātmuiža
   - teritorija/rīgas-patrimoniālais

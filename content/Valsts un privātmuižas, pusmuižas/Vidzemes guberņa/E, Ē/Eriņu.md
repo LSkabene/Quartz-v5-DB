@@ -4,12 +4,13 @@ aliases:
   - Ēriņu
   - Häringshof
 created: 2026-07-18T12:56:53.013Z
-modified: 2026-12-04T17:00:31.069Z
-published: 2026-12-04T17:00:31.069Z
+modified: 2026-12-11T15:37:22.327Z
+published: 2026-12-11T15:37:22.327Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Eriņu
 nosaukums_ger: Heringshof

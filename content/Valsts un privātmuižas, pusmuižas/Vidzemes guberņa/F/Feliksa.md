@@ -3,12 +3,13 @@ publish: true
 aliases:
   - Vieliši
 created: 2026-07-18T12:56:53.059Z
-modified: 2026-10-04T13:23:44.487Z
-published: 2026-10-04T13:23:44.487Z
+modified: 2026-12-11T15:37:22.403Z
+published: 2026-12-11T15:37:22.403Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Feliksa
 nosaukums_ger: Felix

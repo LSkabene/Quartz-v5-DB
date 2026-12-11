@@ -5,10 +5,11 @@ aliases:
   - Kroņlaicenes
   - Klein-Laitzen
 created: 2026-07-23T18:12:54.840Z
-modified: 2026-10-04T13:23:47.459Z
-published: 2026-10-04T13:23:47.459Z
+modified: 2026-12-11T15:37:23.251Z
+published: 2026-12-11T15:37:23.251Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Mazlaicenes
 nosaukums_ger: Klein-Laitzen

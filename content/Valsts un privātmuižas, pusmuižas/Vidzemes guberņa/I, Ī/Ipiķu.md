@@ -1,10 +1,11 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.400Z
-modified: 2026-10-04T13:23:45.620Z
-published: 2026-10-04T13:23:45.620Z
+modified: 2026-12-11T15:37:22.794Z
+published: 2026-12-11T15:37:22.794Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Ipiķu
 nosaukums_ger: Ippik

@@ -1,10 +1,11 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.324Z
-modified: 2026-12-10T17:33:53.143Z
-published: 2026-12-10T17:33:53.143Z
+modified: 2026-12-11T15:37:22.731Z
+published: 2026-12-11T15:37:22.731Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Ilzenes
 nosaukums_ger: Ilsen

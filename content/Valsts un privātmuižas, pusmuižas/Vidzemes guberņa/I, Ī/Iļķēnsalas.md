@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-23T16:15:51.105Z
-modified: 2026-12-10T17:26:05.270Z
-published: 2026-12-10T17:26:05.270Z
+modified: 2026-12-11T15:37:22.811Z
+published: 2026-12-11T15:37:22.811Z
 tags:
   - veids/privātmuiža
   - Rīga

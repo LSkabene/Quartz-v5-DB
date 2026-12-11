@@ -1,10 +1,11 @@
 ---
 publish: true
 created: 2026-09-09T17:04:46.045Z
-modified: 2026-10-04T13:23:45.195Z
-published: 2026-10-04T13:23:45.195Z
+modified: 2026-12-11T15:37:22.624Z
+published: 2026-12-11T15:37:22.624Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids:
 nosaukums_lv: Hapaka
 nosaukums_ger: Happackshof

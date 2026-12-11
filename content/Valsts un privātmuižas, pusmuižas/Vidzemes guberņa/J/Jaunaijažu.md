@@ -1,10 +1,11 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.432Z
-modified: 2026-10-04T13:23:45.716Z
-published: 2026-10-04T13:23:45.716Z
+modified: 2026-12-11T15:37:22.836Z
+published: 2026-12-11T15:37:22.836Z
 tags:
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Jaunaijažu
 nosaukums_ger: Neu-Aijasch

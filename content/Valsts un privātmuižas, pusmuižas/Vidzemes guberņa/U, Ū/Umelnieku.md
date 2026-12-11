@@ -3,10 +3,11 @@ publish: true
 aliases:
   - Hummeldorf
 created: 2026-12-08T17:30:19.487Z
-modified: 2026-12-08T17:34:37.618Z
-published: 2026-12-08T17:34:37.618Z
+modified: 2026-12-11T15:37:23.345Z
+published: 2026-12-11T15:37:23.345Z
 tags:
   - veids/pusmuiža
+  - Vidzeme
 veids: Pusmuiža
 nosaukums_lv: Umelnieku
 nosaukums_ger: Hummelzeem

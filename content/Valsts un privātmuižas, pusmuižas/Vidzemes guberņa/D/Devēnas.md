@@ -5,8 +5,8 @@ aliases:
   - Dewwen
   - Dewene
 created: 2026-04-13T16:40:44.992Z
-modified: 2026-12-03T17:13:55.549Z
-published: 2026-12-03T17:13:55.549Z
+modified: 2026-12-11T15:37:22.077Z
+published: 2026-12-11T15:37:22.077Z
 tags:
   - places
   - veids/privātmuiža

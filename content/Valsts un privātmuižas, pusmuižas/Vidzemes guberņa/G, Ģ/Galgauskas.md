@@ -1,12 +1,13 @@
 ---
 publish: true
 created: 2026-07-18T12:56:53.106Z
-modified: 2026-12-08T17:06:31.883Z
-published: 2026-12-08T17:06:31.883Z
+modified: 2026-12-11T15:37:22.427Z
+published: 2026-12-11T15:37:22.427Z
 tags:
   - places
   - veids/privātmuiža
   - fails/muiža
+  - Vidzeme
 veids: Privātmuiža
 nosaukums_lv: Galgauskas
 nosaukums_ger: Golgowsky
