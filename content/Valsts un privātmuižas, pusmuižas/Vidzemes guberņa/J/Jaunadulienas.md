@@ -4,8 +4,8 @@ aliases:
   - Jaunadlienas
   - Jaunadliene
 created: 2026-07-23T18:12:54.416Z
-modified: 2026-12-11T15:37:22.822Z
-published: 2026-12-11T15:37:22.822Z
+modified: 2026-12-11T15:43:53.304Z
+published: 2026-12-11T15:43:53.304Z
 tags:
   - fails/muiža
   - Vidzeme
@@ -32,4 +32,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                          | Izmērs arklos (Hacken) |
+| ----- | ---------------------------------- | ---------------------- |
+| 1817. | Gvardes leitnants fon Tīzenhauzens | 4 7/8                  |
+[^1]: LVVA 6810_1_52
 

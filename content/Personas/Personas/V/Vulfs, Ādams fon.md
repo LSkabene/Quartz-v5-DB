@@ -17,7 +17,7 @@ Rotmistrs.
 | Muižas                                                                            | Guberņa  |
 | --------------------------------------------------------------------------------- | -------- |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bučauskas.md\|Bučauskas]]  | Vidzemes |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Biržu.md\|Biržu]]          | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/A, Ā/Ādama.md\|Ādama]]       | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/A, Ā/Aizkujas.md\|Aizkujas]] | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Biržu.md\|Biržu]]          | Vidzemes |
 

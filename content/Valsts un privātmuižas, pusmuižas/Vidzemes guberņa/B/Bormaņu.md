@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-11T07:25:36.240Z
-modified: 2026-12-01T18:44:50.337Z
-published: 2026-12-01T18:44:50.337Z
+modified: 2026-12-11T15:42:20.483Z
+published: 2026-12-11T15:42:20.483Z
 tags:
   - veids/privātmuiža
   - places
@@ -37,7 +37,7 @@ map_icon:
 
 | Gads  | Īpašnieks                           | Izmērs arklos (Hacken) |
 | ----- | ----------------------------------- | ---------------------- |
-| 1816. | [[Radings, Aleksandrs fon (-1834)]] | 5 (Kopā ar [[Bružu]])  |
-| 1820. | [[Radings, Aleksandrs fon (-1834)]] | 5 (Kopā ar [[Bružu]])  |
+| 1816. | [[Radings, Aleksandrs fon (-1834)]] | 5 (kopā ar [[Bružu]])  |
+| 1820. | [[Radings, Aleksandrs fon (-1834)]] | 5 (kopā ar [[Bružu]])  |
 [^1]: LVVA 6810_1_52
 

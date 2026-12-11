@@ -4,8 +4,8 @@ aliases:
   - Annas muiža
   - Jaunērģemes
 created: 2026-04-06T16:24:51.733Z
-modified: 2026-12-11T15:37:23.088Z
-published: 2026-12-11T15:37:23.088Z
+modified: 2026-12-11T15:45:50.483Z
+published: 2026-12-11T15:45:50.483Z
 tags:
   - veids/privātmuiža
   - places
@@ -34,4 +34,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                        | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------ | ---------------------- |
+| 1815. | Artilērijas kapteinis, barons Ungerns-Šternbergs | 3                      |
+[^1]: LVVA 6810_1_52
 

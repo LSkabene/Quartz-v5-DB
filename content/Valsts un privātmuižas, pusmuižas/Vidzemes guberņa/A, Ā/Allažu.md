@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-06T14:36:37.138Z
-modified: 2026-11-01T15:41:44.521Z
-published: 2026-11-01T15:41:44.521Z
+modified: 2026-12-11T15:42:19.472Z
+published: 2026-12-11T15:42:19.472Z
 tags:
   - veids/privātmuiža
   - places
@@ -36,5 +36,5 @@ map_icon: star
 
 | Gads        | Īpašnieks              | Izmērs arklos (Hacken)            |
 | ----------- | ---------------------- | --------------------------------- |
-| 1819.-1821. | Coll. von Blankenhagen | 10 5/8 (Kopā ar [[Jūdažu]] muižu) |
+| 1819.-1821. | Coll 19 3/8 (kopā ar [[Ļaudonas]]kopāžu) [[Jūdažu]] muižu) |
 [^1]: LVVA 6810_1_52

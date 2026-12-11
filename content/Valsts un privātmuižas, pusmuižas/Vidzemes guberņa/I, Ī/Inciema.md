@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.372Z
-modified: 2026-12-11T15:37:22.740Z
-published: 2026-12-11T15:37:22.740Z
+modified: 2026-12-11T15:42:21.074Z
+published: 2026-12-11T15:42:21.074Z
 tags:
   - fails/muiža
   - Vidzeme
@@ -35,6 +35,6 @@ map_icon:
 
 | Gads  | Īpašnieks           | Izmērs arklos (Hacken)                     |
 | ----- | ------------------- | ------------------------------------------ |
-| 1815. | Barons fon Budbergs | 11 1/2 (Kopā ar [[Krīdenera]] pusmuižu(?)) |
+| 1815. | Barons fon Budbergs | 11 19 3/kopāopā ar [[Ļaudonas]]kkopāu) ?)) |
 [^1]: LVVA 6810_1_52
 

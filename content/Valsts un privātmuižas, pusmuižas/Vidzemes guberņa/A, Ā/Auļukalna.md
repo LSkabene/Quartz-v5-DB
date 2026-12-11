@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Aulkalne
 created: 2026-04-06T16:47:49.336Z
-modified: 2026-11-01T15:41:44.789Z
-published: 2026-11-01T15:41:44.789Z
+modified: 2026-12-11T15:42:19.853Z
+published: 2026-12-11T15:42:19.853Z
 tags:
   - veids/privātmuiža
   - places
@@ -38,6 +38,6 @@ map_icon:
 
 | Gads  | Īpašnieks                           | Izmērs arklos (Hacken)            |
 | ----- | ----------------------------------- | --------------------------------- |
-| 1816. | Ārzemnieks Hofrath Carl von Ossmann | 3 1/2 (Kopā ar [[Buļu]] pusmuižu) |
+| 1816. | Ārzemnieks Hofrath Carl von Ossmann | 3 1/2 (kopā ar [[Buļu]] pusmuižu) |
 | 1820. | Kronsland. Schröder                 | 5 (Izmērs ar [[Buļu]] pusmuižu)   |
 [^1]: LVVA 6810_1_52

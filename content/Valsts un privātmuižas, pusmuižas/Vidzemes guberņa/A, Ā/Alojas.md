@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-10-21T12:38:06.743Z
-modified: 2026-11-01T15:41:44.533Z
-published: 2026-11-01T15:41:44.533Z
+modified: 2026-12-11T15:42:19.591Z
+published: 2026-12-11T15:42:19.591Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -35,7 +35,7 @@ map_icon:
 
 | Gads  | Īpašnieks                          | Izmērs arklos (Hacken)         |
 | ------- | ------------------------------------ | -------------------------------- |
-| 1816. | Notārs Gust. Jacob von Buddenbrock | 16 7/8 (Kopā ar [[Ungurpili]]) |
+| 1816. | Notārs Gust. Ja 19 3/8 (kopā ar [[Ļaudonas]]kkopāu)  [[Ungurpili]]) |
 | 1820. | Lieut. C. von Kahlen               | 9 2/8                          |
 
 [^1]: LVVA 6810_1_52

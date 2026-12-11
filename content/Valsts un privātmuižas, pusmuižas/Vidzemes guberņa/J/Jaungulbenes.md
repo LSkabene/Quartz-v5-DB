@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.620Z
-modified: 2026-12-11T15:37:22.927Z
-published: 2026-12-11T15:37:22.927Z
+modified: 2026-12-11T16:22:28.078Z
+published: 2026-12-11T16:22:28.078Z
 tags:
   - veids/privātmuiža
   - Vidzeme

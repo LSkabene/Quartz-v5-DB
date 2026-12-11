@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Ninigal
 created: 2026-04-13T16:28:13.350Z
-modified: 2026-12-01T18:44:50.527Z
-published: 2026-12-01T18:44:50.527Z
+modified: 2026-12-11T15:42:20.826Z
+published: 2026-12-11T15:42:20.826Z
 tags:
   - places
   - veids/privātmuiža
@@ -39,7 +39,7 @@ map_icon:
 
 | Gads  | Īpašnieks                                   | Izmērs arklos (Hacken)                                      |
 | ----- | ------------------------------------------- | ----------------------------------------------------------- |
-| 1816. | Kapteinis [[Leskens, Georgs Reinholds fon]] | 8 (Kopā ar [[Ikšeles]] un [[Zeltiņu (Smiltenes dr. nov.)]]) |
-| 1820. | Kapteinis [[Leskens, Georgs Reinholds fon]] | 7 (Kopā ar [[Ikšeles]])                                     |
+| 1816. | Kapteinis [[Leskens, Georgs Reinholds fon]] | 8 (kopā ar [[Ikšeles]] un [[Zeltiņu (Smiltenes dr. nov.)]]) |
+| 1820. | Kapteinis [[Leskens, Georgs Reinholds fon]] | 7 (kopā ar [[Ikšeles]])                                     |
 [^1]: LVVA 6810_1_52
 

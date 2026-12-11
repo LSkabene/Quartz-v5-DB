@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Gaujas pļavas muiža
 created: 2026-04-02T15:39:49.902Z
-modified: 2026-12-11T15:37:21.896Z
-published: 2026-12-11T15:37:21.896Z
+modified: 2026-12-11T15:42:19.031Z
+published: 2026-12-11T15:42:19.031Z
 tags:
   - veids/privātmuiža
   - teritorija/rīgas-patrimoniālais
@@ -41,7 +41,7 @@ map_icon: star
 
 | Gads  | Īpašnieks                                                                         | Izmērs arklos (Hacken)                       |
 | ----- | --------------------------------------------------------------------------------- | -------------------------------------------- |
-| 1820. | [[Vulfs, Ādolfs Heinrihs fon (1765-1843)\|Ādolfs fon Vulfs]] (Aizdomas par kļūdu) | 21 4/8 (Kopā ar [[Skrīvermuiža]] un Ādažiem) |
+| 1820. | [[Vulfs, Ādolfs Heinrihs fon (1765-1843)\|Ādolfs fon Vulfs]] (Aizdomas par kļūdu) | 21 4/8 (kopā ar [[Skrīvermuiža]] un Ādažiem) |
 
 [^1]: LVVA 6810_1_52
 

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.658Z
-modified: 2026-12-11T15:37:22.918Z
-published: 2026-12-11T15:37:22.918Z
+modified: 2026-12-11T16:31:34.411Z
+published: 2026-12-11T16:31:34.411Z
 tags:
   - fails/muiža
   - Vidzeme
@@ -17,7 +17,7 @@ nosaukums_swe:
 aliases: []
 guberna: Vidzemes
 aprinkis_imperija: Cēsu
-draudzes_novads:
+draudzes_novads: Kalsnavas-Vietalvas
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
@@ -30,4 +30,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                              | Izmērs arklos (Hacken) |
+| ----- | -------------------------------------- | ---------------------- |
+| 1815. | Majors [[Kālens, Heinrihs Josefs fon]] | 9 5/8                  |
+[^1]: LVVA 6810_1_52
 

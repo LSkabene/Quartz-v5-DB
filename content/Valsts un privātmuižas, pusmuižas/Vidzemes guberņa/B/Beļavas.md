@@ -4,8 +4,8 @@ aliases:
   - Korstes
   - Gross-Kurtenhof
 created: 2026-04-11T06:46:54.021Z
-modified: 2026-11-01T15:41:45.021Z
-published: 2026-11-01T15:41:45.021Z
+modified: 2026-12-11T15:42:20.204Z
+published: 2026-12-11T15:42:20.204Z
 tags:
   - veids/privātmuiža
   - places
@@ -39,5 +39,5 @@ map_icon:
 | Gads  | Īpašnieks                   | Izmērs arklos (Hacken)           |
 | ----- | --------------------------- | -------------------------------- |
 | 1814. | Fred. Georg von Berg        | 5 4/8                            |
-| 1820. | Hofrath von Berg mantinieki | 11 35/80 (Kopā ar "Plankeskaln") |
+| 1820. | Hofrath von Berg mantinieki | 11 35/80 (kopā ar "Plankeskaln") |
 [^1]: LVVA 6810_1_52

@@ -12,7 +12,10 @@ person_id:
 ---
 
 
-| Muižas                                                                        | Guberņa  |
-| ----------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/E, Ē/Ērmaņu.md\|Ērmaņu]] | Vidzemes |
+| Muižas                                                                                                 | Guberņa  |
+| ------------------------------------------------------------------------------------------------------ | -------- |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Katharinenberg.md\|Katharinenberg]]          | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/E, Ē/Ērmaņu.md\|Ērmaņu]]                          | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/A, Ā/Alūksnes.md\|Alūksnes]]                      | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/J/Jaunannas (Alūksnes).md\|Jaunannas (Alūksnes)]] | Vidzemes |
 

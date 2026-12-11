@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-10-23T15:32:19.286Z
-modified: 2026-12-01T18:44:50.101Z
-published: 2026-12-01T18:44:50.101Z
+modified: 2026-12-11T15:42:19.973Z
+published: 2026-12-11T15:42:19.973Z
 tags:
   - Vidzeme
   - veids/privātmuiža
@@ -34,6 +34,6 @@ map_icon:
 
 | Gads  | Īpašnieks                  | Izmērs arklos (Hacken)          |
 | ----- | -------------------------- | ------------------------------- |
-| 1815. | Brāļi Laiwingi (Laiviņi?)  | 4 3/8 (Kopā ar [[Bejas]] muižu) |
-| 1820. | von Hagelströhm jaunkundze | 5 5/8 (Kopā ar [[Bejas]] muižu) |
+| 1815. | Brāļi Laiwingi (Laiviņi?)  | 4 3/8 (kopā ar [[Bejas]] muižu) |
+| 1820. | von Hagelströhm jaunkundze | 5 5/8 (kopā ar [[Bejas]] muižu) |
 [^1]: LVVA 6810_1_52

@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Neu-Bilsken
 created: 2026-07-23T18:12:54.557Z
-modified: 2026-12-11T15:37:22.885Z
-published: 2026-12-11T15:37:22.885Z
+modified: 2026-12-11T16:19:04.660Z
+published: 2026-12-11T16:19:04.660Z
 tags:
   - fails/muiža
   - Vidzeme
@@ -18,7 +18,7 @@ nosaukums_pol:
 nosaukums_swe:
 guberna: Vidzemes
 aprinkis_imperija: Valkas
-draudzes_novads:
+draudzes_novads: Smiltenes
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
@@ -31,4 +31,11 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                       | Izmērs arklos (Hacken) |
+| ----- | ----------------------------------------------- | ---------------------- |
+| 1814. | Aleksandra Gustava fon Blankennagela mantinieki | 8 3/8                  |
+| 1820. | Aleksandra Gustava fon Blankennagela mantinieki | 8 3/8                  |
+[^1]: LVVA 6810_1_52
 

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.582Z
-modified: 2026-12-11T15:37:22.946Z
-published: 2026-12-11T15:37:22.946Z
+modified: 2026-12-11T16:21:17.039Z
+published: 2026-12-11T16:21:17.039Z
 tags:
   - fails/muiža
   - Vidzeme
@@ -17,7 +17,7 @@ nosaukums_swe:
 aliases: []
 guberna: Vidzemes
 aprinkis_imperija: Valkas
-draudzes_novads:
+draudzes_novads: Trikātas
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
@@ -30,4 +30,11 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                               | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------------- | ---------------------- |
+| 1817. | Mirušā majora [[Krīdnera, Voldemāra fon]] konkursa masa | 10                     |
+| 1820. | Kapteinis fon Tranzē                                    | 10                     |
+[^1]: LVVA 6810_1_52
 

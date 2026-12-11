@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-23T15:20:37.487Z
-modified: 2026-11-01T15:41:44.691Z
-published: 2026-11-01T15:41:44.691Z
+modified: 2026-12-11T15:41:43.012Z
+published: 2026-12-11T15:41:43.012Z
 tags:
   - veids/pusmuiža
   - Vidzeme
@@ -33,7 +33,7 @@ map_icon:
 
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-| Gads  | Īpašnieks                  | Izmērs arklos (Hacken)                                        |
-| ----- | -------------------------- | ------------------------------------------------------------- |
-| 1819. | Geheimrath von Vietinghoff | 23 5/8 (kopā ar [[Kalnamuiža]] un [[Jaunā Kalnamuiža]] muižu) |
+| Gads  | Īpašnieks                    | Izmērs arklos (Hacken)                                        |
+| ----- | ---------------------------- | ------------------------------------------------------------- |
+| 1819. | *Geheimrath* von Vietinghoff | 23 5/8 (kopā ar [[Kalnamuiža]] un [[Jaunā Kalnamuiža]] muižu) |
 [^1]: LVVA 6810_1_52

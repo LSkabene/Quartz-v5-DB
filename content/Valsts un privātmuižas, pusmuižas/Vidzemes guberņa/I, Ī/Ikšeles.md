@@ -4,8 +4,8 @@ aliases:
   - Ikšķiles
   - Üxküllshof
 created: 2026-07-23T18:12:54.314Z
-modified: 2026-12-11T15:37:22.712Z
-published: 2026-12-11T15:37:22.712Z
+modified: 2026-12-11T15:42:20.959Z
+published: 2026-12-11T15:42:20.959Z
 tags:
   - fails/muiža
   - Vidzeme
@@ -38,6 +38,6 @@ map_icon:
 
 | Gads  | Īpašnieks                                   | Izmērs arklos (Hacken)                                       |
 | ----- | ------------------------------------------- | ------------------------------------------------------------ |
-| 1816. | Kapteinis [[Leskens, Georgs Reinholds fon]] | 8 (Kopā ar [[Cērtenes]] un [[Zeltiņu (Smiltenes dr. nov.)]]) |
-| 1820. | Kapteinis [[Leskens, Georgs Reinholds fon]] | 7 (Kopā ar [[Cērtenes]])                                     |
+| 1816. | Kapteinis [[Leskens, Georgs Reinholds fon]] | 8 (kopā ar [[Cērtenes]] un [[Zeltiņu (Smiltenes dr. nov.)]]) |
+| 1820. | Kapteinis [[Leskens, Georgs Reinholds fon]] | 7 (kopā ar [[Cērtenes]])                                     |
 [^1]: LVVA 6810_1_52

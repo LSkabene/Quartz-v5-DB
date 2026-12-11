@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.904Z
-modified: 2026-11-01T15:41:44.469Z
-published: 2026-11-01T15:41:44.469Z
+modified: 2026-12-11T15:42:19.159Z
+published: 2026-12-11T15:42:19.159Z
 tags:
   - veids/privātmuiža
   - places
@@ -36,6 +36,6 @@ map_icon: star
 
 | Gads        | Īpašnieks                           | Izmērs arklos (Hacken)            |
 | ----------- | ----------------------------------- | --------------------------------- |
-| 1819.-1821. | Christ. brīvkungs Šulcs gen. Funken | 10 6/8 (Kopā ar [[Rīmaņu]] muižu) |
+| 1819.-1821. | Christ. brīvkungs Šulcs gen. Funken | 10 6/8 (kopā ar [[Rīmaņu]] muižu) |
 
 [^1]: LVVA 6810_1_52

@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Darsen mit Brunshof
 created: 2026-11-30T16:04:41.825Z
-modified: 2026-12-01T18:44:50.425Z
-published: 2026-12-01T18:44:50.425Z
+modified: 2026-12-11T15:42:20.713Z
+published: 2026-12-11T15:42:20.713Z
 tags:
   - Vidzeme
 veids:
@@ -35,6 +35,6 @@ map_icon:
 
 | Gads  | Īpašnieks                           | Izmērs arklos (Hacken) |
 | ----- | ----------------------------------- | ---------------------- |
-| 1816. | [[Radings, Aleksandrs fon (-1834)]] | 5 (Kopā ar [[Bormaņu]])  |
-| 1820. | [[Radings, Aleksandrs fon (-1834)]] | 5 (Kopā ar [[Bormaņu]])  |
+| 1816. | [[Radings, Aleksandrs fon (-1834)]] | 5 (kopā ar [[Bormaņu]])  |
+| 1820. | [[Radings, Aleksandrs fon (-1834)]] | 5 (kopā ar [[Bormaņu]])  |
 [^1]: LVVA 6810_1_52

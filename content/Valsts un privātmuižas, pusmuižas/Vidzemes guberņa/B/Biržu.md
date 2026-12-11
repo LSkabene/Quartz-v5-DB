@@ -4,8 +4,8 @@ aliases:
   - Madonas
   - Mohdohn
 created: 2026-04-11T07:16:39.461Z
-modified: 2026-12-01T18:44:50.181Z
-published: 2026-12-01T18:44:50.181Z
+modified: 2026-12-11T15:42:20.341Z
+published: 2026-12-11T15:42:20.341Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -40,7 +40,7 @@ map_icon:
 | Gads  | Īpašnieks                                       | Izmērs arklos (Hacken)                                                                      |
 | ----- | ----------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | 1819. |                                                 | 4 7/8                                                                                       |
-| 1820. | Rotmistrs [[Vulfs, Ādams fon\|Ādams fon Vulfs]] | 54 1/2 (Kopā ar [[Cesvaines pilsmuiža]], [[Aizkujas]], [[Bučauskas]], Lodes un [[Kraukļu]]) |
+| 1820. | Rotmistrs [[Vulfs, Ādams fon\|Ādams fon Vulfs]] | 54 1/2 (kopā ar [[Cesvaines pilsmuiža]], [[Aizkujas]], [[Bučauskas]], Lodes un [[Kraukļu]]) |
 [^1]: LVVA 6810_1_52
 
 

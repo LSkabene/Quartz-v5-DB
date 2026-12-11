@@ -14,6 +14,6 @@ person_id:
 [Genealogy.net profils](https://www.gedbas.genealogy.net/person/show/1250047004)
 | Muižas                                                                       | Guberņa  |
 | ---------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bružu.md\|Bružu]]     | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bormaņu.md\|Bormaņu]] | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bružu.md\|Bružu]]     | Vidzemes |
 

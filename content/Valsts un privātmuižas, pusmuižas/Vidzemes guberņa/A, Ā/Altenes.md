@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-10-21T12:42:37.823Z
-modified: 2026-12-11T15:37:21.855Z
-published: 2026-12-11T15:37:21.855Z
+modified: 2026-12-11T15:42:19.713Z
+published: 2026-12-11T15:42:19.713Z
 tags:
   - veids_vēsturiski/publiskā
   - veids_vēsturiski/publiskā_pēc_Hūna
@@ -37,6 +37,6 @@ map_icon:
 
 | Gads  | Īpašnieks                             | Izmērs arklos (Hacken)         |
 | ----- | ------------------------------------- | ------------------------------ |
-| 1818. | Pieder kronim, izmanto vācu kolonisti | 2 1/8 (Kopā ar [[Iršu]] muižu) |
+| 1818. | Pieder kronim, izmanto vācu kolonisti | 2 1/8 (kopā ar [[Iršu]] muižu) |
 
 [^1]: LVVA 6810_1_52

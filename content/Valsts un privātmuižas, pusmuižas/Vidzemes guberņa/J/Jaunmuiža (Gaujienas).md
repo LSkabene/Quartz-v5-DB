@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-10T17:54:04.025Z
-modified: 2026-12-11T15:37:22.954Z
-published: 2026-12-11T15:37:22.954Z
+modified: 2026-12-11T15:50:20.397Z
+published: 2026-12-11T15:50:20.397Z
 tags:
   - Vidzeme
   - veids/privātmuiža
@@ -32,7 +32,7 @@ map_icon:
 
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-| Gads  | Īpašnieks | Izmērs arklos (Hacken) |
-| ----- | --------- | ---------------------- |
-| 1816. |           | 6 1/8                  |
+| Gads  | Īpašnieks                             | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------- | ---------------------- |
+| 1816. | [[Kellere (Skotusa), Johanna Marija]] | 6 1/8                  |
 [^1]: LVVA 6810_1_52

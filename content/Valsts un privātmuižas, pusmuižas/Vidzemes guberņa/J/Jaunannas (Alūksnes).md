@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-10T17:56:29.680Z
-modified: 2026-12-11T15:37:22.863Z
-published: 2026-12-11T15:37:22.863Z
+modified: 2026-12-11T16:00:06.073Z
+published: 2026-12-11T16:00:06.073Z
 tags:
   - Vidzeme
 veids:
@@ -32,7 +32,7 @@ map_icon:
 
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-| Gads | Īpašnieks | Izmērs arklos (Hacken) |
-| ------ | ----------- | ------------------------ |
-|      |           |                        |
+| Gads  | Īpašnieks                                          | Izmērs arklos (Hacken)                                         |
+| ----- | -------------------------------------------------- | -------------------------------------------------------------- |
+| 1817. | [[Fītinghofs-Šēls, Burhards Kristofs (1767-1828)]] | 23 2/8 (kopā ar [[Vecannas (Alūksnes)]] muižu u.c. īpašumiem ) |
 [^1]: LVVA 6810_1_52

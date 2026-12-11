@@ -4,8 +4,8 @@ aliases:
   - Ērmaņa
   - Knöringsfeld
 created: 2026-07-18T12:56:53.022Z
-modified: 2026-12-11T15:37:22.345Z
-published: 2026-12-11T15:37:22.345Z
+modified: 2026-12-11T15:58:11.465Z
+published: 2026-12-11T15:58:11.465Z
 tags:
   - places
   - veids/privātmuiža

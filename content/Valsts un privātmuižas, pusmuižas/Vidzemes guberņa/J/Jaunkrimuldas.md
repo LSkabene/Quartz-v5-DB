@@ -3,12 +3,13 @@ publish: true
 aliases:
   - Jaunā muiža
 created: 2026-10-03T11:47:25.425Z
-modified: 2026-10-04T13:23:45.945Z
-published: 2026-10-04T13:23:45.945Z
+modified: 2026-12-11T16:41:10.401Z
+published: 2026-12-11T16:41:10.401Z
 tags:
   - Vidzeme
   - fails/muiža
-veids:
+  - veids/privātmuiža
+veids: Privātmuiža
 nosaukums_lv: Jaunkrimuldas
 nosaukums_ger: Neuhof
 nosaukums_rus:
@@ -31,3 +32,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                  | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------ | ---------------------- |
+| 1815. | Rīgas tirgotājs [[Jakobs, Johans Alberts]] | 6 1/4                  |
+| 1820. | [[Armitsteds, Džordžs (1785-1848)]]        |                        |
+[^1]: LVVA 6810_1_52

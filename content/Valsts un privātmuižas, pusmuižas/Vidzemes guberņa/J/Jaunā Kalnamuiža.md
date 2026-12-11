@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Neu-Kalnemuische
 created: 2026-09-23T16:23:51.312Z
-modified: 2026-12-11T15:37:23.080Z
-published: 2026-12-11T15:37:23.080Z
+modified: 2026-12-11T15:42:41.392Z
+published: 2026-12-11T15:42:41.392Z
 tags:
   - veids/pusmuiža
   - Vidzeme
@@ -33,6 +33,9 @@ map_color:
 map_icon:
 ---
 
-Izmērs arklos (Hacken) ap 1819. gadu (kopā ar [[Kalnamuiža]] un [[Ates]] muižu), pēc Hūna materiāliem: 23 5/8.[^1]
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                    | Izmērs arklos (Hacken)                            |
+| ----- | ---------------------------- | ------------------------------------------------- |
+| 1819. | *Geheimrath* von Vietinghoff | 23 5/8 (kopā ar [[Kalnamuiža]] un [[Ates]] muižu) |
 [^1]: LVVA 6810_1_52

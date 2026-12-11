@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-11T07:31:29.870Z
-modified: 2026-12-01T18:44:50.392Z
-published: 2026-12-01T18:44:50.392Z
+modified: 2026-12-11T15:42:20.595Z
+published: 2026-12-11T15:42:20.595Z
 tags:
   - places
   - veids/privātmuiža
@@ -36,6 +36,6 @@ map_icon:
 
 | Gads  | Īpašnieks                                         | Izmērs arklos (Hacken) |
 | ----- | ------------------------------------------------- | ---------------------- |
-| 1818. | Draudzes tiesas tiesnesis [[Hiršenheids, G. fon]] | 5 (Kopā ar [[Kaives]]) |
+| 1818. | Draudzes tiesas tiesnesis [[Hiršenheids, G. fon]] | 5 (kopā ar [[Kaives]]) |
 [^1]: LVVA 6810_1_52
 

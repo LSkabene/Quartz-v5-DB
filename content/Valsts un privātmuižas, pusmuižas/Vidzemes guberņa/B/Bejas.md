@@ -6,8 +6,8 @@ aliases:
   - Beijenhof
   - Kerstenhof
 created: 2026-04-11T06:41:04.767Z
-modified: 2026-11-01T15:41:44.989Z
-published: 2026-11-01T15:41:44.989Z
+modified: 2026-12-11T15:42:20.085Z
+published: 2026-12-11T15:42:20.085Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -39,6 +39,6 @@ map_icon:
 
 | Gads  | Īpašnieks                  | Izmērs arklos (Hacken)          |
 | ----- | -------------------------- | ------------------------------- |
-| 1815. | Brāļi Laiwingi (Laiviņi?)  | 4 3/8 (Kopā ar [[Bejas]] muižu) |
-| 1820. | von Hagelströhm jaunkundze | 5 5/8 (Kopā ar [[Bejas]] muižu) |
+| 1815. | Brāļi Laiwingi (Laiviņi?)  | 4 3/8 (kopā ar [[Bejas]] muižu) |
+| 1820. | von Hagelströhm jaunkundze | 5 5/8 (kopā ar [[Bejas]] muižu) |
 [^1]: LVVA 6810_1_52
