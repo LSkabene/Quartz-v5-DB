@@ -3,14 +3,15 @@ publish: true
 aliases:
   - Pappendorf
 created: 2026-04-04T11:24:19.184Z
-modified: 2026-10-04T13:24:23.068Z
-published: 2026-10-04T13:24:23.068Z
+modified: 2026-12-13T19:12:26.822Z
+published: 2026-12-13T19:12:26.822Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Rubenes
 nosaukums_ger: Papendorf Pastorat

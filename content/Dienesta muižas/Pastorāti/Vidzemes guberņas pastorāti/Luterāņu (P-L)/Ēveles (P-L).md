@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.887Z
-modified: 2026-12-04T17:15:38.430Z
-published: 2026-12-04T17:15:38.430Z
+modified: 2026-12-13T19:12:27.011Z
+published: 2026-12-13T19:12:27.011Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Ēveles
 nosaukums_ger: Wolfahrt Pastorat

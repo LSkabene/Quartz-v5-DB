@@ -3,14 +3,15 @@ publish: true
 aliases:
   - Liepkalnu-Vestienas
 created: 2026-04-04T11:52:28.959Z
-modified: 2026-10-04T13:24:23.426Z
-published: 2026-10-04T13:24:23.426Z
+modified: 2026-12-13T19:12:27.048Z
+published: 2026-12-13T19:12:27.048Z
 tags:
   - veids/pastorāts/luterāņu
   - veids/pastorāts
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Vestienas
 nosaukums_ger: Festen Pastorat

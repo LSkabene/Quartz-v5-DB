@@ -1,13 +1,14 @@
 ---
 publish: true
 created: 2026-04-04T11:46:45.792Z
-modified: 2026-10-04T13:24:23.290Z
-published: 2026-10-04T13:24:23.290Z
+modified: 2026-12-13T19:12:26.931Z
+published: 2026-12-13T19:12:26.931Z
 tags:
   - veids/pastorāts/luterāņu
   - veids/pastorāts
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Trikātas
 nosaukums_ger: Trikaten Pastorat

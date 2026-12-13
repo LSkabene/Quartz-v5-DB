@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-04T10:59:08.230Z
-modified: 2026-10-04T13:24:22.889Z
-published: 2026-10-04T13:24:22.889Z
+modified: 2026-12-13T19:12:26.789Z
+published: 2026-12-13T19:12:26.789Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Mīlgrāvja
 nosaukums_ger: Mühlgraben Pastorat

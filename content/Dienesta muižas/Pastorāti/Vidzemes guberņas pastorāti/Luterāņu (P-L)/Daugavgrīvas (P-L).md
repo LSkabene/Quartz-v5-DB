@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.882Z
-modified: 2026-10-04T13:24:22.266Z
-published: 2026-10-04T13:24:22.266Z
+modified: 2026-12-13T19:12:26.530Z
+published: 2026-12-13T19:12:26.530Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Daugavgrīvas
 nosaukums_ger: Dünamünde Pastorat

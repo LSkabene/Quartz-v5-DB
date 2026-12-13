@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.876Z
-modified: 2026-11-01T15:43:05.792Z
-published: 2026-11-01T15:43:05.792Z
+modified: 2026-12-13T19:12:26.975Z
+published: 2026-12-13T19:12:26.975Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Ādažu
 nosaukums_ger: Aahof Pastorat

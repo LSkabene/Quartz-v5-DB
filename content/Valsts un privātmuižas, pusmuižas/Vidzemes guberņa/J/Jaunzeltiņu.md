@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-10T17:58:48.355Z
-modified: 2026-12-11T15:37:23.070Z
-published: 2026-12-11T15:37:23.070Z
+modified: 2026-12-13T19:28:31.933Z
+published: 2026-12-13T19:28:31.933Z
 tags:
   - Vidzeme
 veids:
@@ -21,6 +21,7 @@ aprinkis_LV:
 pagasts:
 veids_vesturiski:
 parent_manor:
+  - "[[Zeltiņu (Alūksnes dr. nov.)]]"
 half_manors:
 krogi:
 dzirnavas:
@@ -31,7 +32,8 @@ map_icon:
 
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-| Gads | Īpašnieks | Izmērs arklos (Hacken) |
-| ------ | ----------- | ------------------------ |
-|      |           |                        |
+| Gads  | Īpašnieks                                                      | Izmērs arklos (Hacken)                                |
+| ----- | -------------------------------------------------------------- | ----------------------------------------------------- |
+| 1814. | Apriņķa maršals [[Kālens, Kristiāns Gotfrīds fon (1755-1835)]] | 8 7/8 (kopā ar [[Zeltiņu (Alūksnes dr. nov.)]] muižu) |
+| 1820. | Apriņķa maršals [[Kālens, Kristiāns Gotfrīds fon (1755-1835)]] | 8 7/8 (kopā ar [[Zeltiņu (Alūksnes dr. nov.)]] muižu) |
 [^1]: LVVA 6810_1_52

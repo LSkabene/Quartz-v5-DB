@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-23T17:17:09.774Z
-modified: 2026-10-04T13:23:48.144Z
-published: 2026-10-04T13:23:48.144Z
+modified: 2026-12-13T19:37:52.475Z
+published: 2026-12-13T19:37:52.475Z
 tags:
   - Vidzeme
   - fails/muiža
@@ -30,6 +30,10 @@ map_color:
 map_icon:
 ---
 
-Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 1 5/8.[^1]
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                                    | Izmērs arklos (Hacken)                         |
+| ----- | -------------------------------------------- | ---------------------------------------------- |
+| 1819. | *Coll. rath* [[Blankenhāgens, Vilhelms fon]] | 12 ? (kopā ar [[Allažu]] un [[Jūdažu]] muižām) |
+| 1820. | *Coll. rath* [[Blankenhāgens, Vilhelms fon]] | 1 5/8                                          |
 [^1]: LVVA 6810_1_52

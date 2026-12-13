@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.878Z
-modified: 2026-12-03T17:28:32.437Z
-published: 2026-12-03T17:28:32.437Z
+modified: 2026-12-13T19:12:26.441Z
+published: 2026-12-13T19:12:26.441Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Alūksnes
 nosaukums_ger: Marienburg Pastorat

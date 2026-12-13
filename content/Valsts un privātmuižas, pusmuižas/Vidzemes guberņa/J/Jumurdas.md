@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-10T18:00:36.350Z
-modified: 2026-12-11T15:37:23.123Z
-published: 2026-12-11T15:37:23.123Z
+modified: 2026-12-13T19:42:16.696Z
+published: 2026-12-13T19:42:16.696Z
 tags:
   - Vidzeme
 veids:
@@ -31,7 +31,7 @@ map_icon:
 
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-| Gads | Īpašnieks | Izmērs arklos (Hacken) |
-| ------ | ----------- | ------------------------ |
-|      |           |                        |
+| Gads  | Īpašnieks                                 | Izmērs arklos (Hacken) |
+| ----- | ----------------------------------------- | ---------------------- |
+| 1816. | [[Grote, Ādams Heinrihs fon (1735-1817)]] | 7 7/8                  |
 [^1]: LVVA 6810_1_52

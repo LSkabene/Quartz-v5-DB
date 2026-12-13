@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-04T11:31:59.065Z
-modified: 2026-10-04T13:24:23.129Z
-published: 2026-10-04T13:24:23.129Z
+modified: 2026-12-13T19:12:26.848Z
+published: 2026-12-13T19:12:26.848Z
 tags:
   - veids/pastorāts/luterāņu
   - veids/pastorāts
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Salas
 nosaukums_ger: Holmhof Pastorat

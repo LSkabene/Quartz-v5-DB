@@ -12,7 +12,9 @@ person_id:
 ---
 
 
-| Muižas                                                                          | Guberņa  |
-| ------------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/I, Ī/Ilzenes.md\|Ilzenes]] | Vidzemes |
+| Muižas                                                                                                                  | Guberņa  |
+| ----------------------------------------------------------------------------------------------------------------------- | -------- |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/I, Ī/Ilzenes.md\|Ilzenes]]                                         | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/J/Jaunzeltiņu.md\|Jaunzeltiņu]]                                    | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/Z, Ž/Zeltiņu (Alūksnes dr. nov.).md\|Zeltiņu (Alūksnes dr. nov.)]] | Vidzemes |
 

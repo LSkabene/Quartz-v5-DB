@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-04T11:49:05.687Z
-modified: 2026-10-04T13:24:23.330Z
-published: 2026-10-04T13:24:23.330Z
+modified: 2026-12-13T19:12:26.950Z
+published: 2026-12-13T19:12:26.950Z
 tags:
   - veids/pastorāts/luterāņu
   - veids/pastorāts
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Umurgas
 nosaukums_ger: Ubbernorm Pastorat

@@ -3,14 +3,15 @@ publish: true
 aliases:
   - Nietau
 created: 2026-04-04T11:00:31.297Z
-modified: 2026-10-04T13:24:22.909Z
-published: 2026-10-04T13:24:22.909Z
+modified: 2026-12-13T19:12:26.797Z
+published: 2026-12-13T19:12:26.797Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Nītaures
 nosaukums_ger: Nitau Pastorat

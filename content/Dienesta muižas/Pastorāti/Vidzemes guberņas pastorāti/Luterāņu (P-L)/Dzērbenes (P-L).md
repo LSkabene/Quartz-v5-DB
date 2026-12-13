@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.885Z
-modified: 2026-10-04T13:24:22.369Z
-published: 2026-10-04T13:24:22.369Z
+modified: 2026-12-13T19:12:26.569Z
+published: 2026-12-13T19:12:26.569Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Dzērbenes
 nosaukums_ger: Serben Pastorat

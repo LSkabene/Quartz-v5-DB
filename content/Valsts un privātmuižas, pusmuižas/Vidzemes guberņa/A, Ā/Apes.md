@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Opes
 created: 2026-04-06T16:37:56.360Z
-modified: 2026-11-01T15:41:44.641Z
-published: 2026-11-01T15:41:44.641Z
+modified: 2026-12-13T18:43:38.429Z
+published: 2026-12-13T18:43:38.429Z
 tags:
   - veids/privātmuiža
   - places
@@ -20,7 +20,7 @@ nosaukums_pol:
 nosaukums_swe:
 guberna: Vidzemes
 aprinkis_imperija: Valkas
-draudzes_novads: Apukalna
+draudzes_novads: Apekalna
 aprinkis_LV:
 pagasts:
 veids_vesturiski:

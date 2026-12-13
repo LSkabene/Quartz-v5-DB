@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-04T11:48:08.301Z
-modified: 2026-10-04T13:24:23.313Z
-published: 2026-10-04T13:24:23.313Z
+modified: 2026-12-13T19:12:26.942Z
+published: 2026-12-13T19:12:26.942Z
 tags:
   - veids/pastorāts/luterāņu
   - veids/pastorāts
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Turaidas
 nosaukums_ger: Treyden Pastorat

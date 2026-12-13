@@ -3,14 +3,15 @@ publish: true
 aliases:
   - Biķeru
 created: 2026-04-02T15:39:49.880Z
-modified: 2026-10-04T13:24:22.117Z
-published: 2026-10-04T13:24:22.117Z
+modified: 2026-12-13T19:12:26.474Z
+published: 2026-12-13T19:12:26.474Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Biķernieku
 nosaukums_ger: Bickern

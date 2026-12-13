@@ -1,11 +1,12 @@
 ---
 publish: true
 created: 2026-07-23T18:12:54.772Z
-modified: 2026-12-11T15:37:23.019Z
-published: 2026-12-11T15:37:23.019Z
+modified: 2026-12-13T19:07:37.265Z
+published: 2026-12-13T19:07:37.265Z
 tags:
   - fails/muiža
   - Vidzeme
+  - veids/privātmuiža
 veids: Privātmuiža
 nosaukums_lv: Jaunpiebalgas
 nosaukums_ger: Neu-Pebalg
@@ -17,7 +18,7 @@ nosaukums_swe:
 aliases: []
 guberna: Vidzemes
 aprinkis_imperija: Cēsu
-draudzes_novads:
+draudzes_novads: Jaunpiebalgas
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
@@ -30,4 +31,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                                | Izmērs arklos (Hacken) |
+| ----- | -------------------------------------------------------- | ---------------------- |
+| 1816. | Grāfs [[Šeremetjevs, Dmitrijs Nikolajevičs (1803-1871)]] | 32 3/4                 |
+[^1]: LVVA 6810_1_52
 

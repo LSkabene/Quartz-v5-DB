@@ -1,13 +1,14 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.888Z
-modified: 2026-12-08T18:35:41.530Z
-published: 2026-12-08T18:35:41.530Z
+modified: 2026-12-13T19:12:26.612Z
+published: 2026-12-13T19:12:26.612Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Gulbenes
 nosaukums_ger: Schwaneburg Pastorat

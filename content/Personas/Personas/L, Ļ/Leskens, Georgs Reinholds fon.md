@@ -14,7 +14,7 @@ person_id:
 Kapteinis.
 | Muižas                                                                                                                    | Guberņa  |
 | ------------------------------------------------------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/C, Č/Cērtenes.md\|Cērtenes]]                                         | Vidzemes |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/I, Ī/Ikšeles.md\|Ikšeles]]                                           | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/Z, Ž/Zeltiņu (Smiltenes dr. nov.).md\|Zeltiņu (Smiltenes dr. nov.)]] | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/I, Ī/Ikšeles.md\|Ikšeles]]                                           | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/C, Č/Cērtenes.md\|Cērtenes]]                                         | Vidzemes |
 

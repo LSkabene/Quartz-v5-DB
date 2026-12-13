@@ -4,8 +4,8 @@ aliases:
   - Zaubes
   - Jirgenburgas
 created: 2026-07-23T18:12:54.784Z
-modified: 2026-12-11T15:37:23.026Z
-published: 2026-12-11T15:37:23.026Z
+modified: 2026-12-13T19:13:59.161Z
+published: 2026-12-13T19:13:59.161Z
 tags:
   - veids/privātmuiža
   - fails/muiža
@@ -34,6 +34,9 @@ map_color:
 map_icon:
 ---
 
-Izmērs arklos (Hacken) ap 1819. gadu (kopā ar [[Dukuru (Jaunpils)]]), pēc Hūna materiāliem: 10 7/8.[^1]
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                           | Izmērs arklos (Hacken)                 |
+| ----- | ----------------------------------- | -------------------------------------- |
+| 1819. | Asesors fon Ulrikens (von Ulrichen) | 10 7/8 (kopā ar [[Dukuru (Jaunpils)]]) |
 [^1]: LVVA 6810_1_52

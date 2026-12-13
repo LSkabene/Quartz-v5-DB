@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-06T14:36:37.138Z
-modified: 2026-12-11T15:42:19.472Z
-published: 2026-12-11T15:42:19.472Z
+modified: 2026-12-13T19:37:05.873Z
+published: 2026-12-13T19:37:05.873Z
 tags:
   - veids/privātmuiža
   - places
@@ -25,6 +25,7 @@ pagasts:
 veids_vesturiski:
 parent_manor:
 half_manors:
+  - "[[Jūdažu]]"
 krogi:
 dzirnavas:
 coordinates:
@@ -34,7 +35,8 @@ map_icon: star
 
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-| Gads        | Īpašnieks              | Izmērs arklos (Hacken)            |
-| ----------- | ---------------------- | --------------------------------- |
-| 1819.-1821. | Coll 19 3/8 (kopā ar [[Ļaudonas]]kopāžu) [[Jūdažu]] muižu) |
+| Gads  | Īpašnieks                                    | Izmērs arklos (Hacken)                          |
+| ----- | -------------------------------------------- | ----------------------------------------------- |
+| 1819. | *Coll. rath* [[Blankenhāgens, Vilhelms fon]] | 12 ? (kopā ar [[Jūdažu]] un [[Pullēnu]] muižām) |
+| 1820. | *Coll. rath* [[Blankenhāgens, Vilhelms fon]] | 10 5/8 (kopā ar [[Jūdažu]] muižu)               |
 [^1]: LVVA 6810_1_52

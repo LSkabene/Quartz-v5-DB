@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-04T10:57:59.578Z
-modified: 2026-10-04T13:24:22.869Z
-published: 2026-10-04T13:24:22.869Z
+modified: 2026-12-13T19:12:26.764Z
+published: 2026-12-13T19:12:26.764Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Mazsalacas
 nosaukums_ger: Salisburg Pastorat

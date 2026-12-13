@@ -3,14 +3,15 @@ publish: true
 aliases:
   - Araišu
 created: 2026-04-02T15:39:49.879Z
-modified: 2026-10-04T13:24:23.467Z
-published: 2026-10-04T13:24:23.467Z
+modified: 2026-12-13T19:12:26.984Z
+published: 2026-12-13T19:12:26.984Z
 tags:
   - veids/pastorāts/luterāņu
   - veids/pastorāts
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Āraišu
 nosaukums_ger: Arrasch Pastorat

@@ -4,14 +4,15 @@ aliases:
   - Ziemeļ-Rūjienas
   - Nord-Rujen
 created: 2026-04-04T11:29:32.192Z
-modified: 2026-10-04T13:24:23.091Z
-published: 2026-10-04T13:24:23.091Z
+modified: 2026-12-13T19:12:26.830Z
+published: 2026-12-13T19:12:26.830Z
 tags:
   - veids/pastorāts/luterāņu
   - veids/pastorāts
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Rūjienas
 nosaukums_ger: Rujen Pastorat

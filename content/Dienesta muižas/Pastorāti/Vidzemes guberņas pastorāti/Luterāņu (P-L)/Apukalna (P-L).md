@@ -4,14 +4,15 @@ aliases:
   - Opekalna
   - Apekalna
 created: 2026-04-02T15:39:49.878Z
-modified: 2026-10-23T10:24:41.068Z
-published: 2026-10-23T10:24:41.068Z
+modified: 2026-12-13T19:12:26.463Z
+published: 2026-12-13T19:12:26.463Z
 tags:
   - veids/pastorāts/luterāņu
   - veids/pastorāts
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Apukalna
 nosaukums_ger: Hoppenhof Pastorat
@@ -22,7 +23,7 @@ nosaukums_pol:
 nosaukums_swe:
 guberna: Vidzemes
 aprinkis_imperija: Valkas
-draudzes_novads: Apukalna
+draudzes_novads: Apekalna
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
@@ -35,7 +36,7 @@ map_color: steelblue
 map_icon: church
 ---
 
-**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+Apekalna**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
 | Gads  | Īpašnieks                                                                               | Izmērs arklos (Hacken) |
 | ----- | --------------------------------------------------------------------------------------- | ---------------------- |

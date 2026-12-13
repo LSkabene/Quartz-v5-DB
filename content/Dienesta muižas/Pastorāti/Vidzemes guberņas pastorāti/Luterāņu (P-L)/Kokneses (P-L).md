@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-02T17:02:30.642Z
-modified: 2026-10-04T13:24:22.556Z
-published: 2026-10-04T13:24:22.556Z
+modified: 2026-12-13T19:12:26.622Z
+published: 2026-12-13T19:12:26.622Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Kokneses
 nosaukums_ger: Kokenhusen Pastorat

@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.876Z
-modified: 2026-10-04T13:24:22.006Z
-published: 2026-10-04T13:24:22.006Z
+modified: 2026-12-13T19:12:26.416Z
+published: 2026-12-13T19:12:26.416Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Aizkraukles
 nosaukums_ger: Ascheraden Pastorat

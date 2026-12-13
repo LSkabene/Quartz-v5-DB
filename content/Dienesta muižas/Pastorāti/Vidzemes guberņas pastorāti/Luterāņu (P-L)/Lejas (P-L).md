@@ -3,14 +3,15 @@ publish: true
 aliases:
   - Lejasciema
 created: 2026-04-02T17:18:54.808Z
-modified: 2026-10-04T13:24:22.616Z
-published: 2026-10-04T13:24:22.616Z
+modified: 2026-12-13T19:12:26.648Z
+published: 2026-12-13T19:12:26.648Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Lejas
 nosaukums_ger: Aahof Pastorat

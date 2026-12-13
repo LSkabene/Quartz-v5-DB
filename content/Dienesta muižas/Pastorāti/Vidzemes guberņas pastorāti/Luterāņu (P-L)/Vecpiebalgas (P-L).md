@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-04T11:51:34.914Z
-modified: 2026-10-04T13:24:23.408Z
-published: 2026-10-04T13:24:23.408Z
+modified: 2026-12-13T19:12:27.040Z
+published: 2026-12-13T19:12:27.040Z
 tags:
   - veids/pastorāts/luterāņu
   - veids/pastorāts
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Vecpiebalgas
 nosaukums_ger: Alt-Pebalg Pastorat

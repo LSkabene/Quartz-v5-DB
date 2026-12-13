@@ -17,6 +17,6 @@ person_id:
 Mācītājs.
 | Muižas                                                                                                     | Guberņa  |
 | ---------------------------------------------------------------------------------------------------------- | -------- |
-| [[Dienesta muižas/Pastorāti/Vidzemes guberņas pastorāti/Luterāņu (P-L)/Alūksnes (P-L).md\|Alūksnes (P-L)]] | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/D/Dores.md\|Dores]]                                   | Vidzemes |
+| [[Dienesta muižas/Pastorāti/Vidzemes guberņas pastorāti/Luterāņu (P-L)/Alūksnes (P-L).md\|Alūksnes (P-L)]] | Vidzemes |
 

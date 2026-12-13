@@ -3,14 +3,15 @@ publish: true
 aliases:
   - Lennewaden
 created: 2026-04-02T15:39:49.892Z
-modified: 2026-10-04T13:24:22.635Z
-published: 2026-10-04T13:24:22.635Z
+modified: 2026-12-13T19:12:26.655Z
+published: 2026-12-13T19:12:26.655Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Lielvārde
 nosaukums_ger: Lennewarden Pastorat

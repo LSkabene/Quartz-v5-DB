@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-02T17:28:17.706Z
-modified: 2026-10-04T13:24:22.676Z
-published: 2026-10-04T13:24:22.676Z
+modified: 2026-12-13T19:12:26.697Z
+published: 2026-12-13T19:12:26.697Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Liepupes
 nosaukums_ger: Pernigel Pastorat

@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-02T17:08:49.305Z
-modified: 2026-10-04T13:24:22.596Z
-published: 2026-10-04T13:24:22.596Z
+modified: 2026-12-13T19:12:26.638Z
+published: 2026-12-13T19:12:26.638Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Lazdonas
 nosaukums_ger: Lasdohn Pastorat

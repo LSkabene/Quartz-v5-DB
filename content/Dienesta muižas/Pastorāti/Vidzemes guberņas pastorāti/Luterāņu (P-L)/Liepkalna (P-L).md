@@ -3,14 +3,15 @@ publish: true
 aliases:
   - Liepmuiža
 created: 2026-04-02T17:25:58.776Z
-modified: 2026-10-04T13:24:22.655Z
-published: 2026-10-04T13:24:22.655Z
+modified: 2026-12-13T19:12:26.690Z
+published: 2026-12-13T19:12:26.690Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Liepkalna
 nosaukums_ger: Linden Pastorat

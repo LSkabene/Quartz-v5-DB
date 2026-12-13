@@ -4,14 +4,15 @@ aliases:
   - Liezeres
   - Loesern
 created: 2026-04-02T17:29:10.734Z
-modified: 2026-10-04T13:24:22.693Z
-published: 2026-10-04T13:24:22.693Z
+modified: 2026-12-13T19:12:26.706Z
+published: 2026-12-13T19:12:26.706Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Liezēres
 nosaukums_ger: Lösern Pastorat

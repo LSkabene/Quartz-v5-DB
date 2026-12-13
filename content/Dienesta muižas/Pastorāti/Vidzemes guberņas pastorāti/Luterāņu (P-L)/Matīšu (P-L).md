@@ -1,14 +1,15 @@
 ---
 publish: true
 created: 2026-04-04T10:56:25.301Z
-modified: 2026-10-04T13:24:22.830Z
-published: 2026-10-04T13:24:22.830Z
+modified: 2026-12-13T19:12:26.757Z
+published: 2026-12-13T19:12:26.757Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Matīšu
 nosaukums_ger: St. Matthiae Pastorat

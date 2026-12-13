@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-02T15:39:49.891Z
-modified: 2026-10-04T13:24:22.518Z
-published: 2026-10-04T13:24:22.518Z
+modified: 2026-12-13T19:12:26.673Z
+published: 2026-12-13T19:12:26.673Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
@@ -10,6 +10,7 @@ tags:
   - places
   - Vidzeme
   - fails/muiža
+  - veids/dienesta/pastorāts/luterāņu
 veids: Dienesta
 nosaukums_lv: Katlakalna
 nosaukums_ger: Katlakaln Pastorat
