@@ -15,7 +15,7 @@ person_id:
 
 | Muižas                                                                                 | Guberņa  |
 | -------------------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/D/Devēnas.md\|Devēnas]]           | Vidzemes |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/J/Jaunlazdonas.md\|Jaunlazdonas]] | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/V/Veclazdonas.md\|Veclazdonas]]   | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/J/Jaunlazdonas.md\|Jaunlazdonas]] | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/D/Devēnas.md\|Devēnas]]           | Vidzemes |
 

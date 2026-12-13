@@ -14,7 +14,7 @@ person_id:
 
 | Muižas                                                                        | Guberņa  |
 | ----------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/A, Ā/Allažu.md\|Allažu]] | Vidzemes |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/J/Jūdažu.md\|Jūdažu]]    | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/P/Pullēnu.md\|Pullēnu]]  | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/J/Jūdažu.md\|Jūdažu]]    | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/A, Ā/Allažu.md\|Allažu]] | Vidzemes |
 
