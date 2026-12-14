@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-23T15:10:09.208Z
-modified: 2026-10-04T13:23:41.598Z
-published: 2026-10-04T13:23:41.598Z
+modified: 2026-12-14T15:12:39.372Z
+published: 2026-12-14T15:12:39.372Z
 tags:
   - veids/pusmuiža
   - Vidzeme
@@ -23,7 +23,7 @@ aprinkis_LV:
 pagasts:
 veids_vesturiski:
 parent_manor:
-  - "[[Kalnamuiža]]"
+  - "[[Kalnamuiža (Alūksnes dr. nov.)]]"
 half_manors:
 krogi:
 dzirnavas:

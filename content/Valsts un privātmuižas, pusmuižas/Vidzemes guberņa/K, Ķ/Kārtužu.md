@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Schöneich
 created: 2026-10-04T13:29:55.305Z
-modified: 2026-11-01T15:41:46.003Z
-published: 2026-11-01T15:41:46.003Z
+modified: 2026-12-14T15:46:42.369Z
+published: 2026-12-14T15:46:42.369Z
 tags:
   - Vidzeme
   - veids/privātmuiža
@@ -31,3 +31,9 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                   | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------- | ---------------------- |
+| 1814. | Atraitne [[Brauerta (Heislere), Anna Maria Margareta]] | 3                      |
+[^1]: LVVA 6810_1_52

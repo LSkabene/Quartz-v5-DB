@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-23T16:41:13.114Z
-modified: 2026-12-11T15:37:23.155Z
-published: 2026-12-11T15:37:23.155Z
+modified: 2026-12-14T15:57:43.136Z
+published: 2026-12-14T15:57:43.136Z
 tags:
   - veids/pusmuiža
   - fails/muiža
@@ -17,13 +17,13 @@ nosaukums_pol:
 nosaukums_swe:
 aliases: []
 guberna: Vidzemes
-aprinkis_imperija: Cēsu
+aprinkis_imperija: Valkas
 draudzes_novads: Alūksnes
 aprinkis_LV:
 pagasts:
 veids_vesturiski:
 parent_manor:
-  - "[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Kalnamuiža|Kalnamuiža]]"
+  - "[[Kalnamuiža (Alūksnes dr. nov.)|Kalnamuiža (Alūksnes dr. nov]]"
 half_manors:
 krogi:
 dzirnavas:

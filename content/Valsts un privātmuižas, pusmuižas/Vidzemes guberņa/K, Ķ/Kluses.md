@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Klus
 created: 2026-10-04T13:00:46.760Z
-modified: 2026-10-04T13:23:47.038Z
-published: 2026-10-04T13:23:47.038Z
+modified: 2026-12-14T15:06:56.454Z
+published: 2026-12-14T15:06:56.454Z
 tags:
   - Vidzeme
   - fails/muiža
@@ -23,7 +23,7 @@ aprinkis_LV:
 pagasts:
 veids_vesturiski:
 parent_manor:
-  - "[[Kalna (Ādažu)]]"
+  - "[[Berģes]]"
 half_manors:
 krogi:
 dzirnavas:

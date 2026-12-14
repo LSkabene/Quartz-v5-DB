@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Neu-Kalnemuische
 created: 2026-09-23T16:23:51.312Z
-modified: 2026-12-11T15:42:41.392Z
-published: 2026-12-11T15:42:41.392Z
+modified: 2026-12-14T15:12:39.438Z
+published: 2026-12-14T15:12:39.438Z
 tags:
   - veids/pusmuiža
   - Vidzeme
@@ -24,7 +24,7 @@ aprinkis_LV:
 pagasts:
 veids_vesturiski:
 parent_manor:
-  - "[[Kalnamuiža]]"
+  - "[[Kalnamuiža (Alūksnes dr. nov.)]]"
 half_manors:
 krogi:
 dzirnavas:
@@ -37,5 +37,5 @@ map_icon:
 
 | Gads  | Īpašnieks                    | Izmērs arklos (Hacken)                            |
 | ----- | ---------------------------- | ------------------------------------------------- |
-| 1819. | *Geheimrath* von Vietinghoff | 23 5/8 (kopā ar [[Kalnamuiža]] un [[Ates]] muižu) |
+| 1819. | *Geheimrath* von Vietinghoff | 23 5/8 (kopā ar [[Kalnamuiža (Alūksnes dr. nov.)]] un [[Ates]] muižu) |
 [^1]: LVVA 6810_1_52

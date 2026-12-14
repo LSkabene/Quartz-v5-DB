@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-23T16:38:20.003Z
-modified: 2026-10-04T13:23:46.486Z
-published: 2026-10-04T13:23:46.486Z
+modified: 2026-12-14T15:24:23.418Z
+published: 2026-12-14T15:24:23.418Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -17,7 +17,7 @@ nosaukums_pol:
 nosaukums_swe:
 aliases: []
 guberna: Vidzemes
-aprinkis_imperija: Cēsu
+aprinkis_imperija: Valkas
 draudzes_novads: Alūksnes
 aprinkis_LV:
 pagasts:
@@ -31,4 +31,10 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                           | Izmērs arklos (Hacken) |
+| ----- | --------------------------------------------------- | ---------------------- |
+| 1819. | [[Fītinghofs-Šēls, Burhards Kristofs (1767-1828)]]] | 28 6/8                 |
+[^1]: LVVA 6810_1_52
 

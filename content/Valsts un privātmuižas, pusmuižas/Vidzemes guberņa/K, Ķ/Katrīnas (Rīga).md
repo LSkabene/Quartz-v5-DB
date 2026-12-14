@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Katrīnmuiža
 created: 2026-09-17T07:24:04.165Z
-modified: 2026-10-04T13:23:46.542Z
-published: 2026-10-04T13:23:46.542Z
+modified: 2026-12-14T15:57:32.115Z
+published: 2026-12-14T15:57:32.115Z
 tags:
   - teritorija/rīgas-patrimoniālais
   - Rīga

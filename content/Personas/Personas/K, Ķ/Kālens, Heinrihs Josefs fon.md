@@ -12,7 +12,8 @@ person_id:
 ---
 
 
-| Muižas                                                                                   | Guberņa  |
-| ---------------------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/J/Jaunkalsnavas.md\|Jaunkalsnavas]] | Vidzemes |
+| Muižas                                                                                                                                              | Guberņa  |
+| --------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/J/Jaunkalsnavas.md\|Jaunkalsnavas]]                                                            | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Kalnamuiža (Kalsnavas-Vietalvas dr. nov.).md\|Kalnamuiža (Kalsnavas-Vietalvas dr. nov.)]] | Vidzemes |
 

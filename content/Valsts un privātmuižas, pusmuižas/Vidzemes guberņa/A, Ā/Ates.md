@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-23T15:20:37.487Z
-modified: 2026-12-11T15:41:43.012Z
-published: 2026-12-11T15:41:43.012Z
+modified: 2026-12-14T15:12:39.406Z
+published: 2026-12-14T15:12:39.406Z
 tags:
   - veids/pusmuiža
   - Vidzeme
@@ -35,5 +35,5 @@ map_icon:
 
 | Gads  | Īpašnieks                    | Izmērs arklos (Hacken)                                        |
 | ----- | ---------------------------- | ------------------------------------------------------------- |
-| 1819. | *Geheimrath* von Vietinghoff | 23 5/8 (kopā ar [[Kalnamuiža]] un [[Jaunā Kalnamuiža]] muižu) |
+| 1819. | *Geheimrath* von Vietinghoff | 23 5/8 (kopā ar [[Kalnamuiža (Alūksnes dr. nov.)]] un [[Jaunā Kalnamuiža]] muižu) |
 [^1]: LVVA 6810_1_52

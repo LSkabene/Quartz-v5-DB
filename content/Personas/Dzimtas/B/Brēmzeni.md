@@ -18,5 +18,6 @@ tags: []
 
 | Persona                                                                                               | Muižas                                                                                                                  | Guberņa  |
 | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | -------- |
+| [[Personas/Personas/B/Brēmzens, Georgs Gustavs fon.md\|Brēmzens, Georgs Gustavs fon]]                 | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Kārklu.md\|Kārklu]]** (Cēsu apr., Cesvaines draudze)      | Vidzemes |
 | [[Personas/Personas/B/Brēmzens, Johans Magnuss fon (1744-).md\|Brēmzens, Johans Magnuss fon (1744-)]] | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/G, Ģ/Gusta.md\|Gusta]]** (Cēsu apr., Dzērbenes-Drustu draudze) | Vidzemes |
 

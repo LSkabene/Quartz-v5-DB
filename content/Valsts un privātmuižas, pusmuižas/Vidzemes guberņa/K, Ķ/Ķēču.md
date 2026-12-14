@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Ketsemoise
 created: 2026-10-04T13:28:28.941Z
-modified: 2026-11-01T15:41:46.039Z
-published: 2026-11-01T15:41:46.039Z
+modified: 2026-12-14T16:38:07.512Z
+published: 2026-12-14T16:38:07.512Z
 tags:
   - Vidzeme
   - veids/privātmuiža
@@ -31,3 +31,11 @@ map_color:
 map_icon:
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                        | Izmērs arklos (Hacken)        |
+| ----- | -------------------------------- | ----------------------------- |
+| 1814. | Kapteinis [[Bērends, Karls fon]] | 5 5/8                         |
+| 1820. | Kapteinis [[Bērends, Karls fon]] | 9 (kopā ar citiem īpašumiem?) |
+
+[^1]: LVVA 6810_1_52

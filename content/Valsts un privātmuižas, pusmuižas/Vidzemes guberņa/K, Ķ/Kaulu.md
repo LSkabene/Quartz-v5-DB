@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Franku
 created: 2026-09-17T07:27:43.636Z
-modified: 2026-10-04T13:23:46.559Z
-published: 2026-10-04T13:23:46.559Z
+modified: 2026-12-14T15:57:33.226Z
+published: 2026-12-14T15:57:33.226Z
 tags:
   - teritorija/rīgas-patrimoniālais
   - Rīga
