@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-22T12:05:55.499Z
-modified: 2026-10-04T13:23:47.552Z
-published: 2026-10-04T13:23:47.552Z
+modified: 2026-12-15T18:45:56.016Z
+published: 2026-12-15T18:45:56.016Z
 tags:
   - Vidzeme
   - īpašnieki/Ulenbroki

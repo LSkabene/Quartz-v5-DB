@@ -13,6 +13,6 @@ person_id:
 
 | Muižas                                                                          | Guberņa  |
 | ------------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/L, Ļ/Liepu.md\|Liepu]]     | Vidzemes |
 | [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Katvaru.md\|Katvaru]] | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/L, Ļ/Liepu.md\|Liepu]]     | Vidzemes |
 

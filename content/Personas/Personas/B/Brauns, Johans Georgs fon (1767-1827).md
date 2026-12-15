@@ -14,7 +14,8 @@ person_id:
 ---
 
 
-| Muižas                                                                      | Guberņa  |
-| --------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/G, Ģ/Gāles.md\|Gāles]] | Vidzemes |
+| Muižas                                                                             | Guberņa  |
+| ---------------------------------------------------------------------------------- | -------- |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/G, Ģ/Gāles.md\|Gāles]]        | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/J/Jaunķempju.md\|Jaunķempju]] | Vidzemes |
 

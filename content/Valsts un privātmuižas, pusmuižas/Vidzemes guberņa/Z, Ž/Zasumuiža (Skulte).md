@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Zassenhof
 created: 2026-09-22T12:04:08.986Z
-modified: 2026-10-04T13:23:49.688Z
-published: 2026-10-04T13:23:49.688Z
+modified: 2026-12-15T18:46:47.107Z
+published: 2026-12-15T18:46:47.107Z
 tags:
   - Vidzeme
   - īpašnieki/Ulenbroki
@@ -34,7 +34,10 @@ map_color:
 map_icon:
 ---
 
-#### Īpašnieki[^1]
-- [[Rīgas arhibīskaps Vilhelms]] (1540-1549?)
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-[^1]: Stryk, Leonhard v.
+| Gads  | Īpašnieks                        | Izmērs arklos (Hacken)                            |
+| ----- | -------------------------------- | ------------------------------------------------- |
+| 1815. | *Andreas von Reusner* mantinieki | 18 (kopā ar [[Skultes]] muižu un [[Menkuļmuiža]]) |
+[^1]: LVVA 6810_1_52
+

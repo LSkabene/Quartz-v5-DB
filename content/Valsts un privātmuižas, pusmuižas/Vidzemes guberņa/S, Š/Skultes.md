@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Neuhof
 created: 2026-06-11T16:38:40.817Z
-modified: 2026-10-04T13:23:48.617Z
-published: 2026-10-04T13:23:48.617Z
+modified: 2026-12-15T18:45:53.633Z
+published: 2026-12-15T18:45:53.633Z
 tags:
   - Vidzeme
   - īpašnieki/Ulenbroki

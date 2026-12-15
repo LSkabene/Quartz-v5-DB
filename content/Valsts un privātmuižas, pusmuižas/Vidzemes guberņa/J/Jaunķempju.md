@@ -2,9 +2,10 @@
 publish: true
 aliases:
   - Jaunķempes
+  - Ķempju
 created: 2026-07-23T18:12:54.688Z
-modified: 2026-12-11T16:38:48.091Z
-published: 2026-12-11T16:38:48.091Z
+modified: 2026-12-15T18:10:51.436Z
+published: 2026-12-15T18:10:51.436Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -34,7 +35,7 @@ map_icon:
 
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-| Gads  | Īpašnieks | Izmērs arklos (Hacken) |
-| ----- | --------- | ---------------------- |
-| 1819. |           | 4 1/2                  |
+| Gads  | Īpašnieks                                 | Izmērs arklos (Hacken) |
+| ----- | ----------------------------------------- | ---------------------- |
+| 1819. | [[Brauns, Johans Georgs fon (1767-1827)]] | 4 1/2                  |
 [^1]: LVVA 6810_1_52
