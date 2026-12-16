@@ -3,14 +3,13 @@ publish: true
 aliases:
   - Friedrich Wilhelm von Wulff
 created: 2026-12-08T18:32:31.644Z
-modified: 2026-12-08T18:34:02.026Z
-published: 2026-12-08T18:34:02.026Z
+modified: 2026-12-16T18:26:52.426Z
+published: 2026-12-16T18:26:52.426Z
 tags:
   - dzimta/Vulfi
 person_id:
 ---
 
-[[Vulfs, Ādolfs Heinrihs fon (1765-1843)]] - brālis.
 
 | Muižas                                                                                | Guberņa  |
 | ------------------------------------------------------------------------------------- | -------- |

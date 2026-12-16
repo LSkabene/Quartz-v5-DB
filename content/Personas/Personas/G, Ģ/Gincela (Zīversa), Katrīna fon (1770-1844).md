@@ -12,7 +12,8 @@ tags:
 person_id:
 ---
 
-| Muižas                                                                   | Guberņa  |
-| ------------------------------------------------------------------------ | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bauņu.md\|Bauņu]] | Vidzemes |
+| Muižas                                                                            | Guberņa  |
+| --------------------------------------------------------------------------------- | -------- |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Košķeles.md\|Košķeles]] | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bauņu.md\|Bauņu]]          | Vidzemes |
 

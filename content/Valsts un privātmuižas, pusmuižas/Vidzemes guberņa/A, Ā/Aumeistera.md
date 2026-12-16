@@ -5,8 +5,8 @@ aliases:
   - Aumeisteri
   - Hofmeisterhof
 created: 2026-04-06T16:48:34.646Z
-modified: 2026-11-01T15:41:44.769Z
-published: 2026-11-01T15:41:44.769Z
+modified: 2026-12-16T18:43:58.434Z
+published: 2026-12-16T18:43:58.434Z
 tags:
   - veids/privātmuiža
   - places

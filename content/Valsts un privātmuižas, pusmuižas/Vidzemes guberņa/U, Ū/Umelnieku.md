@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Hummeldorf
 created: 2026-12-08T17:30:19.487Z
-modified: 2026-12-11T15:37:23.345Z
-published: 2026-12-11T15:37:23.345Z
+modified: 2026-12-16T18:38:21.740Z
+published: 2026-12-16T18:38:21.740Z
 tags:
   - veids/pusmuiža
   - Vidzeme
@@ -34,7 +34,7 @@ map_icon:
 
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-| Gads  | Īpašnieks                                  | Izmērs arklos (Hacken)               |
-| ----- | ------------------------------------------ | ------------------------------------ |
-| 1820. | [[Vulfs, Ādolfs Heinrihs fon (1765-1843)]] | 23 7/8 (kopā ar [[Gaujienas pilsmuiža]] muižu) |
+| Gads  | Īpašnieks    | Izmērs arklos (Hacken)                         |
+| ----- | ------------ | ---------------------------------------------- |
+| 1820. | A. fon Vulfs | 23 7/8 (kopā ar [[Gaujienas pilsmuiža]] muižu) |
 [^1]: LVVA 6810_1_52

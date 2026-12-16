@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Adama
 created: 2026-04-02T15:39:49.902Z
-modified: 2026-11-01T15:41:44.802Z
-published: 2026-11-01T15:41:44.802Z
+modified: 2026-12-16T18:32:08.789Z
+published: 2026-12-16T18:32:08.789Z
 tags:
   - veids/privātmuiža
   - places
@@ -35,7 +35,7 @@ map_icon: star
 
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-| Gads  | Īpašnieks                                       | Izmērs arklos (Hacken) |
-| ----- | ----------------------------------------------- | ---------------------- |
-| 1814. | Rotmistrs [[Vulfs, Ādams fon\|Ādams fon Vulfs]] | 1                      |
+| Gads  | Īpašnieks                                            | Izmērs arklos (Hacken) |
+| ----- | ---------------------------------------------------- | ---------------------- |
+| 1814. | Rotmistrs [[Vulfs, Ādolfs Heinrihs fon (1765-1843)]] | 1                      |
 [^1]: LVVA 6810_1_52

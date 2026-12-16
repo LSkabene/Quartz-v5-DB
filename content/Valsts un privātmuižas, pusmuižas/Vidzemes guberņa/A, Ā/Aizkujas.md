@@ -6,8 +6,8 @@ aliases:
   - Ayskuje
   - Aiskuj
 created: 2026-04-02T15:39:49.905Z
-modified: 2026-11-01T15:41:44.482Z
-published: 2026-11-01T15:41:44.482Z
+modified: 2026-12-16T18:31:34.075Z
+published: 2026-12-16T18:31:34.075Z
 tags:
   - veids/privātmuiža
   - places
@@ -36,7 +36,9 @@ map_color: maroon
 map_icon: star
 ---
 
-Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 13 5/8.
-Īpašnieks 1820.gadā: [[Vulfs, Ādams fon|Ādams fon Vulfs]].[^1]
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                                  | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------ | ---------------------- |
+| 1820. | [[Vulfs, Ādolfs Heinrihs fon (1765-1843)]] | 13 5/8                 |
 [^1]: LVVA 6810_1_52

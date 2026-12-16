@@ -2,9 +2,10 @@
 publish: true
 aliases:
   - Gaujas pļavas muiža
+  - Schloss-Neuermuhlen
 created: 2026-04-02T15:39:49.902Z
-modified: 2026-12-11T15:42:19.031Z
-published: 2026-12-11T15:42:19.031Z
+modified: 2026-12-16T18:43:16.032Z
+published: 2026-12-16T18:43:16.032Z
 tags:
   - veids/privātmuiža
   - teritorija/rīgas-patrimoniālais
@@ -39,9 +40,9 @@ map_icon: star
 
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-| Gads  | Īpašnieks                                                                         | Izmērs arklos (Hacken)                       |
-| ----- | --------------------------------------------------------------------------------- | -------------------------------------------- |
-| 1820. | [[Vulfs, Ādolfs Heinrihs fon (1765-1843)\|Ādolfs fon Vulfs]] (Aizdomas par kļūdu) | 21 4/8 (kopā ar [[Skrīvermuiža]] un Ādažiem) |
+| Gads  | Īpašnieks    | Izmērs arklos (Hacken)                       |
+| ----- | ------------ | -------------------------------------------- |
+| 1820. | A. fon Vulfs | 21 4/8 (kopā ar [[Skrīvermuiža]] un Ādažiem) |
 
 [^1]: LVVA 6810_1_52
 

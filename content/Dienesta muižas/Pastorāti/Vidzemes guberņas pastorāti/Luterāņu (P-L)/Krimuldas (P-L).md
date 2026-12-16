@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Cremon
 created: 2026-04-02T17:04:01.729Z
-modified: 2026-12-13T19:12:26.630Z
-published: 2026-12-13T19:12:26.630Z
+modified: 2026-12-16T19:06:33.722Z
+published: 2026-12-16T19:06:33.722Z
 tags:
   - veids/pastorāts
   - veids/pastorāts/luterāņu
@@ -35,4 +35,10 @@ map_color: steelblue
 map_icon: church
 ---
 
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+
+| Gads  | Īpašnieks                                         | Izmērs arklos (Hacken) |
+| ----- | ------------------------------------------------- | ---------------------- |
+| 1819. | Mācītājs [[Ulmanis, Karls Kristiāns (1793-1871)]] | 3/8                    |
+[^1]: LVVA 6810_1_52
 

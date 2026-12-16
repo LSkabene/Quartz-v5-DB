@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-13T16:30:26.601Z
-modified: 2026-12-01T18:44:50.514Z
-published: 2026-12-01T18:44:50.514Z
+modified: 2026-12-16T18:41:47.853Z
+published: 2026-12-16T18:41:47.853Z
 tags:
   - places
   - veids/privātmuiža
@@ -32,12 +32,10 @@ map_color:
 map_icon:
 ---
 
-Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 3.[^1]
-
-[^1]: LVVA 6810_1_52**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
 | Gads  | Īpašnieks                                                              | Izmērs arklos (Hacken) |
 | ----- | ---------------------------------------------------------------------- | ---------------------- |
 | 1819. | Rotmistrs [[Vulfs, Ādolfs Heinrihs fon (1765-1843)\|Ādolfs fon Vulfs]] | 3                      |
-| 1820. | Rotmistrs [[Vulfs, Ādolfs Heinrihs fon (1765-1843)\|Ādolfs fon Vulfs]] | -                      |
+| 1820. | Rotmistrs [[Vulfs, Ādolfs Heinrihs fon (1765-1843)\|Ādolfs fon Vulfs]] | 3                      |
 [^1]: LVVA 6810_1_52

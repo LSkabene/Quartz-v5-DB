@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-10-03T09:03:19.516Z
-modified: 2026-10-04T13:23:46.673Z
-published: 2026-10-04T13:23:46.673Z
+modified: 2026-12-16T18:01:01.366Z
+published: 2026-12-16T18:01:01.366Z
 tags:
   - Vidzeme
   - veids/privātmuiža
@@ -31,7 +31,10 @@ map_color:
 map_icon:
 ---
 
-Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 9.
-Īpašnieks: Kambarjunkurs (Kammerjunker) [[Lēvenšterns, Andreass Magnuss Otto fon (1782-1852)|Andreass Magnuss Otto fon Lēvenšterns]].[^1]
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                                                                                                                  | Izmērs arklos (Hacken) |
+| ----- | -------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
+| 1819. | Kambarjunkurs (Kammerjunker) [[Lēvenšterns, Andreass Magnuss Otto fon (1782-1852)\|Andreass Magnuss Otto fon Lēvenšterns]] | 9                      |
+| 1820. | Kambarjunkurs (Kammerjunker) [[Lēvenšterns, Andreass Magnuss Otto fon (1782-1852)\|Andreass Magnuss Otto fon Lēvenšterns]] | 14 1/3                 |
 [^1]: LVVA 6810_1_52

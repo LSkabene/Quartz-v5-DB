@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Gaujene
 created: 2026-07-18T12:56:53.149Z
-modified: 2026-12-11T15:37:22.454Z
-published: 2026-12-11T15:37:22.454Z
+modified: 2026-12-16T18:38:13.053Z
+published: 2026-12-16T18:38:13.053Z
 tags:
   - places
   - veids/privātmuiža
@@ -36,7 +36,7 @@ map_icon:
 
 **Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
-| Gads  | Īpašnieks                                  | Izmērs arklos (Hacken)                  |
-| ----- | ------------------------------------------ | --------------------------------------- |
-| 1820. | [[Vulfs, Ādolfs Heinrihs fon (1765-1843)]] | 23 7/8 (kopā ar [[Umelnieku]] pusmuižu) |
+| Gads  | Īpašnieks    | Izmērs arklos (Hacken)                  |
+| ----- | ------------ | --------------------------------------- |
+| 1820. | A. fon Vulfs | 23 7/8 (kopā ar [[Umelnieku]] pusmuižu) |
 [^1]: LVVA 6810_1_52

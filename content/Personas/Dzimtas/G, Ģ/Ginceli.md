@@ -9,7 +9,7 @@ published: 2026-12-01T18:44:29.187Z
 tags: []
 ---
 
-| Persona                                                                                                              | Muižas                                                                                                          | Guberņa  |
-| -------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | -------- |
-| [[Personas/Personas/G, Ģ/Gincela (Zīversa), Katrīna fon (1770-1844).md\|Gincela (Zīversa), Katrīna fon (1770-1844)]] | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bauņu.md\|Bauņu]]** (Valmieras apr., Matīšu draudze) | Vidzemes |
+| Persona                                                                                                              | Muižas                                                                                                                                                                                                                                          | Guberņa  |
+| -------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| [[Personas/Personas/G, Ģ/Gincela (Zīversa), Katrīna fon (1770-1844).md\|Gincela (Zīversa), Katrīna fon (1770-1844)]] | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bauņu.md\|Bauņu]]** (Valmieras apr., Matīšu draudze)<br>• **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Košķeles.md\|Košķeles]]** (Valmieras apr., Mazsalacas draudze) | Vidzemes |
 

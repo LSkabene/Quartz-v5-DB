@@ -11,7 +11,9 @@ person_id:
 ---
 
 
-| Muižas                                                                           | Guberņa  |
-| -------------------------------------------------------------------------------- | -------- |
-| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/D/Dubinskas.md\|Dubinskas]] | Vidzemes |
+| Muižas                                                                                                                        | Guberņa  |
+| ----------------------------------------------------------------------------------------------------------------------------- | -------- |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/D/Dubinskas.md\|Dubinskas]]                                              | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/U, Ū/Ungurmuižu (Straupes dr. nov.).md\|Ungurmuižu (Straupes dr. nov.)]] | Vidzemes |
+| [[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Kūduma.md\|Kūduma]]                                                 | Vidzemes |
 

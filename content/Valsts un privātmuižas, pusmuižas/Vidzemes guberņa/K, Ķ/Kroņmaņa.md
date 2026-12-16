@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-20T06:05:29.456Z
-modified: 2026-10-04T13:23:46.770Z
-published: 2026-10-04T13:23:46.770Z
+modified: 2026-12-16T18:47:48.892Z
+published: 2026-12-16T18:47:48.892Z
 tags:
   - Rīga
   - teritorija/rīgas-patrimoniālais

@@ -6,8 +6,8 @@ aliases:
   - Pēsaka
   - Fēgezaka
 created: 2026-09-17T07:42:10.752Z
-modified: 2026-10-04T13:23:46.584Z
-published: 2026-10-04T13:23:46.584Z
+modified: 2026-12-16T17:43:46.650Z
+published: 2026-12-16T17:43:46.650Z
 tags:
   - Rīga
   - Vidzeme
@@ -38,7 +38,9 @@ map_icon:
 
 Vairāk: [ambermarks.com](https://www.ambermarks.com/_Pieminekli/IsieApraksti/Riga/Kleisti/KleistuMuiz.htm).
 
-#### No avotiem
-Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 5/8.[^1]
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks | Izmērs arklos (Hacken) |
+| ----- | --------- | ---------------------- |
+| 1819. |           | 5/8                    |
 [^1]: LVVA 6810_1_52

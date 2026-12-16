@@ -12,4 +12,5 @@ tags: []
 | ----------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
 | [[Personas/Personas/Anonīmie/fon Magnuss (Bērzu, 1819).md\|fon Magnuss (Bērzu, 1819)]]          | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bērzu (Jaunpils).md\|Bērzu (Jaunpils)]]** (Rīgas apr., Jaunpils (Zaubes) draudze) | Vidzemes |
 | [[Personas/Personas/M/Magnusa (Štengere), Elizabete fon.md\|Magnusa (Štengere), Elizabete fon]] | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/B/Bikseres.md\|Bikseres]]** (Cēsu apr., Cesvaines draudze)                          | Vidzemes |
+| [[Personas/Personas/M/Magnuss, Udo fon.md\|Magnuss, Udo fon]]                                   | • **[[Valsts un privātmuižas, pusmuižas/Vidzemes guberņa/K, Ķ/Krapas.md\|Krapas]]** (Valkas apr., Gulbenes draudze)                          | Vidzemes |
 

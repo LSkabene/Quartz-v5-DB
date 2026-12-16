@@ -5,8 +5,8 @@ aliases:
   - Grāvenderi
   - Grafenthal
 created: 2026-09-23T16:50:16.271Z
-modified: 2026-12-01T18:44:50.645Z
-published: 2026-12-01T18:44:50.645Z
+modified: 2026-12-16T18:45:02.665Z
+published: 2026-12-16T18:45:02.665Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -34,6 +34,9 @@ map_color:
 map_icon:
 ---
 
-Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 8 2/8.[^1]
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                                            | Izmērs arklos (Hacken) |
+| ----- | ---------------------------------------------------- | ---------------------- |
+| 1819. | Rotmistrs [[Vulfs, Ādolfs Heinrihs fon (1765-1843)]] | 8 1/4                  |
 [^1]: LVVA 6810_1_52

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-10-03T10:19:10.628Z
-modified: 2026-10-04T13:23:47.020Z
-published: 2026-10-04T13:23:47.020Z
+modified: 2026-12-16T18:06:28.842Z
+published: 2026-12-16T18:06:28.842Z
 tags:
   - veids/privātmuiža
   - Vidzeme
@@ -31,7 +31,9 @@ map_color:
 map_icon:
 ---
 
-Izmērs arklos (Hacken) 18./19. gs. mijā pēc Hūna apkopotajiem materiāliem: 11 6/8.
-īpašnieks: Galma tiesas asesors (Hofgerichts Assesor) [[Menzenkampfs, I. fon|I. fon Menzenkampfs]].[^1]
+**Pēc Oto Hūna apkopotajiem materiāliem**[^1]
 
+| Gads  | Īpašnieks                                     | Izmērs arklos (Hacken) |
+| ----- | --------------------------------------------- | ---------------------- |
+| 1819. | Galma tiesas asesors [[Menzenkampfs, I. fon]] | 11 3/4                 |
 [^1]: LVVA 6810_1_52
